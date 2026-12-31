@@ -21,7 +21,8 @@
     "e2e": "playwright test --project=phone --project=desktop --project=search --project=look && playwright test --project=server",
     "lighthouse": "node scripts/with-demo.ts lhci autorun",
     "contract": "node scripts/openapi.ts",
-    "e2e:browsers": "playwright test --project=firefox --project=safari --project=iphone"
+    "e2e:browsers": "playwright test --project=firefox --project=safari --project=iphone",
+    "warm": "node scripts/warm-images.ts"
   },
   "dependencies": {
     "next": "^16.5.3",

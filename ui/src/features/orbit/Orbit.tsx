@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import type { ProductCard } from '@/api/types'
 import { useSite } from '@/i18n/SiteProvider'
-import { priceText } from '@/lib/product'
+import { kind, priceText } from '@/lib/product'
 import { ButtonLink } from '@/ui/Button'
 import { IconButton } from '@/ui/IconButton'
 import { Photo } from '@/ui/Photo'
@@ -88,7 +88,7 @@ export function Orbit({ title, text, filters, products }: Props) {
         <div aria-live="polite">
           <div className="iso-h3">{current.name}</div>
           <div className="iso-muted" style={{ marginTop: 'var(--space-2)' }}>
-            {current.type}, {current.version}
+            {kind(current)}
           </div>
           <dl style={{ marginTop: 'var(--space-4)' }}>
             <div className="iso-spec">

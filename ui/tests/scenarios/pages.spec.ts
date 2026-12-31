@@ -1,6 +1,6 @@
 import { addToCart, expect, fillCheckout, login, person, products, test } from '../helpers'
 
-test('14. мои данные: сохранить, увидеть после перезагрузки, новый пароль', async ({ page }) => {
+test('мои данные: сохранить, увидеть после перезагрузки, новый пароль', async ({ page }) => {
   await login(page)
   await page.getByRole('link', { name: 'Мои данные' }).click()
   await expect(page.getByLabel('Электронная почта')).toHaveValue('ivan@example.com')
@@ -20,7 +20,7 @@ test('14. мои данные: сохранить, увидеть после п�
   await expect(page.getByText('письмо со ссылкой уже в пути')).toBeVisible()
 })
 
-test('15. кабинет: уровень, активные заказы, раскрытый заказ', async ({ page }) => {
+test('кабинет: уровень, активные заказы, раскрытый заказ', async ({ page }) => {
   await login(page)
   await expect(page.getByText('340 EXP')).toBeVisible()
   await expect(page.getByText('Один ждёт оплаты')).toBeVisible()
@@ -32,7 +32,7 @@ test('15. кабинет: уровень, активные заказы, рас�
   await expect(page.getByLabel('Номер заказа, если есть')).toHaveValue('1048')
 })
 
-test('16. поиск по вопросам: находит, сбрасывается, «Миссия» открывается из меню', async ({ page }) => {
+test('поиск по вопросам: находит, сбрасывается, «Миссия» открывается из меню', async ({ page }) => {
   await page.goto('/service/codex/system/')
   const search = page.getByLabel('Поиск по вопросам')
   await search.fill('возврат')
@@ -49,7 +49,7 @@ test('16. поиск по вопросам: находит, сбрасывает
   await expect(page.locator('#mission')).toBeInViewport()
 })
 
-test('17. блог: сначала 11 статей, потом все, рубрика — своя страница', async ({ page }) => {
+test('блог: сначала 11 статей, потом все, рубрика — своя страница', async ({ page }) => {
   await page.goto('/blog/')
   const cards = page.locator('main .iso-article:visible')
   await expect(cards).toHaveCount(11)
@@ -60,7 +60,7 @@ test('17. блог: сначала 11 статей, потом все, рубр�
   await expect(cards).toHaveCount(7)
 })
 
-test('18. корзина из двух вещей: пояснение о двух отправках, звонок и комментарий в заказе', async ({ page }) => {
+test('корзина из двух вещей: пояснение о двух отправках, звонок и комментарий в заказе', async ({ page }) => {
   await addToCart(page, products.nereus)
   await addToCart(page)
   await page.goto('/cart/')
@@ -75,7 +75,7 @@ test('18. корзина из двух вещей: пояснение о дву�
   await expect(page.getByText('Нереус 1.0 по предзаказу отправим отдельно')).toBeVisible()
 })
 
-test('19. размеры: таблица меняется, помощь ведёт в обращения', async ({ page }) => {
+test('размеры: таблица меняется, помощь ведёт в обращения', async ({ page }) => {
   await page.goto('/sizes/')
   await page.getByRole('button', { name: 'Женская' }).click()
   await expect(page.getByRole('region', { name: /Женская/ })).toBeVisible()
@@ -83,7 +83,7 @@ test('19. размеры: таблица меняется, помощь ведё
   await expect(page.getByRole('link', { name: 'Напишите нам, поможем подобрать' })).toHaveAttribute('href', '/personal/appeals/')
 })
 
-test('20. статья: содержание ведёт к разделу, внизу другие статьи', async ({ page }) => {
+test('статья: содержание ведёт к разделу, внизу другие статьи', async ({ page }) => {
   await page.goto('/blog/kategoriya-2/printsip-mnogosloynosti-v-odezhde-ecwcs/')
   const link = page.getByRole('navigation', { name: 'Содержание' }).getByRole('link').nth(2)
   const id = (await link.getAttribute('href'))!

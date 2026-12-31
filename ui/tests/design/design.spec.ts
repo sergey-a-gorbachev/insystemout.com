@@ -65,8 +65,8 @@ const EXPECTED: Record<string, RegExp> = {
   '*': /^(ru|en|de|中文|0|1|2|10\d\d|,|\/)$/,
   // Подпись закрытого метода на телефоне стоит на линии логотипа, «Legend» на планшете не переносится посреди слова
   Home: /^(неориентал|экипировка|уровни редкости|base|rare|epic|collab|legend|премиальная редкость.*|box:(option|section|product__shots))$/,
-  // На телефоне название вкладки стоит по центру
-  Sizes: /^(мужская|женская|унисекс)$/,
+  // На телефоне название вкладки стоит по центру, поля у неё меньше
+  Sizes: /^(мужская|женская|унисекс|box:tab)$/,
   // Группы фильтров сделаны на <details>. Размер 2XL в макете забыли, он сдвигает рамки, место надписей сверяем
   Catalog: /^box:(acc__btn|chip|product__shots)$/,
   // История обращений — список <ul>, вид тот же
@@ -84,7 +84,7 @@ const keyOf = (i: Item) => (i.t === 'box' ? `box:${i.k}` : i.k)
 /** Общая подпоследовательность: пары одинаковых элементов в одном порядке. Из двух одинаковых текстов берём тот, что похож стилем. */
 function pairs(a: Item[], b: Item[]) {
   const size: number[][] = Array.from({ length: a.length + 1 }, () => new Array<number>(b.length + 1).fill(0))
-  const score = (x: Item, y: Item) => (keyOf(x) !== keyOf(y) ? 0 : x.s === y.s ? 3 : 2)
+  const score = (x: Item, y: Item) => (keyOf(x) !== keyOf(y) ? 0 : sameStyle(x.s, y.s) ? 3 : 2)
   for (let i = a.length - 1; i >= 0; i--)
     for (let j = b.length - 1; j >= 0; j--) {
       const same = score(a[i]!, b[j]!)
@@ -98,6 +98,12 @@ function pairs(a: Item[], b: Item[]) {
     else j++
   }
   return found
+}
+
+/** Стили равны, если совпали слова и цвета, а размеры отличаются меньше чем на 0,1 px: браузеры округляют их по-разному */
+function sameStyle(a: string, b: string) {
+  const [x, y] = [a.split(' '), b.split(' ')]
+  return x.length === y.length && x.every((word, i) => word === y[i] || Math.abs(parseFloat(word) - parseFloat(y[i]!)) < 0.1)
 }
 
 function compare(name: string, golden: Item[], actual: Item[], tolerance: number) {
@@ -114,7 +120,7 @@ function compare(name: string, golden: Item[], actual: Item[], tolerance: number
       const off = (['x', 'w', 'h'] as const).filter((side) => Math.abs(x[side] - y[side]) > tolerance).map((side) => `${side} ${x[side]} → ${y[side]}`)
       const gap = before ? [x.y - before[0].y, y.y - before[1].y] : [x.y, y.y]
       if (Math.abs(gap[0]! - gap[1]!) > tolerance) off.push(`отступ ${gap[0]!.toFixed(0)} → ${gap[1]!.toFixed(0)}`)
-      if (x.s !== y.s) off.push(`стиль ${x.s} → ${y.s}`)
+      if (!sameStyle(x.s, y.s)) off.push(`стиль ${x.s} → ${y.s}`)
       if (off.length && !allowed(name, keyOf(x)) && !(before && allowed(name, keyOf(before[0])))) problems.push(`${keyOf(x).slice(0, 50)}: ${off.join(', ')}`)
       before = [x, y]
     }

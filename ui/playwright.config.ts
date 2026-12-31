@@ -3,7 +3,8 @@ import { defineConfig, devices } from '@playwright/test'
 const PORT = 3100
 const SCENARIOS = /scenarios\/.*\.spec\.ts/
 const LOOK = [/look\.spec\.ts/, /components\.spec\.ts/, /design\.spec\.ts/]
-const chrome = { ...devices['Desktop Chrome'], launchOptions: { executablePath: process.env.CHROMIUM_PATH || undefined } }
+/** Без хинтинга буквы имеют ту же ширину, что на macOS и телефонах */
+const chrome = { ...devices['Desktop Chrome'], launchOptions: { executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--font-render-hinting=none'] } }
 
 /** Сценарии идут по собранному сайту: сначала npm run build:demo */
 export default defineConfig({

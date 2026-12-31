@@ -50,7 +50,13 @@ test('2а. сортировка по цене, пустой список, ссы
 test('2б. при наведении и по жесту меняется фото', async ({ page, viewport }) => {
   await page.goto('/catalog/')
   const card = page.locator('.iso-product').first()
-  if (viewport!.width > 860) await card.locator('.iso-product__shots').hover({ position: { x: 20, y: 100 } })
+  if (viewport!.width > 860)
+    // Мышь двигаем, пока страница не оживёт
+    await expect(async () => {
+      await page.mouse.move(0, 0)
+      await card.locator('.iso-product__shots').hover({ position: { x: 20, y: 100 } })
+      await expect(card.locator('.iso-product__bars span').nth(1)).toHaveClass('is-on', { timeout: 500 })
+    }).toPass()
   else {
     const shots = card.locator('.iso-product__shots')
     await shots.dispatchEvent('touchstart', { touches: [{ identifier: 0, clientX: 150, clientY: 300 }] }).catch(() => {})

@@ -15,3 +15,6 @@ export const tile = (p: ProductCard, site: SiteCode, t: Dictionary) => ({
 })
 
 export const canBuy = (v: Variant) => v.status !== 'out'
+
+/** «Пальто, чёрный»: цвет внутри фразы с маленькой буквы, сокращения вроде DP EDF не трогаем */
+export const kind = ({ type, version }: Pick<ProductCard, 'type' | 'version'>) => `${type}, ${/^.\p{Ll}/u.test(version) ? version[0]!.toLowerCase() + version.slice(1) : version}`

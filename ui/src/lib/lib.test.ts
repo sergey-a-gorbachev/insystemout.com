@@ -1,4 +1,5 @@
 import { expect, test } from 'vitest'
+import { kind } from './product'
 import { filterTopics } from './search'
 import { sign, verify } from './signature'
 import { validate } from './useForm'
@@ -21,4 +22,8 @@ test('подпись Битрикса', () => {
   expect(verify(body, sign(body, 'other'), 'key')).toBe(false)
   expect(verify(body, null, 'key')).toBe(false)
   expect(verify(body, sign(body, ''), undefined)).toBe(false)
+})
+test('цвет внутри фразы', () => {
+  expect(kind({ type: 'Пальто', version: 'Хаяши серый' })).toBe('Пальто, хаяши серый')
+  expect(kind({ type: 'Джерси', version: 'DP EDF' })).toBe('Джерси, DP EDF')
 })
