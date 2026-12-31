@@ -65,3 +65,11 @@ test('категории текущего сайта сохранили адре
 test('несуществующая страница отвечает 404', async ({ request }) => {
   for (const href of ['/nope/', '/en/a/b/c/', '/catalog/cyberflex/killar/nope/', '/catalog/neoriental/killar/killar_1_0_black/', '/home/']) expect((await request.get(href)).status(), href).toBe(404)
 })
+
+test('шрифты кешируются надолго, фото товара отдаются в современном формате', async ({ request }) => {
+  const font = await request.get('/fonts/golos.woff2')
+  expect(font.headers()['cache-control']).toBe('public, max-age=31536000, immutable')
+  const html = await (await request.get('/')).text()
+  const photo = html.match(/\/_next\/image\/?\?url=[^"\s,]+/)![0].replaceAll('&amp;', '&')
+  expect((await request.get(photo, { headers: { accept: 'image/avif,image/webp' } })).headers()['content-type']).toBe('image/avif')
+})
