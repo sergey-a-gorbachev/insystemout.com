@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>InSystemOut, каталог</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.ct .who{display:flex;gap:var(--space-1);margin-bottom:var(--space-1)}.ct .who .iso-tab{flex:0 1 168px;padding-inline:var(--space-3)}
+.ct .cats{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:var(--space-1);scrollbar-width:none}.ct .cats::-webkit-scrollbar{display:none}
+.ct .cats .iso-option{gap:var(--space-3);padding-right:var(--space-3)}
+.ct .shop{display:grid;grid-template-columns:264px minmax(0,1fr);gap:0 var(--space-10);align-items:start}
+.ct .tools{grid-column:1/-1;padding:var(--space-4) 0 var(--space-5);border-top:2px solid var(--ink)}
+.ct .bar{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3) var(--space-5)}.ct .bar>label{margin-left:auto;flex:0 1 220px}
+.ct .cnt{font-weight:600}.ct .picked,.ct .opts{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2)}.ct .picked{margin-top:var(--space-4)}.ct .opts{padding-bottom:var(--space-5)}
+.iso-page.ct .fbtn,.iso-page.ct .done{display:none}
+.iso-page.ct .done{position:sticky;bottom:12px;z-index:4;width:100%;margin-top:var(--space-2)}
+.ct .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:var(--space-10) var(--space-5)}
+.ct .more{margin-top:var(--space-10);text-align:center}
+@container (max-width:1180px){.ct .cats .iso-option{gap:var(--space-2);padding-right:var(--space-2)}.ct .cats .iso-option img{width:52px}.ct .cats .iso-label{font-size:var(--fs-small);overflow-wrap:normal}.ct .cats{grid-template-columns:repeat(var(--m),minmax(0,1fr))}}
+@container (max-width:1000px){.ct .shop{display:block}.iso-page.ct .fbtn,.iso-page.ct .done{display:flex}.ct .side{display:none}.ct .side.open{display:block;margin:0 0 var(--space-8);padding:var(--space-1) var(--space-5) var(--space-5);background:var(--field)}.ct .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.iso-page.ct .iso-chip{min-height:48px}}
+@container (max-width:860px){.ct .cats{display:flex;overflow-x:auto;margin-right:calc(-1*var(--gutter));padding-right:var(--gutter)}.ct .cats .iso-option{flex:0 0 auto;width:auto;padding-right:var(--space-5)}.ct .cats .iso-label{white-space:nowrap}}
+@container (max-width:640px){.ct .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-6) var(--space-3)}.ct .bar{gap:var(--space-2)}.ct .bar>.fbtn{flex:0 1 auto;padding-inline:var(--space-4)}.ct .bar>label{flex:1 1 0}.ct .who .iso-tab{padding-inline:var(--space-1)}.ct .cnt{order:3;flex:1 1 100%}}
+</style>
+</helmet>
+<div class="iso-page ct">
+<dc-import name="SiteHeader" current="catalog" hint-size="100%,84px"></dc-import>
+
+
+
+<main class="iso-section iso-section--page">
+<nav class="iso-crumbs" aria-label="Хлебные крошки"><a href="Home.dc.html">Главная</a> / <sc-if value="{{inCat}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{reset}}">Каталог</button> / </sc-if>{{title}}</nav>
+<h1 class="iso-h1" style="margin: var(--space-4) 0 var(--space-6)">{{title}}</h1>
+<sc-if value="{{lead}}" hint-placeholder-val="{{false}}"><p class="iso-lead" style="margin: 0 0 var(--space-6); max-width: 48ch">{{lead}}</p></sc-if>
+<div style="margin-bottom: clamp(28px, 3.4cqw, 48px)">
+<div class="who" role="group" aria-label="Для кого"><sc-for list="{{tabs}}" as="b" hint-placeholder-count="3"><button class="iso-tab" type="button" onClick="{{b.pick}}" aria-pressed="{{b.on}}">{{b.name}}</button></sc-for></div>
+<div class="cats" role="group" aria-label="Категории" style="--n: {{catN}}; --m: {{catM}}"><sc-for list="{{cats}}" as="k" hint-placeholder-count="5"><button class="iso-option iso-option--photo" type="button" onClick="{{k.pick}}" aria-pressed="{{k.on}}"><img src="{{k.src}}" alt=""><span class="iso-label">{{k.name}}</span></button></sc-for></div>
+</div>
+<div class="shop">
+
+<div class="tools">
+<div class="bar">
+<button class="fbtn iso-btn iso-btn--m" type="button" onClick="{{toggle}}" aria-expanded="{{open}}"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 7h9M18 7h3M3 17h3M12 17h9M15 4v6M9 14v6"></path></svg>{{fText}}</button>
+<span class="cnt" aria-live="polite">{{count}}</span>
+<label><span class="iso-hidden">Сортировка</span><select class="iso-select" value="{{sort}}" onChange="{{setSort}}"><option value="">По порядку</option><option value="up">Сначала дешевле</option><option value="down">Сначала дороже</option></select></label>
+</div>
+<sc-if value="{{dirty}}" hint-placeholder-val="{{ false }}"><div class="picked">
+<sc-for list="{{picked}}" as="p" hint-placeholder-count="0"><button class="iso-tag" type="button" onClick="{{p.off}}" aria-label="{{p.aria}}">{{p.label}}<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="2"><path d="M2 2l10 10M12 2L2 12"></path></svg></button></sc-for>
+<button class="iso-link" type="button" onClick="{{reset}}">Сбросить все</button>
+</div></sc-if>
+</div>
+
+<div class="{{sideCls}}" role="group" aria-label="Фильтры">
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="8">
+<div class="iso-acc">
+<h2><button class="iso-acc__btn iso-acc__btn--s" type="button" onClick="{{g.flip}}" aria-expanded="{{g.open}}"><span>{{g.name}}{{g.num}}</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="{{g.mark}}"></path></svg></button></h2>
+<sc-if value="{{g.open}}" hint-placeholder-val="{{ true }}"><div class="opts">
+<sc-for list="{{g.opts}}" as="o" hint-placeholder-count="4"><button class="iso-chip" type="button" onClick="{{o.pick}}" aria-pressed="{{o.on}}" disabled="{{o.none}}"><sc-if value="{{o.dot}}" hint-placeholder-val="{{ false }}"><span class="iso-rare" style="background: {{o.dot}}"></span></sc-if>{{o.label}}</button></sc-for>
+</div></sc-if>
+</div>
+</sc-for>
+<a class="iso-link" href="Sizes.dc.html" style="display: inline-block; margin-top: var(--space-4)">Размерная сетка</a>
+<button class="done iso-btn iso-btn--m" type="button" onClick="{{toggle}}">{{doneText}}</button>
+</div>
+
+<div>
+<div class="grid">
+<sc-for list="{{ghosts}}" as="g" hint-placeholder-count="0"><div aria-hidden="true"><div class="iso-photo iso-wait"></div><div class="iso-wait" style="height: 24px; margin-top: var(--space-3)"></div><div class="iso-wait" style="width: 60%; height: 18px; margin-top: var(--space-2)"></div></div></sc-for>
+<sc-for list="{{items}}" as="p" hint-placeholder-count="12">
+<a class="{{p.cls}}" href="{{p.href}}" onClick="{{p.click}}">
+<div class="iso-product__shots iso-photo" onMouseMove="{{p.move}}" onMouseLeave="{{p.leave}}" onTouchStart="{{p.ts}}" onTouchEnd="{{p.te}}">
+<sc-for list="{{p.shots}}" as="v" hint-placeholder-count="1"><img src="{{v.src}}" alt="{{v.alt}}" loading="lazy" draggable="false" style="opacity: {{v.o}}"></sc-for>
+<span class="iso-product__bars" aria-hidden="true"><sc-for list="{{p.shots}}" as="v" hint-placeholder-count="3"><span class="{{v.bar}}"></span></sc-for></span>
+</div>
+<span class="iso-product__row"><span class="iso-subtitle">{{p.name}}</span><span class="iso-product__price">{{p.price}}</span></span>
+<span class="iso-product__sub">{{p.sub}}</span>
+<span class="iso-product__level"><span class="iso-rare" style="background: {{p.color}}"></span>{{p.level}}</span>
+</a>
+</sc-for>
+</div>
+
+<sc-if value="{{empty}}" hint-placeholder-val="{{ false }}">
+<div style="padding: var(--space-10) 0 var(--space-6)"><p class="iso-title" style="margin: 0 0 var(--space-4)">{{emptyText}}</p><button class="iso-btn iso-btn--m" type="button" onClick="{{emptyGo}}">{{emptyBtn}}</button></div>
+</sc-if>
+<sc-if value="{{more}}" hint-placeholder-val="{{ true }}">
+<div class="more"><button class="iso-btn" type="button" onClick="{{showMore}}">{{moreText}}</button></div>
+</sc-if>
+</div>
+</div>
+</main>
+
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3100}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.blank = { size: [], g: [], type: [], method: [], level: [], cat: '', show: 12 }; const M = { cyber: 'Киберфлекс', orient: 'Неориентал', gear: 'Экипировка' }[p && p.method]; this.own = M || ''; this.state = { ...this.blank, method: M ? [M] : [], sort: '', open: false, flip: {}, hv: '', vi: 0, tab: 0 };
+    try { const j = JSON.parse(sessionStorage.getItem('iso-cat') || 'null'); if (j && Date.now() - j.t < 15000) { this.state.cat = j.cat; this.state.tab = 'uwm'.indexOf(j.cat[0]); } } catch (e) {}
+  }
+  data() {
+    // name, colour, price (0 = out of stock), type, for whom, method, level, pictures, sizes, address
+    return [
+      ['Нереус 1.0', 'Чёрный', 57970, 'Пальто', 'm', 'Киберфлекс', 'Epic', '1e9c9e61b86c66dad8a36c0993d088c0 336223f61d5772286213b5ae1d4e29a9 8b1017b553fc2213feeb8d795a88f101', 'S M L XL', 'Nereus:1'],
+      ['Нереус 1.0', 'Чёрный', 37490, 'Пальто', 'm', 'Киберфлекс', 'Rare', 'e04bbb6290fd665cd01e7778b6a5d8e7 ef0c8e1e2e40f8cd6b966b5e441eab45 7f0b55536083cd9e799c6f18e73a23a1', 'S M L XL', 'Nereus'],
+      ['Астрея 1.0', 'Чёрный', 19770, 'Платье', 'w', 'Киберфлекс', 'Epic', '02b188f2a5cf9eb8cb0d14e1c414bbf8 54d6f93ff1b3864421d1988044015dc3 aa6148ae7c8f84b9a6395a52d2402d03', '2XS XS S M', 'cyberflex/astrea/astrea-1-0-chernyy/'],
+      ['Атэн 1.0', 'DP Kitchen', 9970, 'Джерси', 'm', 'Киберфлекс', 'Collab', '0e8229f1fda2844f2aa0cf56284b2283 42f53e5c2f2327bbe319c6c9f5518326 dac9caadc9a2e7842d26c9767d568d6b', 'S M L XL', 'cyberflex/aten/aten-1-0-dp-kitchen/'],
+      ['Огивара 1.0', 'Хаяши серый', 31970, 'Пальто', 'm', 'Неориентал', 'Epic', 'c8fc1c0183c4dbf401902147bde286dc ff638496e35eb3882374f9e7a5d6270d a6589b3f38fe1077cfed790083bbc221', 'XS S M L XL', 'Main'],
+      ['Киллар 1.0', 'RN Красный', 11970, 'Худи', 'u', 'Киберфлекс', 'Collab', '0bd79bef20540d9f4a03f5e9890c1fde fa4e5242e7218082eee6d3219971f5c3 0840a48f9a1cc379797fdaec107dcac9', 'XS S M L XL', 'cyberflex/killar/killar_1_0_rrraaen_red/'],
+      ['Медея 1.0', 'Космическая лазурь', 4470, 'Кроп-топ', 'w', 'Киберфлекс', 'Rare', '47befa9db5f4a1e29fea8428a54fe2ee 687c669438f3cca7fc6f7f3b305a6724 bf23c0f56039e26235590950eaadafd1', 'XS S M L', 'cyberflex/medea/medea_1_0_space_azure/'],
+      ['Накамура 1.0', 'T400 Чёрный', 13970, 'Кимоно', 'u', 'Неориентал', 'Rare', '0d3e7fdd3cb0799a3b122e97ef07137d f75f1509b798718ec8504b43092fa6ba b778cc027c9125efd501e7d1e584de1d', 'XS S M L XL', 'neoriental/nakamura/nakamura-1-0-t400-black/'],
+      ['Атэн 1.0', 'DP EDF', 9970, 'Джерси', 'm', 'Киберфлекс', 'Collab', '91114c91474b5a6c367e1feb6bc58fb3 352659c9dff186d38b574161b0e6c4ce d44d17c158126493d9439b354cd890e0', 'S M L XL', 'cyberflex/aten/aten-1-0-dp-edf/'],
+      ['Киллар 1.0', 'Лиловый разлом', 9970, 'Худи', 'w', 'Киберфлекс', 'Epic', 'ed52087a5349bcec2385b4680ff9344d fd3d3a0ee2428662097aa52f4f599efc 65e143be221a66d81dd40ce34cb9ec3b', 'S M L', 'cyberflex/killar/killar_1_0_lilac_rift/'],
+      ['Сигун 1.0', 'T400 Чёрный', 12470, 'Брюки', 'u', 'Неориентал', 'Rare', 'b7ff0039dd40e84a608ca9abd2b9d5fd df64415e7fea96f975fb7a1d698ae3f3 ba43086566f9e28733a011e00f47e540', 'XS S M L XL', 'neoriental/sigyn_1_0_wip/sigyn_1_0_t400_black/'],
+      ['Мидас 1.1', 'Ржавчина', 7970, 'Футболка', 'u', 'Киберфлекс', 'Epic', 'cce6e18956c7664db6ae9c26ca8dfc7d f7dcedb5402837420d3bcf467104cd1a ce6483cc8b922d7ef580722ad6e3e740', 'XS S M L XL', 'cyberflex/midas/midas_1_1_rust/'],
+      ['Энио 1.0', 'Чёрный', 3970, 'Кроп-топ', 'w', 'Киберфлекс', 'Base', '7505dacc854332ddda4a60acaec2463e ce673dffdaa2dd5e5fddf72d39ca0720 d844e1e71f046e047f4a50b1bacd91e8', '2XS XS S M L', 'cyberflex/enyo/enyo-1-0-black/'],
+      ['Аполло 1.0', 'Чёрный', 29970, 'Куртка', 'm', 'Киберфлекс', 'Rare', '07372e64fc6ea753d8b73b1272aee2eb e149d2bfbc56f6b05939c7604da3d936 6c7c887d70599dfc642933779625da59', 'S M L XL', 'cyberflex/apollo/apollo-1-0-black/'],
+      ['Немиро 1.0', 'Го-Джирра', 4970, 'Футболка', 'u', 'Неориентал', 'Collab', 'c202ae0f7fc6272f240e713e1f9d3de7 9e69770407be72825d0055bb96093d08 5586f7659b07f46e67b3f04c9a9bead4', 'L', 'neoriental/nemiro/nemiro_1_0_go_jirra/'],
+      ['Асаро 1.0', 'Чёрный', 4970, 'Майка', 'm', 'Неориентал', 'Rare', 'ea077c6c71b98c37043423cf72d3e4fd 51986be44a892b58f24d77f9ce2777ad 2afd23d5ef6d28eb9e9bca54a8847740', 'XS S M L XL', 'neoriental/asaro/asaro_1_0_black/'],
+      ['Накамура 1.0', 'Хаяши серый', 19970, 'Кимоно', 'u', 'Неориентал', 'Epic', 'a296adc18fbfc340b1b0b690701509cd f7fa17d23f6e38aae88a6aa9ffdfa70e 0e0ad2a113635671c0dfe2d47f85d2b3', 'XS S M L XL', 'neoriental/nakamura/nakamura-1-0-hayashi-grey/'],
+      ['Медея 1.0', 'Пурпурный туман', 4970, 'Кроп-топ', 'w', 'Киберфлекс', 'Rare', '891e9606716b5acb4909450d312e1c0b 41a65d7cbd8a43e5a18a020bcb554cb9 1cc4b30794b7ff2b1e01a6e4efef692e', 'XS S M L', 'cyberflex/medea/medea_1_0_purple_haze/'],
+      ['Фьюзер 1.0', 'Сигнал', 4970, 'Балаклава', 'u', 'Экипировка', 'Rare', '0a170919523d8c68533bdd3dcc35ebf5 9c3772d67f03c789323d154743424036 ffe096131d76fda89db4cd7535184049', '', 'equipment/fuser/fuser_1_0_signal_black/'],
+      ['Атэн 1.0', 'Белый', 7940, 'Джерси', 'm', 'Киберфлекс', 'Rare', 'bcb22d4b3c8725aa5bf2c8b94d330d16 aba2416565ce8358213412ab995f1473 db80fe3d32470663594e2ed599b5014e', 'S M L XL', 'cyberflex/aten/aten-1-0-grafit/'],
+      ['Кали 1.0', 'Чёрный', 1970, 'Чокер', 'w', 'Экипировка', 'Base', '7d5ece7e9f6f19bca6fd68b68725441e 6cc9224765357cd56c10a497991eae4c e3abb078cff677b69c7a36cf2a733f48', '', 'equipment/kali/kali-1-0-black/'],
+      ['Киллар 1.0', 'Ржавчина', 11970, 'Худи', 'u', 'Киберфлекс', 'Epic', '60998512b094437131c7b4b575fb312d 15e7d5dcbebff8fa2afc4ebb98516cd4 40cfaaec3013deb80ca6868729373692', 'XS S M L XL', 'cyberflex/killar/killar_1_0_rust/'],
+      ['Ханкер 1.0', 'Чёрный', 13500, 'Брюки', 'm', 'Киберфлекс', 'Rare', '14915cf06154b0fc02d7f7a8f6c0ab05 f6099c755912b5f95ab34142f75f196c b7d55a69192989a123c2a7e08f16cea3', 'S M L XL', 'cyberflex/hunker/hunker-1-0-black/'],
+      ['Одас 1.0', 'Чёрный', 3970, 'Свитшот', 'm', 'Киберфлекс', 'Base', 'd72a528a20ab383ae0549cf60323e668 980c38d34fa0edbce0e71c1e3f6db354 caddfd6db23caa0b68aea2729794f9ff', 'S M L XL', 'cyberflex/odas/odas_beta_black/'],
+      ['Медея 1.0', 'BR Желейный паук', 4970, 'Кроп-топ', 'w', 'Киберфлекс', 'Collab', 'c1dd54239e141333c5a948551ef57cb4 0f98f52c53fbe0ef059a13f24fb0f190 420ff4442616561919f25af686be6a4c', 'XS S M L', 'cyberflex/medea/medea_1_0_br_jelly_spider/'],
+      ['Киллар 1.0', 'RN Зелёный', 11970, 'Худи', 'u', 'Киберфлекс', 'Collab', '0e9b32907a4874b9e1ef0cca6beb8ed4 9f4dac4661a315f0853e4e3840891552 15b6ed542528f10bc956636aa99d4a6c', 'XS S M L XL', 'cyberflex/killar/killar_1_0_rrraaen_green/'],
+      ['Немиро 1.1', 'Чёрный восход', 5990, 'Футболка', 'u', 'Неориентал', 'Rare', '3c8cbbcd3cca4d526b3ee6bdcbf9aa8b 19aea1b1e7916abc70a260a07ffc2488 2036367c06c79a82bd5e35df08c4dadb', 'S M L XL', 'neoriental/nemiro/nemiro-1-1-sunrise-black/'],
+      ['Адам 1.0', 'Чёрный', 12470, 'Фартук', 'u', 'Экипировка', 'Rare', '37e6ea5f5f42c968adcaeacf81e44475 62e78dcb625c774baf86deb3822a0120 c7d843ee5903c08939cdf0880ddc08e6', '', 'equipment/adam/adam_1_0_grafit/'],
+      ['Киллар 2.0', 'Серый', 9970, 'Худи', 'u', 'Киберфлекс', 'Rare', '780955404df80a4deea4e4e51cd089d4 f8b75618df28c238ab30b492172ff752 4eaf24a4006c575d0739703755db7c34', 'XS S M L XL', 'cyberflex/killar/killar_2_0_nullstorm/'],
+      ['Якиимо 1.0', 'Дымный серый', 4500, 'Футболка', 'u', 'Неориентал', 'Base', '5f1b6b03d60d5a636b63c746b0374253 c8f6f923687c9a56ae5013ab4d52a66a 4d23c1dc08534c549791ad327fb9f9cb', 'XS S M L XL', 'neoriental/yakiimo/yakiimo_1_0_smoke_gray/'],
+      ['Медея 1.0', 'Эко глитч', 4970, 'Кроп-топ', 'w', 'Киберфлекс', 'Rare', 'c4a9aea76f9d59ba5c2a0bb531c9006d db9706e9bc64bed954eefea4f132b011 cffbdfe0dc59d0a188b7f364f8b6a66c', 'XS S M L', 'cyberflex/medea/medea_1_0_eco_glitch/'],
+      ['Киллар 2.0', 'Чёрный', 9970, 'Худи', 'u', 'Киберфлекс', 'Rare', '7240cfc9b29c320f71c7810be5eac2ac 61cca3f19ce5bfae90e015777e5a4198 82388bbbc2db072b52d84d989cdab48f', 'XS S M L XL', 'cyberflex/killar/killar_2_0_black/'],
+      ['Зиппин 1.0', 'Металл белый', 970, 'Ретрактор', 'u', 'Экипировка', 'Base', '8084e6994ffe72ad96b3b461296844ad dd52af169b00386ef0d1d9f0081af441', '', 'equipment/zippin/zippin-1-0-metal-white/'],
+      ['Киллар 1.0', 'Чёрный', 5970, 'Худи', 'u', 'Киберфлекс', 'Base', '13c20e7b78b9277944e56669118ac485 82ce76cf483fd2b5df400903c46d50ff 5ae681f1d38a8cecfd4242f56326683b', 'XS S M L XL', 'cyberflex/killar/killar_1_0_black/'],
+      ['Аполло 1.0', 'Бронза', 0, 'Куртка', 'm', 'Киберфлекс', 'Legend', '1d6e8886fdfc19ba7242ba0bc0070b52 bdbe64218dc0996970cb3b74acfb0c10 2ceedf46869c291fe0bfc50245f60190', 'S M L XL', 'cyberflex/apollo/apollo-1-0-bronze/'],
+      ['Нереус 1.0', 'Лунная пыль', 0, 'Пальто', 'm', 'Киберфлекс', 'Legend', '27ee893d1cd3a119a04c56b9e561d9ac 5b6393e522ce81ece9629ad77763a455 efd687ceda85603d162f0bd4dc9147e2', 'S M L XL', 'NereusMoon']
+    ].map(([name, tone, cost, type, g, method, level, pics, sizes, u]) => ({ name, tone, cost, type, g, method, level, pics: pics.split(' '), size: sizes.split(' '), u }));
+  }
+  view(id, vi) { if (this.state.hv !== id || this.state.vi !== vi) this.setState({ hv: id, vi }); }
+  renderVals() {
+    const s = this.state, all = this.data(), site = 'https://insystemout.com', b = site + '/service/codex/';
+    const C = { Base: '#ffffff', Rare: '#2fa4ec', Epic: '#b03cff', Collab: '#5fe08a', Legend: '#ffd02e' };
+    const Lv = { Base: 'Базовый', Rare: 'Редкий', Epic: 'Эпический', Collab: 'Коллаб', Legend: 'Легендарный' }, Gn = { m: 'Мужской', w: 'Женский', u: 'Унисекс' };
+    const G = [
+      ['Размер', 'size', ['2XS', 'XS', 'S', 'M', 'L', 'XL']], ['Пол', 'g', ['m', 'w', 'u']],
+      ['Верхняя одежда', 'type', ['Куртка', 'Пальто', 'Кимоно']], ['Верх', 'type', ['Платье', 'Футболка', 'Джерси', 'Кроп-топ', 'Худи', 'Свитшот', 'Майка']],
+      ['Низ', 'type', ['Брюки']], ['Аксессуары', 'type', ['Чокер', 'Балаклава', 'Фартук', 'Ретрактор']],
+      ['Метод', 'method', ['Киберфлекс', 'Неориентал', 'Экипировка']], ['Редкость', 'level', ['Base', 'Rare', 'Epic', 'Collab', 'Legend']]
+    ];
+    const keys = ['size', 'g', 'type', 'method', 'level'], nm = (k, v) => k === 'g' ? Gn[v] : k === 'level' ? Lv[v] : v;
+    const fits = (x, k, v) => k === 'size' ? x.size.includes(v) : x[k] === v;
+    const [cg, ct] = s.cat ? s.cat.split('|') : ['', ''], inC = (x) => !cg || (x.g === cg && (!ct || x.type === ct));
+    const pass = (x, skip) => inC(x) && keys.every((k) => k === skip || !s[k].length || s[k].some((v) => fits(x, k, v)));
+    const flipV = (k, v) => this.setState({ show: 12, [k]: s[k].includes(v) ? s[k].filter((y) => y !== v) : s[k].concat(v) });
+    const K = [
+      ['u', 'Унисекс', [['', 'Все унисекс', 'Одежда унисекс', 'a296adc18fbfc340b1b0b690701509cd'], ['Футболка', 'Футболки', 'Футболки унисекс', '3c8cbbcd3cca4d526b3ee6bdcbf9aa8b'], ['Брюки', 'Брюки', 'Брюки унисекс', 'b7ff0039dd40e84a608ca9abd2b9d5fd'], ['Кимоно', 'Кимоно', 'Кимоно унисекс', '0d3e7fdd3cb0799a3b122e97ef07137d'], ['Худи', 'Худи', 'Худи унисекс', '60998512b094437131c7b4b575fb312d']]],
+      ['w', 'Женские', [['', 'Все женское', 'Женская одежда', '02b188f2a5cf9eb8cb0d14e1c414bbf8'], ['Кроп-топ', 'Кроп-топы', 'Женские кроп-топы', '47befa9db5f4a1e29fea8428a54fe2ee'], ['Худи', 'Худи', 'Женские худи', 'ed52087a5349bcec2385b4680ff9344d']]],
+      ['m', 'Мужские', [['', 'Все мужское', 'Мужская одежда', '07372e64fc6ea753d8b73b1272aee2eb'], ['Джерси', 'Джерси', 'Мужские джерси', '91114c91474b5a6c367e1feb6bc58fb3'], ['Футболка', 'Футболки', 'Мужские футболки', 'cce6e18956c7664db6ae9c26ca8dfc7d'], ['Брюки', 'Брюки', 'Мужские брюки', '14915cf06154b0fc02d7f7a8f6c0ab05'], ['Пальто', 'Пальто', 'Мужские пальто', 'e04bbb6290fd665cd01e7778b6a5d8e7'], ['Свитшот', 'Свитшоты', 'Мужские свитшоты', 'd72a528a20ab383ae0549cf60323e668'], ['Майка', 'Майки', 'Мужские майки', 'ea077c6c71b98c37043423cf72d3e4fd']]]
+    ];
+    const setCat = (cat) => this.setState({ ...this.blank, cat });
+    const cur = cg ? K.find((k) => k[0] === cg)[2].find((k) => k[0] === ct) : null;
+    const noMen = cur && !all.some(inC);
+    let list = all.filter((x) => pass(x));
+    if (s.sort) list = list.slice().sort((a, c) => { if (!a.cost || !c.cost) return (a.cost ? 0 : 1) - (c.cost ? 0 : 1); return s.sort === 'up' ? a.cost - c.cost : c.cost - a.cost; });
+    const word = (n) => { const d = n % 10, h = n % 100; return n + (d === 1 && h !== 11 ? ' вещь' : d > 1 && d < 5 && (h < 12 || h > 14) ? ' вещи' : ' вещей'); };
+    const rest = list.length - s.show, picked = [];
+    keys.forEach((k) => s[k].forEach((v) => picked.push({ label: nm(k, v), aria: 'Убрать фильтр ' + nm(k, v), off: () => flipV(k, v) })));
+    if (cur) picked.unshift({ label: cur[2], aria: 'Убрать категорию ' + cur[2], off: () => this.setState({ cat: '', show: 12 }) });
+    const wait = !!this.props.wait;
+    const cn = K[s.tab][2].length, lead = !cur && this.own && s.method.length === 1 && s.method[0] === this.own ? { 'Киберфлекс': 'Идеи Матрицы и киберпанка с элементами мотокультуры и Y2K для уличной среды.', 'Неориентал': 'Культурные коды Востока и восточный футуризм под современный город.', 'Экипировка': 'Аксессуары и девайсы, усиливающие функциональность или стиль образа.' }[this.own] : '';
+    return {
+      catN: Math.max(5, cn), catM: cn > 5 ? 4 : 5,
+      title: cur ? cur[2] : lead ? this.own : 'Каталог', inCat: !!cur || !!lead, lead,
+      tabs: K.map(([g, name], i) => ({ name, on: i === s.tab, pick: () => this.setState({ tab: i }) })),
+      cats: K[s.tab][2].map(([ty, name, , pic]) => { const id = K[s.tab][0] + '|' + ty, on = s.cat === id; return { name: name === 'Пальто' ? { ru: 'Пальто', en: 'Coats', de: 'Mäntel', zh: '大衣' }[this.lang()] : name, src: '/_blob/' + pic, on, pick: () => setCat(on ? '' : id) }; }),
+      emptyText: noMen ? 'Отдельных моделей здесь сейчас нет, есть унисекс' : 'Таких вещей пока нет', emptyBtn: noMen ? 'Показать футболки унисекс' : 'Показать все вещи', emptyGo: () => noMen ? this.setState({ ...this.blank, cat: 'u|Футболка', tab: 0 }) : this.setState({ ...this.blank }),
+      groups: G.filter((g) => !cur || ['size', 'method', 'level'].includes(g[1])).map(([name, k, vals]) => {
+        const n = vals.filter((v) => s[k].includes(v)).length, open = s.flip[name] === undefined ? true : s.flip[name];
+        return { name, open, num: n ? ', ' + n : '', mark: open ? 'M3 12l6-6 6 6' : 'M3 6l6 6 6-6', flip: () => this.setState({ flip: { ...s.flip, [name]: !open } }),
+          opts: vals.map((v) => { const on = s[k].includes(v), none = !on && !all.some((x) => pass(x, k) && fits(x, k, v)); return { label: nm(k, v), on, none, dot: k === 'level' ? C[v] : '', pick: () => flipV(k, v) }; }) };
+      }),
+      picked, dirty: picked.length > 0, reset: () => this.setState({ ...this.blank }),
+      open: s.open, toggle: () => this.setState({ open: !s.open }), sideCls: s.open ? 'side open' : 'side', fText: 'Фильтры' + (picked.length ? ', ' + picked.length : ''), doneText: list.length ? 'Показать ' + word(list.length) : 'Ничего не найдено',
+      sort: s.sort, setSort: (e) => this.setState({ show: 12, sort: e.target.value }), count: wait ? 'Загружаем вещи' : word(list.length),
+      empty: !list.length && !wait, more: rest > 0 && !wait, ghosts: wait ? Array(12).fill({}) : [], moreText: 'Показать ещё ' + Math.min(rest, 12), showMore: () => this.setState({ show: s.show + 12 }),
+      items: list.slice(0, wait ? 0 : s.show).map((x) => {
+        const id = x.pics[0], n = x.pics.length, cur = s.hv === id ? Math.min(s.vi, n - 1) : 0, alt = x.type + ' ' + x.name + ', ' + x.tone;
+        return {
+          name: x.name, sub: x.type + ', ' + x.tone, level: Lv[x.level], color: C[x.level],
+          price: x.cost ? x.cost.toLocaleString('ru-RU') + ' ₽' : 'Нет в наличии', cls: x.cost ? 'iso-product' : 'iso-product is-out',
+          href: x.u.includes('/') ? site + '/catalog/' + x.u : x.u.split(':')[0] + '.dc.html',
+          shots: x.pics.map((q, i) => ({ src: '/_blob/' + q, alt: i ? '' : alt, o: i === cur ? 1 : 0, bar: i === cur ? 'is-on' : '' })),
+          // like the current site: left half shows the second picture, right half the third
+          move: (e) => { if (Date.now() - (this.touched || 0) < 900) return; const r = e.currentTarget.getBoundingClientRect(); this.view(id, n < 3 ? 1 : e.clientX - r.left < r.width / 2 ? 1 : 2); },
+          leave: () => this.view('', 0),
+          ts: (e) => { this.tx = e.touches[0].clientX; this.swiped = false; this.touched = Date.now(); },
+          te: (e) => { const d = e.changedTouches[0].clientX - this.tx; this.touched = Date.now(); if (Math.abs(d) > 28) { this.swiped = true; this.view(id, (cur + (d < 0 ? 1 : n - 1)) % n); } },
+          click: (e) => { if (this.swiped && Date.now() - this.touched < 600) e.preventDefault(); this.swiped = false; if (x.u === 'Nereus:1') try { sessionStorage.setItem('iso-nereus', JSON.stringify({ v: 1, t: Date.now() })); } catch (q) {} }
+        };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Связь</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.fq .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-1)}
+@container (max-width:1180px){.fq .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (max-width:600px){.fq .cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+</helmet>
+<div class="iso-page fq">
+<dc-import name="SiteHeader" current="" hint-size="100%,84px"></dc-import>
+
+<div class="iso-section iso-section--steel iso-section--s">
+<nav class="iso-subnav" aria-label="Справка"><a href="Faq.dc.html">Частые вопросы</a><a href="Order.dc.html">Заказ</a><span aria-current="page">Связь</span><a href="Company.dc.html">Компания</a></nav>
+<div class="iso-head">
+<h1 class="iso-display">Связь</h1>
+<p class="iso-lead" style="max-width: 34ch">Пишите в любое время. В нерабочие часы ответим в ближайший рабочий день.</p>
+</div>
+</div>
+
+<section class="cards iso-section iso-section--lime iso-section--s" aria-label="Контакты">
+<a class="iso-info" href="mailto:insystemout@yandex.ru">Служба поддержки<span class="iso-info__key iso-subtitle">insystemout@yandex.ru</span>Пн–Пт, 11:00–20:00 (МСК)</a>
+<a class="iso-info" href="tel:+79183677103">Телефон<span class="iso-info__key iso-subtitle">+7 918 367-71-03</span>Срочные вопросы заказа и доставки в рабочее время</a>
+<a class="iso-info" href="AccountAppeals.dc.html">Личный кабинет<span class="iso-info__key iso-subtitle">Обращения</span>История переписки остаётся в аккаунте</a>
+<div class="iso-info">Мы в социальных сетях<span style="display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-5)"><a class="iso-info__key iso-subtitle" href="https://t.me/insystemoutnews">Телеграм</a><a class="iso-info__key iso-subtitle" href="https://vk.com/isowear">ВКонтакте</a></span></div>
+</section>
+
+<main class="iso-split">
+<div class="iso-split__side" role="group" aria-label="Темы">
+<sc-for list="{{topics}}" as="t" hint-placeholder-count="3"><button class="iso-tab iso-tab--wide" type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}">{{t.name}}</button></sc-for>
+</div>
+<div>
+<h2 class="iso-h2">{{name}}</h2>
+<p class="iso-lead" style="margin: var(--space-5) 0 0; max-width: 44ch">{{lead}}</p>
+<sc-for list="{{blocks}}" as="k" hint-placeholder-count="3"><section class="iso-row">
+<h3 class="iso-title">{{k.h}}</h3>
+<div>
+<sc-if value="{{k.p}}" hint-placeholder-val="{{false}}"><p class="iso-body-l" style="margin: 0 0 var(--space-3)">{{k.p}}</p></sc-if>
+<sc-for list="{{k.li}}" as="i" hint-placeholder-count="4"><div class="iso-item iso-body-l" style="margin-bottom: var(--space-2)"><span class="iso-item__dot" aria-hidden="true"></span><p>{{i.t}}</p></div></sc-for>
+<sc-if value="{{k.e}}" hint-placeholder-val="{{false}}"><p class="iso-body-l" style="margin: var(--space-4) 0 0">{{k.e}}</p></sc-if>
+</div>
+</section></sc-for>
+<a class="iso-btn" href="{{ctaHref}}" style="margin-top: var(--space-8)">{{cta}}</a>
+</div>
+</main>
+
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { t: 0 }; this.land(); }
+  data() { return [["Дистрибьюторы", "Ищем площадки, которые понимают дропы и бережно показывают вещи.", [["Кого мы ищем", "", ["Концепт-сторы, селективные бутики, сильные e-com площадки.", "Команды с опытом работы дропами и ограниченными тиражами.", "Партнёров, разделяющих и уважающих наш подход, готовых к бережной визуальной подаче."], ""], ["Что написать", "Если вы заинтересованы в сотрудничестве, напишите нам на почту и уточните:", ["регион или регионы;", "формат магазина;", "ссылки на витрины, сайты, соцсети;", "ориентировочный объём и сроки запуска."], ""]], "Написать на почту", "mailto:insystemout@yandex.ru"], ["Партнёрство", "Мы открыты к совместным работам, коллаборациям и спецпроектам. Если ваша идея делает хомо сапиенс умнее и красивее, мы на одной частоте.", [["Форматы", "", ["Коллаборация (уровень редкости «Коллаб»): совместные брендированные модули, капсулы, аксессуары и плагины в лимитированных дропах.", "Контент и медиа: кампании, лукбуки, видео и музыка, иммерсивные истории с чит-кодами и идеями из Codex.", "События и пространства: поп-апы, инсталляции, арт-показы, перформансы, лекции и воркшопы.", "Технологии и материалы: устойчивые ткани, инженерные узлы, эксперименты с посадкой и вентиляцией. Без «магии», только проверяемые решения."], ""], ["Кого мы ищем", "", ["Бренды, художников и пространства, близкие к эстетике sci-fi и ценностям устойчивости.", "Партнёров, умеющих работать с дроп-логикой и ограниченными тиражами.", "Команды с сильной визуальной культурой и этикой производства.", "Площадки, понятные нашей аудитории."], ""], ["Что указать в заявке", "", ["идея и цель;", "формат: капсула, плагин, ивент, контент;", "метод (Киберфлекс или Неориентал) и предполагаемые модули;", "тираж и сроки;", "бюджет и модель расчётов;", "рынок и регион;", "примеры работ и ссылки."], "Форма откроется после входа в аккаунт. Можно и просто написать на insystemout@yandex.ru."]], "Заполнить заявку", "https://insystemout.com/auth/"], ["Карьера", "Мы строим InSystemOut как живую систему: бренд, лабораторию и инструмент, который помогает человеку быть умнее, гибче и красивее в реальном мире. Для этого нам нужны люди, а не «ресурсы».", [["Продукт и одежда", "", ["дизайнеры одежды (модульные системы, техвещи, киберпанк и футуристичная эстетика)."], ""], ["Визуал и медиа", "", ["графические дизайнеры;", "фотографы, видеографы, режиссёры и монтажёры;", "motion-дизайнеры;", "копирайтеры и сторителлеры, умеющие работать с нейросетями, идеями и мифологией бренда."], ""], ["Цифра и продукт", "", ["продуктовые дизайнеры (UX/UI) и веб-разработчики;", "специалисты по e-commerce и аналитике;", "разработчики внутренних инструментов, интеграций и автоматизаций."], ""], ["Операции и производство", "", ["продакт-менеджеры (производство, контроль качества, сроки)."], ""], ["Партнёры-производства", "", ["швейные цеха и мастерские, готовые работать с небольшими сериями и сложными конструкциями;", "экспериментальные лаборатории по материалам и фурнитуре."], "Не увидели свою роль, но чувствуете, что можете усилить систему? Всё равно напишите. Мы думаем категориями модулей, а не должностей."], ["Что для нас важно", "", ["интерес к футуризму, системному дизайну и модульной логике;", "этика производства и уважение к человеку, который будет носить вещь;", "аккуратность и ответственность в работе;", "готовность работать дропами, итерациями и на длинную дистанцию."], "Формат обсуждаем: проектная занятость, партнёрство, частичная или полная вовлечённость. География не критична, важны качество и коммуникация."], ["Как откликнуться", "Напишите через личный кабинет и укажите:", ["кто вы и чем занимаетесь сейчас;", "в чём видите свою роль в InSystemOut;", "страну и город;", "желаемый формат сотрудничества;", "ссылки на портфолио, кейсы, проекты;", "коротко: какую часть системы хотите взять на себя."], "Мы читаем все отклики. Если ваш профиль резонирует с задачами текущего или следующего дропа, вернёмся к вам и продолжим диалог."]], "Откликнуться", "AccountAppeals.dc.html"]]; }
+  renderVals() {
+    const s = this.state, b = 'https://insystemout.com/service/codex/', D = this.data(), c = D[s.t];
+    return {
+      name: c[0], lead: c[1], cta: c[3], ctaHref: c[4],
+      blocks: c[2].map(([h, p, li, e]) => ({ h, p, e, li: li.map((t) => ({ t })) })),
+      topics: D.map(([name], i) => ({ name, on: i === s.t, pick: () => this.setState({ t: i }) }))
+    };
+  }
+}
+</script>
+</body>
+</html>

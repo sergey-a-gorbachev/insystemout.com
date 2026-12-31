@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Личный кабинет</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.ac .rank{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-1)}
+.ac .rank .iso-meter{margin-top:var(--space-3)}
+.ac .ord{border-bottom:1px solid var(--line-light)}
+.iso-page .ac .ordh{display:grid;grid-template-columns:120px minmax(0,1fr) auto auto;gap:var(--space-2) var(--space-6);align-items:center;width:100%;min-height:80px;padding:var(--space-3) 0}
+.ac .ordb{padding:var(--space-2) 0 var(--space-8)} .ac .ordb .iso-line--s{border-color:var(--line-light)}
+.ac .acts{display:flex;flex-wrap:wrap;gap:var(--space-3) var(--space-6);align-items:center;margin-top:var(--space-6)}
+@container (max-width:860px){.ac .rank{grid-template-columns:minmax(0,1fr)} .iso-page .ac .ordh{grid-template-columns:minmax(0,1fr) auto} .ac .ordh>:nth-child(2n){justify-self:end;text-align:right} .ac .ordh .iso-status{justify-self:start} .ac .iso-split__side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</helmet>
+<div class="iso-page">
+<dc-import name="SiteHeader" current="" cart="{{count}}" hint-size="100%,84px"></dc-import>
+<div class="ac">
+<div class="iso-section iso-section--steel iso-section--s"><div class="iso-section__head" style="margin-bottom: 0"><h1 class="iso-h1">Личный кабинет</h1><a class="iso-link" href="Login.dc.html">Выйти</a></div></div>
+<section class="rank iso-section iso-section--lime iso-section--s" aria-label="Ваш уровень">
+<div class="iso-info">Уровень доступа<div class="iso-info__key iso-number">{{rank}}</div><p class="iso-small">Username</p></div>
+<div class="iso-info">До следующего уровня<div class="iso-info__key iso-number">{{left}}</div><div class="iso-meter" role="progressbar" aria-label="Опыт" aria-valuenow="{{part}}" aria-valuemin="0" aria-valuemax="100"><span style="width: {{part}}%"></span></div></div>
+<div class="iso-info">Активные заказы<div class="iso-info__key iso-number">{{live}}</div><p class="iso-small">{{liveText}}</p></div>
+</section>
+<main class="iso-split">
+<div class="iso-split__side" role="group" aria-label="Разделы кабинета"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="3"><button class="iso-tab iso-tab--wide" type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}">{{t.n}}</button></sc-for></div>
+<div>
+<h2 class="iso-h2" style="margin-bottom: var(--space-8)">{{title}}</h2>
+<sc-if value="{{none}}" hint-placeholder-val="{{false}}"><div><p class="iso-title">Здесь появится ваш первый заказ</p><p class="iso-body-l" style="margin: var(--space-3) 0 var(--space-8); max-width: 52ch">Отсюда можно оплатить его, следить за посылкой и оформить возврат. За первую покупку начислим опыт, он поднимает уровень доступа.</p><a class="iso-btn" href="Catalog.dc.html">Выбрать вещь</a></div></sc-if>
+<sc-if value="{{isOrders}}" hint-placeholder-val="{{true}}"><div><sc-for list="{{orders}}" as="o" hint-placeholder-count="3"><div class="ord">
+<button class="ordh" type="button" onClick="{{o.flip}}" aria-expanded="{{o.open}}"><span class="iso-title">{{o.no}}</span><span><span class="iso-label" style="display: block">{{o.sum}}</span><span class="iso-small iso-muted">{{o.date}}</span></span><span class="{{o.stCls}}">{{o.st}}</span><span class="iso-acc__mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="{{o.mark}}"></path></svg></span></button>
+<sc-if value="{{o.open}}" hint-placeholder-val="{{false}}"><div class="ordb"><ol class="iso-steps iso-steps--col" style="margin-bottom: var(--space-6)"><sc-for list="{{o.steps}}" as="x" hint-placeholder-count="5"><li class="{{x.cls}}">{{x.n}}</li></sc-for></ol>
+<sc-for list="{{o.lines}}" as="x" hint-placeholder-count="2"><div class="iso-line iso-line--s"><img class="iso-photo iso-line__photo" src="{{x.src}}" alt=""><div><div class="iso-label">{{x.name}}</div><div class="iso-small iso-muted"><span>{{x.tone}}</span>, <span>{{x.size}}</span></div></div><div class="iso-line__price">{{x.price}}</div></div></sc-for>
+<div class="acts"><a class="iso-btn iso-btn--m" href="{{o.href}}">{{o.act}}</a><a class="iso-link" href="AccountAppeals.dc.html">Вопрос по заказу</a><sc-if value="{{o.eu}}" hint-placeholder-val="{{false}}"><a class="iso-link" href="Withdraw.dc.html">Отказаться от договора</a></sc-if></div></div></sc-if>
+</div></sc-for></div></sc-if>
+<sc-if value="{{isAsk}}" hint-placeholder-val="{{false}}"><div>
+<sc-if value="{{sent}}" hint-placeholder-val="{{false}}"><div class="iso-alert iso-alert--ok" role="status" style="margin-bottom: var(--space-6)">Обращение отправлено. Ответим на почту в рабочие дни, 11:00–20:00 (МСК).</div></sc-if>
+<form class="iso-form" noValidate onSubmit="{{ask}}"><label class="iso-field is-half"><span class="iso-field__name">Тема</span><span class="iso-field__box"><select value="{{topic}}" onChange="{{setTopic}}"><sc-for list="{{topics}}" as="x" hint-placeholder-count="4"><option value="{{x.k}}">{{x.n}}</option></sc-for></select></span></label><sc-for list="{{askList}}" as="f" hint-placeholder-count="1"><label class="{{f.cls}}"><span class="iso-field__name">{{f.name}}</span><span class="iso-field__box"><input type="{{f.type}}" autocomplete="{{f.auto}}" inputmode="{{f.mode}}" value="{{f.val}}" onChange="{{f.set}}" aria-invalid="{{f.bad}}"></span><sc-if value="{{f.note}}" hint-placeholder-val="{{false}}"><span class="iso-field__note">{{f.note}}</span></sc-if></label></sc-for>
+<label class="{{msgCls}}"><span class="iso-field__name">Сообщение</span><span class="iso-field__box"><textarea value="{{msg}}" onChange="{{setMsg}}" aria-invalid="{{msgBad}}"></textarea></span><span class="iso-field__note">{{msgNote}}</span></label>
+<div><button class="iso-btn" type="submit">Отправить</button></div></form>
+<h3 class="iso-h3" style="margin: var(--space-14) 0 var(--space-4)">История</h3>
+<sc-for list="{{talks}}" as="x" hint-placeholder-count="2"><div class="iso-spec" style="border-color: var(--line-light); align-items: center"><span><b class="iso-label">{{x.n}}</b><span class="iso-small iso-muted" style="display: block">{{x.d}}</span></span><span class="{{x.cls}}">{{x.s}}</span></div></sc-for></div></sc-if>
+<sc-if value="{{isMe}}" hint-placeholder-val="{{false}}"><div><sc-if value="{{saved}}" hint-placeholder-val="{{false}}"><div class="iso-alert iso-alert--ok" role="status" style="margin-bottom: var(--space-6)">Сохранили</div></sc-if><form class="iso-form" noValidate onSubmit="{{save}}"><sc-for list="{{me}}" as="f" hint-placeholder-count="6"><label class="{{f.cls}}"><span class="iso-field__name">{{f.name}}</span><span class="iso-field__box"><input type="{{f.type}}" autocomplete="{{f.auto}}" inputmode="{{f.mode}}" value="{{f.val}}" onChange="{{f.set}}" aria-invalid="{{f.bad}}"></span><sc-if value="{{f.note}}" hint-placeholder-val="{{false}}"><span class="iso-field__note">{{f.note}}</span></sc-if></label></sc-for><div><label class="iso-check"><input type="checkbox"><span>Присылайте новости о дропах</span></label></div><div class="acts" style="margin: 0"><button class="iso-btn" type="submit">Сохранить</button><a class="iso-link" href="Login.dc.html">Сменить пароль</a><a class="iso-link" href="AccountAppeals.dc.html">Удалить аккаунт</a></div></form></div></sc-if>
+</div></main></div>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2000}}'>
+class Component extends DCLogic {
+  goods() { return [
+    { id: 'nereus', name: 'Нереус 1.0', tone: 'Чёрный', size: 'M', rub: 37490, level: 'Редкий', dot: '#2fa4ec', when: 'Предзаказ, отправим до 30 дней', src: '/_blob/e04bbb6290fd665cd01e7778b6a5d8e7', href: 'Nereus.dc.html' },
+    { id: 'killar', name: 'Киллар 1.0', tone: 'RN Красный', size: 'L', rub: 11970, level: 'Коллаб', dot: '#5fe08a', when: 'В наличии', src: '/_blob/0bd79bef20540d9f4a03f5e9890c1fde', href: 'https://insystemout.com/catalog/cyberflex/killar/killar_1_0_rrraaen_red/' }
+  ]; }  // one text field: key, label, type, autocomplete, width class, hint
+  field(k, name, type, auto, size, hint) {
+    const s = this.state, e = s.err[k];
+    return { k, name, type: type || 'text', auto: auto || 'off', mode: type === 'tel' ? 'tel' : type === 'num' ? 'numeric' : 'text', val: s.v[k] || '', bad: !!e, note: e || hint || '', cls: 'iso-field ' + (size || '') + (e ? ' is-error' : ''),
+      set: (x) => this.setState({ v: { ...this.state.v, [k]: x.target.value }, err: { ...this.state.err, [k]: '' } }) };
+  }
+  check(keys) {
+    const err = {}, v = this.state.v;
+    keys.forEach((k) => { if (!String(v[k] || '').trim()) err[k] = 'Заполните это поле'; else if (k === 'mail' && !/^\S+@\S+\.\S+$/.test(v[k])) err[k] = 'Проверьте адрес почты'; });
+    return err;
+  }
+  constructor(p) { super(p); this.state = { t: Number(p && p.start) || 0, open: '1052', v: { nick: 'Username' }, err: {}, topic: 'back', msg: '', msgBad: false, sent: false, saved: false }; }
+  renderVals() {
+    const s = this.state, G = this.goods(), eu = this.lang() !== 'ru', fresh = !!this.props.empty, T = ['Заказы', 'Обращения', 'Мои данные'];
+    const S = ['Принят', 'Оплачен', 'Собираем', 'Отправлен', 'Получен'];
+    const orders = [['1052', '30.12.2026', 'Ждёт оплаты', 1, [G[0]], 'Оплатить', 'Checkout.dc.html', 'iso-status--bad'], ['1048', '28.12.2026', 'Отправлен', 3, [G[1]], 'Отследить посылку', 'https://www.cdek.ru/ru/tracking', 'iso-status--now'], ['1017', '02.11.2026', 'Получен', 5, [G[1]], 'Оформить возврат', 'AccountAppeals.dc.html', '']];
+    return {
+      count: 0, title: T[s.t], tabs: T.map((n, i) => ({ n, on: i === s.t, pick: () => this.setState({ t: i, sent: false, saved: false, err: {} }) })), isOrders: s.t === 0 && !fresh, none: s.t === 0 && fresh, rank: fresh ? '1' : '2', left: fresh ? '1000 EXP' : '340 EXP', part: fresh ? 0 : 66, live: fresh ? '0' : '2', liveText: fresh ? 'Пока нет' : 'Один ждёт оплаты', isAsk: s.t === 1, isMe: s.t === 2,
+      orders: orders.map(([no, date, st, now, L, act, href, c]) => { const open = s.open === no; return { no, date, st, act, href, open, eu: eu && now > 1, stCls: 'iso-status ' + c, mark: open ? 'M2 9h14' : 'M2 9h14M9 2v14', flip: () => this.setState({ open: open ? '' : no }), sum: this.cash(L.reduce((a, x) => a + this.cost(x.rub), 0)), steps: S.map((n, i) => ({ n: i === 1 && now < 2 ? 'Оплата' : n, cls: i < now ? 'is-done' : i === now ? 'is-now' : '' })), lines: L.map((x) => ({ ...x, price: this.cash(this.cost(x.rub)) })) }; }),
+      topic: s.topic, setTopic: (e) => this.setState({ topic: e.target.value }), topics: [['back', 'Обмен или возврат'], ['order', 'Вопрос по заказу'], ['pay', 'Оплата'], ['made', 'Персональный заказ'], ['else', 'Другое']].map(([k, n]) => ({ k, n })),
+      askList: [this.field('no', 'Номер заказа, если есть', 'num', 'off', 'is-half')], msg: s.msg, setMsg: (e) => this.setState({ msg: e.target.value, msgBad: false }), msgBad: s.msgBad, msgCls: 'iso-field' + (s.msgBad ? ' is-error' : ''), msgNote: s.msgBad ? 'Опишите, что случилось' : 'При браке или ошибке в заказе приложите фото в ответ на наше письмо',
+      sent: s.sent, ask: (e) => { e.preventDefault(); if (!s.msg.trim()) this.setState({ msgBad: true }); else this.setState({ sent: true, msg: '' }); },
+      talks: [['Вопрос по заказу', '29.12.2026', 'Ответили', 'iso-status iso-status--now'], ['Обмен или возврат', '10.11.2026', 'Закрыто', 'iso-status']].map(([n, d, st, cls]) => ({ n, d, s: st, cls })),
+      me: [this.field('name', 'Имя и фамилия', 'text', 'name', 'is-half'), this.field('nick', 'Ник', 'text', 'nickname', 'is-half'), this.field('mail', 'Электронная почта', 'email', 'email', 'is-half'), this.field('tel', 'Телефон', 'tel', 'tel', 'is-half'), this.field('addr', 'Адрес доставки', 'text', 'street-address')], saved: s.saved, save: (e) => { e.preventDefault(); this.setState({ saved: true }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

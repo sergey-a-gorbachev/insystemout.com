@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Принцип многослойности в одежде ECWCS</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.fq .ah{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr);background:var(--ink);color:var(--paper)}
+.fq .ah__text{display:flex;flex-direction:column;padding:clamp(16px,2.6cqw,36px) clamp(16px,3cqw,44px) clamp(32px,4cqw,60px) var(--gutter)}
+.fq .ah h1{margin-top:auto;padding-top:var(--space-10)}
+.fq .ah>img{width:100%;height:100%;aspect-ratio:1.1;object-fit:cover;object-position:60% 40%}
+.iso-page.fq .toc{gap:0;padding:var(--space-5) var(--space-6);background:var(--mist)}
+.iso-page.fq .toc button{min-height:var(--control-s);padding:var(--space-2) 0;border-top:1px solid var(--line-light);line-height:1.3}.iso-page.fq .toc button:hover{text-decoration:underline;text-underline-offset:4px}
+.fq .sec{margin-bottom:var(--section-s);scroll-margin-top:var(--space-6)}.fq .sec>h2{margin-bottom:var(--space-5)}
+.fq .sec p{max-width:68ch}.fq .sec .quote{max-width:920px;margin-top:var(--space-8);padding:clamp(22px,2.6cqw,36px) clamp(20px,2.8cqw,40px);background:var(--lime)}
+.fq .lay{display:grid;grid-template-columns:72px repeat(3,minmax(0,1fr));gap:var(--space-4) var(--space-6);padding:var(--space-5) 0 var(--space-6);border-top:2px solid var(--ink)}
+@container (max-width:1000px){.fq .ah,.fq .iso-split{grid-template-columns:minmax(0,1fr)}.fq .toc{position:static}}
+@container (max-width:1240px){.fq .lay{grid-template-columns:64px repeat(2,minmax(0,1fr))}.fq .lay .m{grid-column:2/-1}.fq .lay>div:nth-child(3){grid-column:2}}
+@container (max-width:640px){.fq .lay{grid-template-columns:48px minmax(0,1fr)}.fq .lay>div{grid-column:2}.fq .lay>.r{grid-column:1}}
+</style>
+</helmet>
+<div class="iso-page fq">
+<dc-import name="SiteHeader" current="blog" hint-size="100%,84px"></dc-import>
+
+<div class="ah iso-on-dark">
+<div class="ah__text">
+<nav class="iso-subnav" aria-label="Рубрика" style="margin: 0; color: var(--lime)"><a href="Blog.dc.html">Все записи</a><a href="Blog.dc.html">Стиль и тренды</a></nav>
+<h1 class="iso-h1">Принцип многослойности в&nbsp;одежде ECWCS</h1>
+<p class="iso-lead iso-muted" style="margin: var(--space-6) 0 0; max-width: 42ch">Почему военная концепция ECWCS ломается в&nbsp;городе и&nbsp;как работает правильная многослойность.</p>
+<p class="iso-muted" style="margin: var(--space-5) 0 0">2 апреля 2026</p>
+</div>
+<img src="/_blob/e5ef1c7c090935631fd74c790b34ac80" alt="Мужчина в подземке надевает куртку поверх зелёного флиса">
+</div>
+<main class="iso-split">
+<nav class="toc iso-split__side iso-notch" aria-label="Содержание">
+<div class="iso-subtitle" style="margin-bottom: var(--space-2)">В статье</div>
+<sc-for list="{{toc}}" as="t" hint-placeholder-count="7"><button type="button" onClick="{{t.go}}">{{t.n}}</button></sc-for>
+</nav>
+<div>
+<sc-for list="{{secs}}" as="s" hint-placeholder-count="8"><section class="sec" id="{{s.id}}">
+<sc-if value="{{s.h}}" hint-placeholder-val="{{true}}"><h2 class="iso-h3">{{s.h}}</h2></sc-if>
+<sc-for list="{{s.b}}" as="k" hint-placeholder-count="2">
+<sc-if value="{{k.p}}" hint-placeholder-val="{{true}}"><p class="{{k.fs}}" style="margin-bottom: var(--space-4)">{{k.p}}</p></sc-if>
+<sc-if value="{{k.q}}" hint-placeholder-val="{{false}}"><p class="quote iso-title iso-notch">{{k.q}}</p></sc-if>
+<sc-for list="{{k.c}}" as="r" hint-placeholder-count="0"><div style="margin-top: var(--space-6)"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-1) var(--space-4)"><h3 class="iso-subtitle">{{r.n}}</h3><b class="iso-subtitle" style="white-space: nowrap">{{r.v}}</b></div><div class="iso-scale" aria-hidden="true" style="margin: var(--space-3) 0"><div class="iso-scale__fill" style="left: {{r.x}}; width: {{r.w}}"></div></div><p class="iso-body-l" style="max-width: 68ch">{{r.t}}</p></div></sc-for>
+<sc-for list="{{k.t}}" as="r" hint-placeholder-count="0"><div class="lay">
+<div class="r iso-price">{{r.r}}</div>
+<div class="m"><h3 class="iso-subtitle">{{r.n}}</h3><p style="margin: var(--space-1) 0 0">{{r.m}}</p></div>
+<div><span class="iso-small iso-muted" style="display: block">Что делает</span>{{r.f}}</div>
+<div><span class="iso-small iso-muted" style="display: block">В городе</span>{{r.c}}</div>
+</div></sc-for>
+<sc-for list="{{k.l}}" as="r" hint-placeholder-count="0"><div style="display: flex; gap: var(--space-4); margin-top: var(--space-6)"><b class="iso-item__n" aria-hidden="true">{{r.i}}</b><div><h3 class="iso-subtitle" style="padding-top: 7px">{{r.n}}</h3><p class="iso-body-l" style="margin: var(--space-2) 0 0; max-width: 64ch">{{r.t}}</p></div></div></sc-for>
+<sc-for list="{{k.f}}" as="r" hint-placeholder-count="0"><div style="padding: var(--space-6) 0; border-top: 2px solid var(--ink)"><h3 class="iso-subtitle">{{r.n}}</h3><p class="iso-body-l" style="margin: var(--space-2) 0 0; max-width: 68ch">{{r.t}}</p></div></sc-for>
+</sc-for>
+</section></sc-for>
+<a class="iso-btn" href="Catalog.dc.html">Собрать свой комплект</a>
+</div>
+</main>
+<section class="iso-section iso-section--steel iso-section--s">
+<div class="iso-section__head"><h2 class="iso-h2">Другие статьи</h2><a class="iso-link" href="Blog.dc.html">Все статьи</a></div>
+<div class="iso-article-grid">
+<sc-for list="{{posts}}" as="p" hint-placeholder-count="3"><a class="iso-article" href="{{p.href}}" style="grid-column: span {{p.span}}">
+<span class="iso-article__photo"><img src="{{p.src}}" alt="" style="object-position: {{p.pos}}"></span>
+<span class="iso-article__text"><h3 class="{{p.size}}">{{p.name}}</h3><span class="iso-article__ex">{{p.text}}</span><span class="iso-article__cat">{{p.cat}}</span></span>
+</a></sc-for>
+</div>
+</section>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7580}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = {}; }
+  text() { return [["", "", [["p", "Популярные статьи о многослойности из года в год повторяют одну и ту же формулу: «термобельё отводит влагу, флис греет, мембрана защищает». Однако любой житель мегаполиса, попробовавший в таком комплекте спуститься в метро после пробежки по морозу –15 °C, знает результат: спина моментально взмокает, а при выходе на улицу мокрый утеплитель превращается в ледяной компресс."], ["p", "Разбираем, как на самом деле устроен принцип многослойности в одежде, почему армейская концепция ECWCS ломается в городе и как собрать функциональный модульный гардероб, ориентируясь на физику теплопереноса и воздухопроницаемость CFM."]]], ["Анатомия ошибки: почему армия США отказалась от постоянной мембраны", "Анатомия ошибки", [["p", "Разработка первого поколения армейской системы ECWCS Gen I началась в лабораториях Natick Labs в начале 1980-х годов. На бумаге схема выглядела безупречно: толстое полипропиленовое бельё, тяжёлый флис и внешняя куртка из трёхслойного ламината Gore-Tex, которую солдаты носили постоянно."], ["p", "В полевых учениях на Аляске и в Норвегии концепция дала сбой. При интенсивном марш-броске с тяжёлой выкладкой потоотделение бойца достигает от 800 до 1500 мл в час. Ни одна мембрана в мире физически не способна пропустить такой объём пара за короткое время: влага конденсировалась на холодной изнанке куртки, стекала в утеплитель, и на привале взмокшие солдаты получали переохлаждение."], ["p", "Реформа произошла в рамках проекта PCU (Protective Combat Uniform) под руководством профессионального альпиниста Марка Твайта (Marc Twight). Вывод реформы лёг в основу стандарта ECWCS Gen III."], ["q", "Мембранный хардшелл — это исключительно аварийная штормовая защита от дождя и мокрого снегопада. В качестве постоянного верхнего слоя должен выступать дышащий ветрозащитный материал."]]], ["Физика теплопереноса: почему мембрана «молчит» в метро", "Физика теплопереноса", [["p", "Транспорт влаги сквозь мембрану происходит исключительно за счёт разницы парциального давления пара (ΔP) и градиента температур (ΔT) между внутренним пространством куртки и улицей. На морозе –15 °C эта разница огромна, и молекулы пара выталкиваются наружу."], ["p", "При входе в вагон метро или торговый центр с температурой +22 °C градиент ΔT мгновенно схлопывается. Движущая сила диффузии исчезает, а разогретое тело продолжает отдавать пот. Мембрана запирается, пар оседает каплями конденсата на изнанке, а вентиляционные молнии подмышками охлаждают только плечевой сустав, оставляя грудь и спину в парнике."]]], ["Воздухопроницаемость CFM: скрытый параметр комфорта", "Воздухопроницаемость CFM", [["p", "Главная характеристика комфорта при движении — воздухопроницаемость полотна в CFM (кубические футы воздуха сквозь квадратный фут ткани в минуту):"], ["c", [["Хардшелл (мембрана)", "0–0.5 CFM", 0, 0.5, "Ткань полностью блокирует конвекцию воздуха, пропуская влагу только медленной молекулярной диффузией."], ["Ветрозащитный слой (Windshirt / Softshell)", "3–10 CFM", 3, 10, "Ткани плотного плетения без плёночных покрытий (Cordura, рипстоп с DWR). Они гасят 90% ветра, но пропускают ровно столько воздуха, чтобы избыточный пар отводился механической конвекцией, которая в десятки раз быстрее диффузии."]]]]], ["Официальная номенклатура слоёв ECWCS Gen III", "Семь слоёв Gen III", [["p", "В стандарте ECWCS Gen III каждый уровень решает строго одну физическую задачу:"], ["t", [["I", "Light-Weight", "Polartec Power Dry Silkweight (100% полиэфир)", "Капиллярный сбор пота с кожи и распределение по поверхности", "Синтетическая футболка на каждый день без спандекса"], ["II", "Mid-Weight", "Вафельный флис Polartec Power Grid", "Воздушные каналы сетки: изоляция при минимальном весе", "Технологичный лонгслив на прохладную погоду"], ["III", "High-Loft", "Длинноворсный флис Polartec Thermal Pro", "Удержание максимального объёма неподвижного воздуха", "Тёплая флисовая кофта для сильных морозов"], ["IV", "Wind Jacket", "Каландрированный нейлон без мембраны (CFM ~5–8)", "Торможение ветра с сохранением сквозной конвекции пара", "Сверхлёгкая ветровка поверх белья или флиса"], ["V", "Soft Shell", "Эластичный полиамидный твил с пропиткой DWR", "Защита от осадков и истирания при высокой воздухопроницаемости", "Основная куртка и брюки для 80% дней сезона"], ["VI", "Wet Weather", "2-слойный Gore-Tex Paclite с проклейкой швов", "Абсолютный барьер для жидкой воды (гидростатика >20 000 мм)", "Компактный аварийный дождевик в рюкзаке на случай ливня"], ["VII", "Extreme Cold", "Парка с гидрофобным наполнителем PrimaLoft", "Внешний кокон: надевается поверх комплекта, выталкивая точку росы", "Зимняя парка прямого кроя для статики на морозе"]]]]], ["Концепция внешнего кокона: почему утеплитель надевают поверх", "Внешний кокон", [["p", "Традиционная ошибка городского жителя — прятать объёмный утеплитель под узкий мембранный дождевик. В концепции ECWCS слой Level VII надевается поверх всего комплекта."], ["p", "Это обосновано физикой точки росы (Dew Point) — температуры, при которой пар конденсируется в жидкую воду. Накидывая гидрофобный утеплитель PrimaLoft поверх софтшелла, вы выталкиваете фронт конденсации наружу. Силиконизированные микроволокна не впитывают воду в структуру нити, продолжая согревать тело, пока под ними высыхают базовые слои."]]], ["Городская адаптация: правила модульной многослойности InSystemOut", "Правила для города", [["p", "В городской среде 7 армейских слоёв избыточны. Для комфорта при постоянных перепадах «улица — метро — офис» бренд InSystemOut строит модульный гардероб по четырём правилам:"], ["l", [["Сухой синтетический фундамент", "Хлопок в базовом слое исключён (он удерживает до 25% влаги, увеличивая теплопроводность в 20 раз). Также важно избегать эластана выше 5% — полиуретановые нити удерживают воду. Первый слой строится на гидрофобных волокнах."], ["Связка «Флис + Софтшелл» вместо глухой мембраны", "В сухой мороз основу стиля Cyberflex составляют дышащий средний слой и ветрозащитный софтшелл. На улице ткань отсекает ветер, а в вагоне метро сбрасывает пар без образования липкого конденсата."], ["Эффект каминной тяги (Chimney Effect)", "В функциональных куртках и плащах InSystemOut обязательна двухзамковая молния. Расстёгивание замка снизу на 20 см запускает сквозной поток воздуха снизу вверх вдоль спины, моментально охлаждая тело без необходимости снимать вещь."], ["Стропы сброса (Jacket Sling)", "Внутренние плечевые стропы позволяют сбросить куртку за спину в торговом центре или транспорте, освобождая руки и исключая перегрев."]]]]], ["Часто задаваемые вопросы", "Вопросы и ответы", [["f", [["Как одеваться слоями, чтобы не замёрзнуть и не вспотеть?", "Главное правило — разделение функций: нательный слой только отводит пот (синтетика без хлопка), промежуточный создаёт воздушную подушку (флис), а внешний защищает от ветра (софтшелл с CFM 3–8). Мембрану надевают только при мокрых осадках."], ["Почему нельзя носить хлопковую футболку под термобельё или флис?", "Хлопок впитывает влагу тела и удерживает её в волокнах. При намокании он теряет теплоизоляционные свойства и остывает на теле, вызывая быстрое переохлаждение внутренних органов даже под самой тёплой курткой."], ["Чем отличается система слоёв ECWCS от обычной многослойности?", "ECWCS — это не просто надевание нескольких вещей друг на друга, а строгий инженерный расчёт проницаемости материалов. В ней исключены дублирующие ветро- и влагозащитные плёнки, а пар свободно отводится механической конвекцией."]]]]]]; }
+  posts() { return [["Модульный гардероб: как собрать из уровней Base, Rare и Epic", "Инструкция InSystemOut: комбинируем techwear одежду уровней Base, Rare и Epic.", 2, "kategoriya-2/modulnyy-garderob-base-rare-epic-techwear/", "e6fc1fa474e55cad20c091c0af4fd6c2", "50% 40%"],
+    ["Мембранная ткань", "Свинец неба сливается с бетоном. Косой дождь со снегом бьёт наотмашь, превращая улицы в аэродинамическую трубу.", 1, "kategoriya-1/membrannaya-tkan/", "436193dbfad76f121f101ae7ed355a55", "50% 0"],
+    ["Total black без скуки", "Total Black сегодня — это манифест информационной гигиены. Отказ от декоративности в пользу чистой функции.", 2, "kategoriya-2/total-black-bez-skuki/", "d5ad84942956072a30ba910a56e3ec99", "50% 0"]]; }
+  card(p, span) { return { name: p[0], text: p[1], cat: p[2] === 1 ? 'Материалы' : 'Стиль и тренды', href: p[3].startsWith('k') ? 'https://insystemout.com/blog/' + p[3] : p[3], src: '/_blob/' + p[4], pos: p[5], span, size: span === 3 ? 'iso-title' : 'iso-subtitle' }; }
+  renderVals() {
+    const b = 'https://insystemout.com/service/codex/', T = this.text(), go = (id) => () => { const e = document.getElementById(id); if (e) e.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+    const pair = ([n, t], i) => ({ n, t, i: i + 1 });
+    return {
+      toc: T.slice(1).map((s, i) => ({ n: s[1], go: go('s' + (i + 1)) })),
+      secs: T.map(([h, , b], i) => ({ id: 's' + i, h, b: b.map(([k, v]) => ({
+        p: k === 'p' ? v : '', fs: i ? 'iso-body-l' : 'iso-lead', q: k === 'q' ? v : '',
+        c: k === 'c' ? v.map(([n, val, a, z, t]) => ({ n, v: val, t, x: a * 10 + '%', w: (z - a) * 10 + '%' })) : [],
+        t: k === 't' ? v.map(([r, n, m, f, c]) => ({ r, n, m, f, c })) : [],
+        l: k === 'l' ? v.map(pair) : [], f: k === 'f' ? v.map(pair) : []
+      })) })),
+      posts: this.posts().map((p) => this.card(p, 2))
+    };
+  }
+}
+</script>
+</body>
+</html>

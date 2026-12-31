@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Подвал</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+/* @iso */
+</style>
+</helmet>
+<div class="iso-page iso-part">
+<footer class="iso-footer">
+<div class="iso-footer__cols">
+<sc-for list="{{foot}}" as="c" hint-placeholder-count="4"><div><h2 class="iso-subtitle">{{c.t}}</h2><sc-for list="{{c.l}}" as="a" hint-placeholder-count="4"><a href="{{a.h}}">{{a.n}}</a></sc-for></div></sc-for>
+</div>
+<div class="iso-footer__end"><span>© Insystemout</span><sc-for list="{{nets}}" as="a" hint-placeholder-count="2"><a href="{{a.h}}">{{a.n}}</a></sc-for><a href="AccountAppeals.dc.html">Написать нам</a><a href="HomeConsent.dc.html">Cookie</a></div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":460}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = {}; }
+  renderVals() {
+    const col = (t, h, names) => ({ t, l: names.map((n) => ({ n, h: { 'Миссия': 'https://insystemout.com/service/codex/system/#mission', 'Отказ от договора': 'Withdraw.dc.html' }[n] || h })) });
+    const ru = this.lang() === 'ru';
+    return { nets: (ru ? [['Телеграм', 'https://t.me/insystemoutnews'], ['ВКонтакте', 'https://vk.com/isowear']] : [['Instagram', 'https://www.instagram.com/in.system.out']]).map(([n, h]) => ({ n, h })), foot: [
+      col('Частые вопросы', 'Faq.dc.html', ['О бренде и концепции', 'О продуктах и ценах', 'Заказ и размеры', 'Аккаунт и обратная связь', 'Миссия']),
+      col('Заказ', 'Order.dc.html', ['Оформление и оплата заказа', 'Доставка', 'Обмен и возврат', 'Предзаказ', 'Персональный заказ'].concat(ru ? [] : ['Отказ от договора'])),
+      col('Связь', 'Contact.dc.html', ['Контакты', 'Дистрибьюторы', 'Партнёрство', 'Карьера']),
+      col('Компания', 'Company.dc.html', ['Публичная оферта', 'Политика конфиденциальности'])
+    ] };
+  }
+}
+</script>
+</body>
+</html>

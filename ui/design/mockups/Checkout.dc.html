@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Оформление заказа</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.co .part{padding:var(--space-8) 0;border-top:2px solid var(--ink)} .co .part:first-child{padding-top:0;border:0}
+.co .part>h2{margin-bottom:var(--space-6)}
+.co .fast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-2)}
+.co .or{display:flex;align-items:center;gap:var(--space-4);margin:var(--space-6) 0 0;color:var(--muted)} .co .or::before,.co .or::after{content:"";flex:1;border-top:1px solid var(--line-light)}
+.co .cardbox{padding:var(--space-6);background:var(--mist)} .co .cardbox .iso-field__box{clip-path:none;border:1px solid var(--line-field)}
+.co .lockline{display:flex;gap:var(--space-2);margin-top:var(--space-5)} .co .lockline svg{flex:none}
+@container (max-width:640px){.co .cardbox{padding:var(--space-4)} .co .fast{grid-template-columns:minmax(0,1fr)}}
+</style>
+</helmet>
+<div class="iso-page">
+<dc-import name="SiteHeader" current="" cart="{{count}}" hint-size="100%,84px"></dc-import>
+<div class="co">
+<div class="iso-section iso-section--steel iso-section--s"><nav class="iso-subnav" aria-label="Шаги"><a href="Cart.dc.html">Корзина</a><span aria-current="page">Оформление</span></nav><h1 class="iso-h1">Оформление заказа</h1></div>
+<form class="iso-duo" noValidate onSubmit="{{send}}">
+<div>
+<sc-if value="{{wrong}}" hint-placeholder-val="{{false}}"><div class="iso-alert iso-alert--error" role="alert" style="margin-bottom: var(--space-8)">Заполните отмеченные поля, и заказ можно будет отправить.</div></sc-if>
+<sc-if value="{{abroad}}" hint-placeholder-val="{{false}}"><section class="part"><h2 class="iso-h3">Быстрая оплата</h2><div class="fast"><sc-for list="{{fast}}" as="w" hint-placeholder-count="3"><button class="iso-btn iso-btn--m" type="button">{{w.n}}</button></sc-for></div><div class="or">или заполните форму</div></section></sc-if>
+<section class="part"><h2 class="iso-h3">Ваши данные</h2><div class="iso-form"><sc-for list="{{who}}" as="f" hint-placeholder-count="3"><label class="{{f.cls}}"><span class="iso-field__name">{{f.name}}</span><span class="iso-field__box"><input type="{{f.type}}" autocomplete="{{f.auto}}" inputmode="{{f.mode}}" value="{{f.val}}" onChange="{{f.set}}" aria-invalid="{{f.bad}}"></span><sc-if value="{{f.note}}" hint-placeholder-val="{{false}}"><span class="iso-field__note">{{f.note}}</span></sc-if></label></sc-for></div><p style="margin-top: var(--space-4)">Уже есть аккаунт? <a class="iso-link" href="Login.dc.html">Войти</a></p></section>
+<section class="part"><h2 class="iso-h3">Доставка</h2>
+<div class="iso-form">
+<sc-if value="{{abroad}}" hint-placeholder-val="{{false}}"><label class="iso-field"><span class="iso-field__name">Страна</span><span class="iso-field__box"><select autocomplete="country-name" value="{{land}}" onChange="{{setLand}}"><sc-for list="{{lands}}" as="c" hint-placeholder-count="4"><option value="{{c.k}}">{{c.n}}</option></sc-for></select></span></label></sc-if>
+<sc-for list="{{place}}" as="f" hint-placeholder-count="4"><label class="{{f.cls}}"><span class="iso-field__name">{{f.name}}</span><span class="iso-field__box"><input type="{{f.type}}" autocomplete="{{f.auto}}" inputmode="{{f.mode}}" value="{{f.val}}" onChange="{{f.set}}" aria-invalid="{{f.bad}}"></span><sc-if value="{{f.note}}" hint-placeholder-val="{{false}}"><span class="iso-field__note">{{f.note}}</span></sc-if></label></sc-for></div>
+<div class="iso-stack" role="radiogroup" aria-label="Способ доставки" style="margin-top: var(--space-6)"><sc-for list="{{ways}}" as="w" hint-placeholder-count="2"><label class="iso-pick"><input type="radio" name="way" checked="{{w.on}}" onChange="{{w.pick}}"><span class="iso-pick__text"><b class="iso-label">{{w.n}}</b><small>{{w.d}}</small></span><span class="iso-label iso-nowrap">{{w.p}}</span></label></sc-for></div>
+<sc-if value="{{abroad}}" hint-placeholder-val="{{false}}"><p class="iso-note" style="margin-top: var(--space-4)">Таможенные сборы и налоги вашей страны не входят в сумму, их оплачивает получатель.</p></sc-if>
+</section>
+<section class="part"><h2 class="iso-h3">Оплата</h2>
+<sc-if value="{{home}}" hint-placeholder-val="{{true}}"><div class="iso-stack" role="radiogroup" aria-label="Способ оплаты"><sc-for list="{{pays}}" as="w" hint-placeholder-count="4"><label class="iso-pick"><input type="radio" name="pay" checked="{{w.on}}" onChange="{{w.pick}}"><span class="iso-pick__text"><b class="iso-label">{{w.n}}</b><small>{{w.d}}</small></span></label></sc-for></div></sc-if>
+<sc-if value="{{abroad}}" hint-placeholder-val="{{false}}"><div class="cardbox"><div class="iso-form"><sc-for list="{{card}}" as="f" hint-placeholder-count="3"><label class="{{f.cls}}"><span class="iso-field__name">{{f.name}}</span><span class="iso-field__box"><input type="{{f.type}}" autocomplete="{{f.auto}}" inputmode="{{f.mode}}" value="{{f.val}}" onChange="{{f.set}}" aria-invalid="{{f.bad}}"></span><sc-if value="{{f.note}}" hint-placeholder-val="{{false}}"><span class="iso-field__note">{{f.note}}</span></sc-if></label></sc-for></div><p class="iso-small lockline"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 11h14v10H5zM8 11V7l2-3h4l2 3v4"></path></svg><span>Платёж проводит Stripe. Данные карты не попадают на наш сайт.</span></p></div></sc-if>
+</section>
+<section class="part"><h2 class="iso-h3">Комментарий</h2><label class="iso-field"><span class="iso-field__name">Что нам важно знать, если есть</span><span class="iso-field__box"><textarea value="{{note}}" onChange="{{setNote}}"></textarea></span></label>
+<label class="iso-check" style="margin-top: var(--space-4)"><input type="checkbox"><span>Позвоните мне, чтобы подтвердить заказ</span></label>
+<sc-if value="{{abroad}}" hint-placeholder-val="{{false}}"><label class="{{okCls}}"><input type="checkbox" checked="{{ok}}" onChange="{{setOk}}"><span>Принимаю <a class="iso-link" href="Company.dc.html">условия оферты</a> и <a class="iso-link" href="Company.dc.html">политику конфиденциальности</a></span></label></sc-if><sc-if value="{{home}}" hint-placeholder-val="{{true}}"><div><label class="{{okCls}}"><input type="checkbox" checked="{{ok}}" onChange="{{setOk}}"><span>Принимаю <a class="iso-link" href="Company.dc.html">условия оферты</a></span></label><label class="{{pdCls}}"><input type="checkbox" checked="{{pd}}" onChange="{{setPd}}"><span>Даю <a class="iso-link" href="Company.dc.html">согласие на обработку персональных данных</a></span></label></div></sc-if></section>
+</div>
+<aside class="iso-panel iso-panel--stick" aria-label="Ваш заказ"><h2 class="iso-h3" style="margin-bottom: var(--space-4)">Ваш заказ</h2>
+<sc-for list="{{lines}}" as="x" hint-placeholder-count="2"><div class="iso-line iso-line--s"><img class="iso-photo iso-line__photo" src="{{x.src}}" alt=""><div><div class="iso-label">{{x.name}}</div><div class="iso-small iso-muted"><span>{{x.tone}}</span>, <span>{{x.size}}</span></div></div><div class="iso-line__price">{{x.price}}</div></div></sc-for>
+<dl class="iso-sum" style="margin: var(--space-5) 0 var(--space-6)"><div><dt>Вещи</dt><dd>{{goodsSum}}</dd></div><div><dt>Доставка</dt><dd>{{shipSum}}</dd></div><div class="is-total"><dt class="iso-title">Итого</dt><dd class="iso-price">{{total}}</dd></div></dl>
+<button class="iso-btn iso-btn--primary iso-btn--wide" type="submit">Заказать и оплатить</button>
+<p class="iso-small iso-muted" style="margin-top: var(--space-4)">Подтверждение придёт на почту. Аккаунт создадим по этому же адресу, в нём будет виден заказ.</p></aside>
+</form>
+</div>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2600}}'>
+class Component extends DCLogic {
+  goods() { return [
+    { id: 'nereus', name: 'Нереус 1.0', tone: 'Чёрный', size: 'M', rub: 37490, level: 'Редкий', dot: '#2fa4ec', when: 'Предзаказ, отправим до 30 дней', src: '/_blob/e04bbb6290fd665cd01e7778b6a5d8e7', href: 'Nereus.dc.html' },
+    { id: 'killar', name: 'Киллар 1.0', tone: 'RN Красный', size: 'L', rub: 11970, level: 'Коллаб', dot: '#5fe08a', when: 'В наличии', src: '/_blob/0bd79bef20540d9f4a03f5e9890c1fde', href: 'https://insystemout.com/catalog/cyberflex/killar/killar_1_0_rrraaen_red/' }
+  ]; }  // one text field: key, label, type, autocomplete, width class, hint
+  field(k, name, type, auto, size, hint) {
+    const s = this.state, e = s.err[k];
+    return { k, name, type: type || 'text', auto: auto || 'off', mode: type === 'tel' ? 'tel' : type === 'num' ? 'numeric' : 'text', val: s.v[k] || '', bad: !!e, note: e || hint || '', cls: 'iso-field ' + (size || '') + (e ? ' is-error' : ''),
+      set: (x) => this.setState({ v: { ...this.state.v, [k]: x.target.value }, err: { ...this.state.err, [k]: '' } }) };
+  }
+  check(keys) {
+    const err = {}, v = this.state.v;
+    keys.forEach((k) => { if (!String(v[k] || '').trim()) err[k] = 'Заполните это поле'; else if (k === 'mail' && !/^\S+@\S+\.\S+$/.test(v[k])) err[k] = 'Проверьте адрес почты'; });
+    return err;
+  }
+  constructor(p) { super(p); this.state = { v: {}, err: {}, way: 0, pay: 0, land: 'de', note: '', ok: false, pd: false, wrong: false, okBad: false, pdBad: false }; }
+  renderVals() {
+    const s = this.state, abroad = this.lang() !== 'ru', G = this.goods(), f = (...a) => this.field(...a);
+    // delivery rates are sample figures: real ones come from the CDEK calculator
+    const W = abroad ? [['CDEK Global', '7–30 дней, трек-номер придёт на почту', 29]] : [['Пункт выдачи СДЭК', '3–15 дней', 300], ['Курьер СДЭК', '3–15 дней, до двери', 490]], way = W[s.way] || W[0];
+    const goods = G.reduce((a, x) => a + this.cost(x.rub), 0);
+    const who = [f('name', 'Имя и фамилия', 'text', 'name'), f('mail', 'Электронная почта', 'email', 'email', 'is-half'), f('tel', 'Телефон', 'tel', 'tel', 'is-half', 'Нужен курьерской службе')];
+    const place = abroad ? [f('street', 'Улица, дом, квартира', 'text', 'street-address'), f('zip', 'Индекс', 'text', 'postal-code', 'is-third is-short'), f('city', 'Город', 'text', 'address-level2', 'is-third is-short'), f('state', 'Регион или штат', 'text', 'address-level1', 'is-third')]
+      : [f('city', 'Город', 'text', 'address-level2', 'is-half'), f('street', s.way ? 'Улица, дом, квартира' : 'Адрес пункта выдачи', 'text', 'street-address', 'is-half')];
+    const card = [f('num', 'Номер карты', 'num', 'cc-number'), f('exp', 'Месяц и год', 'num', 'cc-exp', 'is-half is-short'), f('cvc', 'CVC', 'num', 'cc-csc', 'is-half is-short')];
+    return {
+      abroad, home: !abroad, who, place, card, wrong: s.wrong, count: G.length, note: s.note, setNote: (e) => this.setState({ note: e.target.value }),
+      fast: ['Apple Pay', 'Google Pay', 'Link'].map((n) => ({ n })),
+      land: s.land, setLand: (e) => this.setState({ land: e.target.value }), lands: [['de', 'Германия'], ['at', 'Австрия'], ['us', 'США'], ['gb', 'Великобритания'], ['cn', 'Китай']].map(([k, n]) => ({ k, n })),
+      ways: W.map(([n, d, p], i) => ({ n, d, p: this.cash(p), on: way === W[i], pick: () => this.setState({ way: i }) })),
+      pays: [['Банковская карта', 'Мир, Visa, Mastercard'], ['Яндекс Пэй', 'Картой, сохранённой в Яндексе'], ['Долями', 'Четыре платежа, первый сейчас'], ['Счёт для юридического лица', 'Менеджер пришлёт счёт на почту']].map(([n, d], i) => ({ n, d, on: s.pay === i, pick: () => this.setState({ pay: i }) })),
+      lines: G.map((x) => ({ ...x, price: this.cash(this.cost(x.rub)) })),
+      goodsSum: this.cash(goods), shipSum: this.cash(way[2]), total: this.cash(goods + way[2]),
+      ok: s.ok, setOk: (e) => this.setState({ ok: e.target.checked, okBad: false }), okCls: 'iso-check' + (s.okBad ? ' is-error' : ''),
+      pd: s.pd, setPd: (e) => this.setState({ pd: e.target.checked, pdBad: false }), pdCls: 'iso-check' + (s.pdBad ? ' is-error' : ''),
+      send: (e) => {
+        e.preventDefault();
+        const err = this.check(who.concat(place, abroad ? card : []).map((x) => x.k).filter((k) => k !== 'state')), pdBad = !abroad && !s.pd, bad = Object.keys(err).length > 0 || !s.ok || pdBad;
+        this.setState({ err, okBad: !s.ok, pdBad, wrong: bad });
+        if (bad) { const b = e.target; setTimeout(() => { const x = b.querySelector('[aria-invalid=true]'); if (x) x.focus(); }, 60); } else this.open('Done');
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

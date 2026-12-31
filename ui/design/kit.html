@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InSystemOut UI</title>
+<link rel="stylesheet" href="iso.css">
+<style>body{margin:0}.kit{border-top:1px solid var(--line-light)}.kit__h{margin:0;padding:24px var(--gutter) 16px;font:600 20px/1.25 var(--font-head);background:var(--field)}.kit__h code{font:400 16px var(--font-text);color:var(--text-dark-2)}</style>
+</head>
+<body>
+<div class="iso-page">
+<section id="Button" class="kit"><h2 class="kit__h">Кнопка <code>Button</code></h2><div class="iso-section iso-section--s">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<button class="iso-btn" type="button">Открыть метод</button>
+<button class="iso-btn iso-btn--m" type="button">Войти</button>
+<button class="iso-btn" type="button" disabled>Недоступно</button>
+</div>
+</div>
+<div class="iso-section iso-section--s iso-section--ink">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<button class="iso-btn iso-btn--primary" type="button">Заказать M</button>
+<button class="iso-btn iso-btn--m iso-btn--primary" type="button">Открыть</button>
+</div>
+</div></section>
+<section id="IconButton" class="kit"><h2 class="kit__h">Кнопка с иконкой <code>IconButton</code></h2><div class="iso-section iso-section--s">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<button class="iso-icon-btn" type="button" aria-label="Предыдущее фото"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 4l-8 8 8 8"></path></svg></button>
+<button class="iso-icon-btn" type="button" aria-label="Следующее фото"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 4l8 8-8 8"></path></svg></button>
+<button class="iso-icon-btn iso-icon-btn--slate" type="button" aria-label="Предыдущий модуль"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 4l-8 8 8 8"></path></svg></button>
+<button class="iso-icon-btn iso-icon-btn--slate" type="button" aria-label="Следующий модуль"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 4l8 8-8 8"></path></svg></button>
+</div>
+</div></section>
+<section id="Link" class="kit"><h2 class="kit__h">Ссылка <code>Link</code></h2><div class="iso-section iso-section--s">
+<a class="iso-link" href="#">Все статьи</a>
+</div>
+<div class="iso-section iso-section--s iso-section--ink">
+<a class="iso-link iso-link--lime" href="#">Как выбрать размер</a>
+</div></section>
+<section id="Tab" class="kit"><h2 class="kit__h">Переключатель <code>Tab</code></h2><div class="iso-section iso-section--s">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+<button class="iso-tab" type="button" aria-pressed="true">Все записи <i class="iso-tab__n">18</i></button>
+<button class="iso-tab" type="button" aria-pressed="false">Материалы <i class="iso-tab__n">7</i></button>
+<button class="iso-tab" type="button" aria-pressed="false">Стиль и тренды <i class="iso-tab__n">11</i></button>
+</div>
+</div>
+<div class="iso-section iso-section--s">
+<div class="iso-stack" style="max-width: 300px">
+<button class="iso-tab iso-tab--wide" type="button" aria-pressed="true"><span>Все вопросы</span><span>21</span></button>
+<button class="iso-tab iso-tab--wide" type="button" aria-pressed="false"><span>Заказ и размеры</span><span>9</span></button>
+</div>
+</div>
+<div class="iso-section iso-section--s iso-section--deep">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+<button class="iso-tab" type="button" aria-pressed="true">Все модули</button>
+<button class="iso-tab" type="button" aria-pressed="false">Киберфлекс</button>
+</div>
+</div></section>
+<section id="SizePicker" class="kit"><h2 class="kit__h">Выбор размера <code>SizePicker</code></h2><div class="iso-section iso-section--s iso-section--ink">
+<div class="iso-sizes" role="group" aria-label="Размер" style="max-width: 480px">
+<button class="iso-size" type="button" aria-pressed="false">XS</button>
+<button class="iso-size" type="button" aria-pressed="false">S</button>
+<button class="iso-size" type="button" aria-pressed="true">M</button>
+<button class="iso-size" type="button" aria-pressed="false">L</button>
+<button class="iso-size" type="button" aria-pressed="false">XL</button>
+<button class="iso-size" type="button" aria-pressed="false" disabled>2XL</button>
+</div>
+</div></section>
+<section id="Option" class="kit"><h2 class="kit__h">Вариант в списке <code>Option</code></h2><div class="iso-section iso-section--s iso-section--ink">
+<div class="iso-stack" style="max-width: 520px">
+<button class="iso-option iso-option--photo" type="button" aria-pressed="true"><img src="img/nereus-1.webp" alt=""><span style="flex: 1"><span class="iso-subtitle" style="display: block">Чёрный</span><span class="iso-small">Эпический</span></span><span class="iso-label iso-nowrap">57 970 ₽</span></button>
+<button class="iso-option iso-option--photo" type="button" aria-pressed="false"><img src="img/nereus-2.webp" alt=""><span style="flex: 1"><span class="iso-subtitle" style="display: block">Лунная пыль</span><span class="iso-small">Легендарный</span></span><span class="iso-label iso-nowrap">Нет в наличии</span></button>
+</div>
+</div>
+<div class="iso-section iso-section--s iso-section--lime">
+<div class="iso-stack" style="max-width: 520px">
+<button class="iso-option" type="button" aria-pressed="true"><span style="flex: 1"><span class="iso-title" style="display: block">Жатая крапива</span>85% рами, 15% хлопок</span><span class="iso-title">300 г/м²</span></button>
+<button class="iso-option" type="button" aria-pressed="false"><span style="flex: 1"><span class="iso-title" style="display: block">Искусственная кожа</span>55% вискоза, 45% ПУ</span><span class="iso-title">280 г/м²</span></button>
+</div>
+</div></section>
+<section id="Chip" class="kit"><h2 class="kit__h">Значение фильтра <code>Chip</code></h2><div class="iso-section iso-section--s">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<button class="iso-chip" type="button" aria-pressed="false"><span class="iso-rare" style="background: var(--rare-rare)"></span>Редкий</button>
+<button class="iso-chip" type="button" aria-pressed="true"><span class="iso-rare" style="background: var(--rare-epic)"></span>Эпический</button>
+<button class="iso-chip" type="button" aria-pressed="false">Пальто</button>
+<button class="iso-chip" type="button" aria-pressed="false" disabled>Чокер</button>
+</div>
+</div></section>
+<section id="Tag" class="kit"><h2 class="kit__h">Выбранный фильтр <code>Tag</code></h2><div class="iso-section iso-section--s">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<button class="iso-tag" type="button" aria-label="Убрать фильтр Эпический">Эпический<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 5l14 14M19 5L5 19"></path></svg></button>
+<button class="iso-link" type="button">Сбросить все</button>
+</div>
+</div></section>
+<section id="Field" class="kit"><h2 class="kit__h">Поле поиска <code>Field</code></h2><div class="iso-section iso-section--s iso-section--steel">
+<label class="iso-field" style="max-width: 480px"><span class="iso-field__name">Поиск по вопросам</span><span class="iso-field__box"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10.5 4a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM15.5 15.5L21 21"></path></svg><input type="text" placeholder="Например, возврат"></span></label>
+</div></section>
+<section id="Select" class="kit"><h2 class="kit__h">Выпадающий список <code>Select</code></h2><div class="iso-section iso-section--s">
+<label style="display: block; max-width: 220px"><span class="iso-hidden">Сортировка</span><select class="iso-select"><option>По порядку</option><option>Сначала дешевле</option><option>Сначала дороже</option></select></label>
+</div></section>
+<section id="Form" class="kit"><h2 class="kit__h">Форма <code>Form</code></h2><div class="iso-section iso-section--s">
+<form class="iso-form" style="max-width: 720px">
+<label class="iso-field "><span class="iso-field__name">Имя и фамилия</span><span class="iso-field__box"><input type="text" value=""></span></label>
+<label class="iso-field is-half is-error"><span class="iso-field__name">Электронная почта</span><span class="iso-field__box"><input type="email" value="name@mail" aria-invalid="true"></span><span class="iso-field__note">Проверьте адрес почты</span></label>
+<label class="iso-field is-half"><span class="iso-field__name">Телефон</span><span class="iso-field__box"><input type="tel" value=""></span><span class="iso-field__note">Нужен курьерской службе</span></label>
+<label class="iso-field is-half"><span class="iso-field__name">Тема</span><span class="iso-field__box"><select><option>Обмен или возврат</option><option>Оплата</option></select></span></label>
+<label class="iso-field"><span class="iso-field__name">Сообщение</span><span class="iso-field__box"><textarea></textarea></span></label>
+</form>
+</div></section>
+<section id="Check" class="kit"><h2 class="kit__h">Флажок и выбор одного <code>Check</code></h2><div class="iso-section iso-section--s">
+<label class="iso-check"><input type="checkbox" checked><span>Присылайте новости о дропах</span></label>
+<label class="iso-check is-error"><input type="checkbox"><span>Принимаю условия оферты</span></label>
+<div class="iso-stack" role="radiogroup" aria-label="Способ доставки" style="max-width: 640px"><label class="iso-pick"><input type="radio" name="kit-way" checked><span class="iso-pick__text"><b class="iso-label">Пункт выдачи СДЭК</b><small>3–15 дней</small></span><span class="iso-label iso-nowrap">300 ₽</span></label><label class="iso-pick"><input type="radio" name="kit-way"><span class="iso-pick__text"><b class="iso-label">Курьер СДЭК</b><small>3–15 дней, до двери</small></span><span class="iso-label iso-nowrap">490 ₽</span></label></div>
+</div></section>
+<section id="Accordion" class="kit"><h2 class="kit__h">Раскрывающаяся строка <code>Accordion</code></h2><div class="iso-section iso-section--s">
+<section class="iso-group" style="margin: 0">
+<h2 class="iso-group__title iso-h3">О бренде</h2>
+<div class="iso-acc"><h3><button class="iso-acc__btn" type="button" aria-expanded="true"><span>Что такое InSystemOut?</span><span class="iso-acc__mark" aria-hidden="true"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h18"></path></svg></span></button></h3><div class="iso-acc__body"><p>InSystemOut — это российский бренд технологичной и концептуальной одежды.</p></div></div>
+<div class="iso-acc"><h3><button class="iso-acc__btn" type="button" aria-expanded="false"><span>Где находится ваше производство?</span><span class="iso-acc__mark" aria-hidden="true"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h18M12 3v18"></path></svg></span></button></h3></div>
+</section>
+</div></section>
+<section id="List" class="kit"><h2 class="kit__h">Список и шаги <code>List</code></h2><div class="iso-section iso-section--s">
+<div class="iso-body-l" style="display: grid; gap: 16px; max-width: 560px">
+<div class="iso-item"><span class="iso-item__dot" aria-hidden="true"></span><p>Банковские карты МИР, Visa и Mastercard.</p></div>
+<div class="iso-item"><span class="iso-item__n" aria-hidden="true">1</span><p>Добавьте вещи в корзину и заполните данные.</p></div>
+<div class="iso-item"><span class="iso-item__n" aria-hidden="true">2</span><p>Выберите способ получения и оплату.</p></div>
+</div>
+</div></section>
+<section id="Spec" class="kit"><h2 class="kit__h">Характеристики <code>Spec</code></h2><div class="iso-section iso-section--s iso-section--deep">
+<dl style="max-width: 480px">
+<div class="iso-spec"><dt>Метод</dt><dd>Киберфлекс</dd></div>
+<div class="iso-spec"><dt>Силуэт</dt><dd>Свободный</dd></div>
+<div class="iso-spec"><dt>Уровень</dt><dd>Эпический</dd></div>
+</dl>
+</div></section>
+<section id="Scale" class="kit"><h2 class="kit__h">Шкалы <code>Scale</code></h2><div class="iso-section iso-section--s iso-section--steel">
+<div role="img" aria-label="Рабочая температура от плюс 5 до плюс 18">
+<div class="iso-thermo"><div class="iso-thermo__fill" style="left: 37.5%; width: 32.5%"></div></div>
+<div class="iso-thermo__marks iso-label"><span class="is-first">−10</span><span style="left: 37.5%">+5</span><span style="left: 70%">+18</span><span class="is-last">+30</span></div>
+</div>
+</div>
+<div class="iso-section iso-section--s">
+<div style="display: flex; justify-content: space-between; margin-bottom: 8px"><span>Россия</span><span class="iso-label">3–10 дней</span></div>
+<div class="iso-scale" aria-hidden="true"><div class="iso-scale__fill" style="left: 10%; width: 23%"></div></div>
+</div></section>
+<section id="Table" class="kit"><h2 class="kit__h">Таблица <code>Table</code></h2><div class="iso-section iso-section--s">
+<div class="iso-scroll" tabindex="0"><table class="iso-table"><thead><tr><th scope="col">Размер</th><th scope="col">Рост</th><th scope="col">Грудь</th><th scope="col">Талия</th></tr></thead><tbody><tr><th scope="row">S</th><td>180</td><td>93</td><td>79</td></tr><tr><th scope="row">M</th><td>180</td><td>99</td><td>85</td></tr></tbody></table></div>
+</div></section>
+<section id="InfoCard" class="kit"><h2 class="kit__h">Карточка факта <code>InfoCard</code></h2><div class="iso-section iso-section--s iso-section--lime">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 4px">
+<div class="iso-info">Доставка по России<div class="iso-info__key iso-number">от 300 ₽</div><p class="iso-small">СДЭК до двери или в пункт выдачи</p></div>
+<a class="iso-info" href="#">Служба поддержки<span class="iso-info__key iso-subtitle">insystemout@yandex.ru</span>Пн–Пт, 11:00–20:00 (МСК)</a>
+<div class="iso-info"><div class="iso-info__key iso-number">40 мм</div><p class="iso-small">Sternum System из ацеталя</p></div>
+</div>
+</div></section>
+<section id="ProductCard" class="kit"><h2 class="kit__h">Карточка товара <code>ProductCard</code></h2><div class="iso-section iso-section--s">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 20px">
+<a class="iso-product" href="#">
+<img class="iso-photo" src="img/nereus-1.webp" alt="Пальто, чёрный">
+<span class="iso-product__row"><span class="iso-subtitle">Нереус 1.0</span><span class="iso-product__price">57 970 ₽</span></span>
+<span class="iso-product__sub">Пальто, чёрный</span>
+<span class="iso-product__level"><span class="iso-rare" style="background: var(--rare-epic)"></span>Эпический</span>
+</a>
+<a class="iso-product" href="#">
+<img class="iso-photo" src="img/ogiwara.webp" alt="Пальто, хаяши серый">
+<span class="iso-product__row"><span class="iso-subtitle">Огивара 1.0</span><span class="iso-product__price">31 970 ₽</span></span>
+<span class="iso-product__sub">Пальто, хаяши серый</span>
+<span class="iso-product__level"><span class="iso-rare" style="background: var(--rare-epic)"></span>Эпический</span>
+</a>
+<a class="iso-product is-out" href="#">
+<img class="iso-photo" src="img/apollo-bronze.webp" alt="Куртка, бронза">
+<span class="iso-product__row"><span class="iso-subtitle">Аполло 1.0</span><span class="iso-product__price">Нет в наличии</span></span>
+<span class="iso-product__sub">Куртка, бронза</span>
+<span class="iso-product__level"><span class="iso-rare" style="background: var(--rare-legend)"></span>Легендарный</span>
+</a>
+</div>
+</div></section>
+<section id="ArticleCard" class="kit"><h2 class="kit__h">Карточка статьи <code>ArticleCard</code></h2><div class="iso-section iso-section--s">
+<a class="iso-article iso-article--lead" href="#">
+<span class="iso-article__photo"><img src="img/article-ecwcs.webp" alt="" style="object-position: 50% 45%"></span>
+<span class="iso-article__text"><h2 class="iso-h3">Принцип многослойности в одежде ECWCS</h2><span class="iso-body-l iso-muted">Как работает правильная многослойность.</span><span class="iso-article__cat">Стиль и тренды</span></span>
+</a>
+<div style="height: 20px"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 20px">
+<a class="iso-article" href="#">
+<span class="iso-article__photo"><img src="img/article-cordura.webp" alt=""></span>
+<span class="iso-article__text"><h3 class="iso-subtitle">Ткань CORDURA</h3><span class="iso-article__ex">Как за ней ухаживать.</span><span class="iso-article__cat">Материалы</span></span>
+</a>
+<div><a class="iso-article iso-article--row" href="#"><span class="iso-article__photo"><img src="img/article-cordura.webp" alt=""></span><span class="iso-article__text"><h3 class="iso-subtitle">Ткань CORDURA</h3></span></a></div>
+</div>
+</div></section>
+<section id="Gallery" class="kit"><h2 class="kit__h">Галерея товара <code>Gallery</code></h2><div class="iso-section iso-section--s iso-section--steel">
+<div class="iso-gallery" style="max-width: 520px">
+<div class="iso-gallery__thumbs" role="group" aria-label="Все фото">
+<button class="iso-thumb" type="button" aria-pressed="true" aria-label="Фото 1"><img src="img/nereus-1.webp" alt=""></button>
+<button class="iso-thumb" type="button" aria-pressed="false" aria-label="Фото 2"><img src="img/nereus-2.webp" alt=""></button>
+<button class="iso-thumb" type="button" aria-pressed="false" aria-label="Фото 3"><img src="img/nereus-3.webp" alt=""></button>
+</div>
+<div class="iso-gallery__main" role="group" aria-label="Фото товара" tabindex="0">
+<div class="iso-gallery__frame"><div class="iso-gallery__track"><img src="img/nereus-1.webp" alt="Пальто Нереус 1.0, вид спереди"><img src="img/nereus-2.webp" alt="Нереус 1.0, фото 2"><img src="img/nereus-3.webp" alt="Нереус 1.0, фото 3"></div></div>
+<div class="iso-gallery__nav"><button class="iso-icon-btn" type="button" aria-label="Предыдущее фото"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 4l-8 8 8 8"></path></svg></button><span class="iso-label" aria-live="polite">1 / 3</span><button class="iso-icon-btn" type="button" aria-label="Следующее фото"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 4l8 8-8 8"></path></svg></button></div>
+</div>
+</div>
+</div></section>
+<section id="CartLine" class="kit"><h2 class="kit__h">Строка корзины <code>CartLine</code></h2><div class="iso-section iso-section--s">
+<article class="iso-line">
+<a class="iso-line__photo" href="#" aria-label="Огивара 1.0"><img class="iso-photo" src="img/ogiwara.webp" alt=""></a>
+<div><h3 class="iso-title">Огивара 1.0</h3><p class="iso-muted">Хаяши серый, размер M</p><p class="iso-small" style="margin-top: var(--space-2)">Предзаказ, отправим до 30 дней</p></div>
+<div class="iso-line__price iso-title">31 970 ₽</div>
+<div class="iso-line__end"><div class="iso-qty" role="group" aria-label="Количество"><button type="button" aria-label="Меньше" disabled><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h18"></path></svg></button><output>1</output><button type="button" aria-label="Больше"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h18M12 3v18"></path></svg></button></div><button class="iso-link" type="button">Убрать</button></div>
+</article>
+</div></section>
+<section id="Summary" class="kit"><h2 class="kit__h">Итог заказа <code>Summary</code></h2><div class="iso-section iso-section--s">
+<aside class="iso-panel" style="max-width: 440px" aria-label="Ваш заказ"><h2 class="iso-h3">Ваш заказ</h2>
+<div class="iso-line iso-line--s"><img class="iso-photo iso-line__photo" src="img/ogiwara.webp" alt=""><div><div class="iso-label">Огивара 1.0</div><div class="iso-small iso-muted">Хаяши серый, M</div></div><div class="iso-line__price">31 970 ₽</div></div>
+<dl class="iso-sum" style="margin: 20px 0 24px"><div><dt>Вещи</dt><dd>31 970 ₽</dd></div><div><dt>Доставка</dt><dd>300 ₽</dd></div><div class="is-total"><dt class="iso-title">Итого</dt><dd class="iso-price">32 270 ₽</dd></div></dl>
+<button class="iso-btn iso-btn--primary iso-btn--wide" type="button">Заказать и оплатить</button></aside>
+</div></section>
+<section id="Alert" class="kit"><h2 class="kit__h">Сообщение <code>Alert</code></h2><div class="iso-section iso-section--s">
+<div class="iso-stack" style="gap: 12px"><div class="iso-alert" role="status"><span>Киллар 1.0 убрали из корзины</span><button class="iso-link" type="button">Вернуть</button></div><div class="iso-alert iso-alert--ok" role="status">Обращение отправлено</div><div class="iso-alert iso-alert--error" role="alert">Заполните отмеченные поля, и заказ можно будет отправить.</div></div>
+</div></section>
+<section id="OrderSteps" class="kit"><h2 class="kit__h">Ход заказа и статус <code>OrderSteps</code></h2><div class="iso-section iso-section--s">
+<ol class="iso-steps iso-steps--col"><li class="is-done">Принят</li><li class="is-done">Оплачен</li><li class="is-now">Собираем</li><li>Отправлен</li><li>Получен</li></ol>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px"><span class="iso-status iso-status--bad">Ждёт оплаты</span><span class="iso-status iso-status--now">Отправлен</span><span class="iso-status">Получен</span></div>
+</div></section>
+<section id="Header" class="kit"><h2 class="kit__h">Шапка <code>Header</code></h2><header class="iso-header">
+<a class="iso-logo" href="#">INSYSTEMOUT</a>
+<nav class="iso-header__nav" aria-label="Главное меню"><a href="#" aria-current="page">Каталог</a><a href="#">Частые вопросы</a><a href="#">Блог</a><a href="#">Миссия</a></nav>
+<label class="iso-header__langbox"><span class="iso-hidden">Язык</span><select class="iso-header__lang"><option>RU</option><option>EN</option><option>DE</option><option>中文</option></select></label>
+<a class="iso-header__acc" href="#" aria-label="Личный кабинет"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3h3l2 2v4l-2 2H9L7 9V5l2-2zM4 21v-4l3-3h10l3 3v4"></path></svg></a>
+<a class="iso-header__cart" href="#" aria-label="Корзина, пусто"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 4h4l3 12h10l3-9H7.2"></path><path d="M9 20h2M17 20h2"></path></svg><span>0</span></a>
+<div class="iso-header__burger"><button class="iso-burger" type="button" aria-expanded="false" aria-label="Открыть меню"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h12"></path></svg></button></div>
+</header></section>
+<section id="MobileMenu" class="kit"><h2 class="kit__h">Меню на телефоне <code>MobileMenu</code></h2><div style="position: relative; width: 390px; max-width: 100%; height: 580px"><div class="iso-page" style="height: 100%; overflow: visible">
+<header class="iso-header"><a class="iso-logo" href="#">INSYSTEMOUT</a><button class="iso-header__cart" type="button" aria-label="Корзина, пусто"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 4h4l3 12h10l3-9H7.2"></path><path d="M9 20h2M17 20h2"></path></svg><span>0</span></button><div class="iso-header__burger"><button class="iso-burger" type="button" aria-expanded="true" aria-label="Закрыть меню"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 5l14 14M19 5L5 19"></path></svg></button></div></header>
+<nav class="iso-menu" aria-label="Главное меню">
+<a class="iso-menu__link iso-title" href="#">Главная<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></a>
+<a class="iso-menu__link iso-title" href="#">Каталог<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></a>
+<a class="iso-menu__link iso-title" href="#">Частые вопросы<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></a>
+<a class="iso-menu__link iso-title" href="#">Блог<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></a>
+<a class="iso-menu__link iso-title" href="#">Миссия<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></a>
+<div class="iso-menu__langs iso-section--lime" role="group" aria-label="Язык"><button class="iso-tab" type="button" aria-pressed="true">RU</button><button class="iso-tab" type="button" aria-pressed="false">EN</button><button class="iso-tab" type="button" aria-pressed="false">DE</button><button class="iso-tab" type="button" aria-pressed="false">中文</button></div>
+<div class="iso-menu__small"><a class="iso-link" href="#">Телеграм</a><a class="iso-link" href="#">ВКонтакте</a></div>
+</nav>
+</div></div></section>
+<section id="Footer" class="kit"><h2 class="kit__h">Подвал <code>Footer</code></h2><footer class="iso-footer">
+<div class="iso-footer__cols">
+<div><h2 class="iso-subtitle">Частые вопросы</h2><a href="#">О бренде и концепции</a><a href="#">О продуктах и ценах</a><a href="#">Заказ и размеры</a></div>
+<div><h2 class="iso-subtitle">Заказ</h2><a href="#">Доставка</a><a href="#">Обмен и возврат</a><a href="#">Предзаказ</a></div>
+<div><h2 class="iso-subtitle">Связь</h2><a href="#">Контакты</a><a href="#">Партнёрство</a><a href="#">Карьера</a></div>
+<div><h2 class="iso-subtitle">Компания</h2><a href="#">Публичная оферта</a><a href="#">Политика конфиденциальности</a></div>
+</div>
+<div class="iso-footer__end"><span>© Insystemout</span><a href="#">Телеграм</a><a href="#">ВКонтакте</a><a href="#">Написать нам</a></div>
+</footer></section>
+<section id="PageHead" class="kit"><h2 class="kit__h">Шапка раздела <code>PageHead</code></h2><div class="iso-section iso-section--s iso-section--steel">
+<nav class="iso-subnav" aria-label="Справка"><a href="#">Частые вопросы</a><span aria-current="page">Заказ</span><a href="#">Связь</a><a href="#">Компания</a></nav>
+<div class="iso-head">
+<h1 class="iso-display">Заказ</h1>
+<p class="iso-lead">От корзины до посылки: как оформить, оплатить, получить и вернуть.</p>
+</div>
+</div></section>
+<section id="Section" class="kit"><h2 class="kit__h">Секция и фоны <code>Section</code></h2><div class="iso-section iso-section--s">
+<div class="iso-section__head" style="margin: 0"><h2 class="iso-h3">Бетон</h2><span class="iso-muted">основной фон</span></div>
+</div>
+<div class="iso-section iso-section--s iso-section--lime">
+<div class="iso-section__head" style="margin: 0"><h2 class="iso-h3">Лайм</h2><span class="iso-muted">один акцент на экран, карточки фактов</span></div>
+</div>
+<div class="iso-section iso-section--s iso-section--steel">
+<div class="iso-section__head" style="margin: 0"><h2 class="iso-h3">Сталь</h2><span class="iso-muted">шапка раздела, блог, температура</span></div>
+</div>
+<div class="iso-section iso-section--s iso-section--ink">
+<div class="iso-section__head" style="margin: 0"><h2 class="iso-h3">Чёрный</h2><span class="iso-muted">товары на главной, шапка, подвал</span></div>
+</div>
+<div class="iso-section iso-section--s iso-section--deep">
+<div class="iso-section__head" style="margin: 0"><h2 class="iso-h3">Тёмный</h2><span class="iso-muted">орбита, уход и сводка</span></div>
+</div></section>
+<section id="Split" class="kit"><h2 class="kit__h">Две колонки <code>Split</code></h2><div class="iso-split">
+<div class="iso-split__side" role="group" aria-label="Темы"><button class="iso-tab iso-tab--wide" type="button" aria-pressed="true">Доставка</button><button class="iso-tab iso-tab--wide" type="button" aria-pressed="false">Обмен и возврат</button></div>
+<div><h2 class="iso-h2">Доставка</h2><section class="iso-row"><h3 class="iso-title">Сроки</h3><div><p class="iso-body-l">По России от 3 до 10 дней.</p></div></section></div>
+</div></section>
+<section id="Dialog" class="kit"><h2 class="kit__h">Окно <code>Dialog</code></h2><div class="iso-section iso-section--s iso-section--steel">
+<div class="iso-dialog" role="dialog" aria-modal="true" aria-labelledby="kit-dlg"><h2 class="iso-h3" id="kit-dlg">Персональный заказ</h2><p style="margin: 16px 0 24px">Вещь сошьём под вас. После оплаты отменить заказ нельзя, вернуть можно только при браке.</p><div style="display: flex; flex-wrap: wrap; gap: 16px"><button class="iso-btn iso-btn--m" type="button">Согласен</button><button class="iso-link" type="button">Отмена</button></div></div>
+</div></section>
+<section id="Consent" class="kit"><h2 class="kit__h">Согласие на cookie <code>Consent</code></h2><section class="iso-consent" aria-label="Cookie"><p>Для работы корзины нужны обязательные cookie. Статистику включаем, только если вы согласны.</p><div class="iso-consent__btns"><button class="iso-btn iso-btn--m" type="button">Только обязательные</button><button class="iso-btn iso-btn--m" type="button">Разрешить все</button></div></section></section>
+<section id="Loading" class="kit"><h2 class="kit__h">Загрузка <code>Loading</code></h2><div class="iso-section iso-section--s">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 20px" aria-busy="true"><div><div class="iso-photo iso-wait"></div><div class="iso-wait" style="height: 22px; margin-top: 12px"></div></div><div><div class="iso-photo iso-wait"></div><div class="iso-wait" style="height: 22px; margin-top: 12px"></div></div><div><button class="iso-btn" type="button" aria-busy="true">Отправляем…</button></div></div>
+</div></section>
+</div>
+<script src="iso.js"></script>
+</body>
+</html>

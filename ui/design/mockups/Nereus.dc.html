@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Нереус 1.0</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.pg .hero{display:grid;grid-template-columns:minmax(0,53fr) minmax(0,47fr)}
+.pg .side{padding:var(--space-10) 8.5% var(--space-14) var(--gutter);background:var(--steel);color:var(--ink);clip-path:polygon(0 0,100% 0,100% 88%,93% 100%,0 100%)}
+.pg .info{display:flex;flex-direction:column;gap:var(--space-6);padding:var(--space-10) var(--gutter) var(--space-14) clamp(24px,3cqw,48px)}
+.pg .cons{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--space-10) 72px;align-items:center}
+.pg .cons .iso-option{display:block}
+.pg .map{position:relative}.pg .map .iso-photo{aspect-ratio:940/1167}
+.pg .pin{position:absolute;display:grid;place-items:center;width:48px;height:48px;margin:-24px 0 0 -24px}
+.pg .pin span{width:12px;height:12px;background:var(--paper);transform:rotate(45deg);box-shadow:0 0 0 5px rgba(11,13,18,.72)}
+.pg .pin:hover span{background:var(--lime)}.pg .pin[aria-pressed=true] span{width:20px;height:20px;background:var(--lime)}
+.pg .fabric{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:var(--space-4) 64px;margin-top:var(--space-6)}
+.pg .hw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-1);margin-top:var(--space-10)}
+@container (max-width:860px){.pg .hero,.pg .cons{grid-template-columns:minmax(0,1fr)}.pg .side{clip-path:none;padding:var(--space-6) var(--gutter)}.pg .iso-gallery{margin:0 auto;max-width:520px}.pg .info{padding:var(--space-8) var(--gutter) var(--space-10)}.pg .map{max-width:520px}.pg .hw{grid-template-columns:repeat(2,minmax(0,1fr))}.pg .hw p{overflow-wrap:anywhere;hyphens:manual}}
+</style>
+</helmet>
+<div class="iso-page iso-page--dark pg">
+<dc-import name="SiteHeader" current="catalog" cart="{{cartCount}}" hint-size="100%,84px"></dc-import>
+<div style="position: relative">
+
+<div class="hero">
+<div class="side">
+<div class="iso-gallery">
+<div class="iso-gallery__thumbs" role="group" aria-label="Все фото">
+<sc-for list="{{thumbs}}" as="t" hint-placeholder-count="3"><button class="iso-thumb" type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}" aria-label="{{t.label}}"><img src="{{t.src}}" alt=""></button></sc-for>
+</div>
+<div role="group" aria-label="Фото товара" tabindex="0" onKeyDown="{{key}}" onTouchStart="{{ts}}" onTouchEnd="{{te}}" class="iso-gallery__main">
+<div class="iso-gallery__frame">
+<div class="iso-gallery__track" style="transform: translateX({{shift}})">
+<sc-for list="{{thumbs}}" as="t" hint-placeholder-count="3"><img src="{{t.src}}" alt="{{t.alt}}" draggable="false"></sc-for>
+</div>
+</div>
+<div class="iso-gallery__nav">
+<button class="iso-icon-btn" type="button" onClick="{{prev}}" aria-label="Предыдущее фото"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 4l-8 8 8 8"></path></svg></button>
+<span class="iso-label" aria-live="polite">{{count}}</span>
+<button class="iso-icon-btn" type="button" onClick="{{next}}" aria-label="Следующее фото"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 4l8 8-8 8"></path></svg></button>
+</div>
+</div>
+</div>
+</div>
+<div class="info iso-on-dark">
+<nav class="iso-small iso-muted" aria-label="Хлебные крошки"><a href="Home.dc.html">Главная</a> / <a href="Catalog.dc.html">Каталог</a> / Нереус 1.0</nav>
+<h1 class="iso-display">Нереус 1.0</h1>
+<p class="iso-body-l iso-muted" style="max-width: 48ch">{{lead}}</p>
+<div>
+<div style="margin-bottom: var(--space-2)">Версия</div>
+<div class="iso-stack" role="group" aria-label="Версия">
+<sc-for list="{{vars}}" as="v" hint-placeholder-count="3"><button class="iso-option iso-option--photo" type="button" onClick="{{v.pick}}" aria-pressed="{{v.on}}">
+<img src="{{v.src}}" alt="">
+<span style="flex: 1"><span class="iso-subtitle" style="display: block">{{v.name}}</span><span class="iso-small" style="display: flex; align-items: center; gap: var(--space-2)"><span class="iso-rare" aria-hidden="true" style="background: {{v.dot}}"></span>{{v.level}}</span></span>
+<span class="iso-label iso-nowrap">{{v.price}}</span>
+</button></sc-for>
+</div>
+</div>
+<div>
+<div class="iso-pair"><span>Размер</span><a href="Sizes.dc.html" class="iso-link iso-link--lime">Как выбрать размер</a></div>
+<div class="iso-sizes" role="group" aria-label="Размер">
+<sc-for list="{{sizes}}" as="s" hint-placeholder-count="5"><button class="iso-size" type="button" onClick="{{s.pick}}" aria-pressed="{{s.on}}">{{s.label}}</button></sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4) var(--space-8)">
+<div><div class="{{priceCls}}">{{price}}</div><div class="iso-small iso-muted">{{status}}</div></div>
+<button class="iso-btn iso-btn--primary" type="button" onClick="{{order}}" style="flex: 1 1 280px"><span aria-live="polite">{{ctaText}}</span></button>
+</div>
+<div class="iso-small iso-muted" style="display: flex; align-items: center; gap: var(--space-2)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 11h14v10H5zM8 11V7l2-3h4l2 3v4"></path></svg>Кастом пока закрыт</div>
+</div>
+</div>
+</div>
+
+<sc-if value="{{full}}" hint-placeholder-val="{{true}}">
+<section class="iso-section">
+<div class="cons">
+<div class="map">
+<img class="iso-photo" src="/_blob/7f0b55536083cd9e799c6f18e73a23a1" alt="Чёрный Нереус вполоборота: пояс на пряжке, рука в наклонном кармане">
+<sc-for list="{{pins}}" as="p" hint-placeholder-count="6"><button class="pin" type="button" onClick="{{p.pick}}" aria-pressed="{{p.on}}" aria-label="{{p.name}}" style="left: {{p.x}}; top: {{p.y}}"><span></span></button></sc-for>
+</div>
+<div>
+<h2 class="iso-h2">Собрано по деталям</h2>
+<div class="iso-stack" role="group" aria-label="Детали пальто" style="margin-top: var(--space-8)">
+<sc-for list="{{pins}}" as="p" hint-placeholder-count="6"><button class="iso-option" type="button" onClick="{{p.pick}}" aria-pressed="{{p.on}}"><span class="iso-subtitle" style="display: block">{{p.name}}</span><sc-if value="{{p.on}}" hint-placeholder-val="{{false}}"><span style="display: block; margin-top: var(--space-1); max-width: 52ch">{{p.text}}</span></sc-if></button></sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<section class="iso-section iso-section--lime">
+<h2 class="iso-h2">Карбон Хайпора</h2>
+<div class="fabric iso-lead">
+<p>Основная ткань и вставки: 100% полиэстер.</p>
+<p>Подкладка: 100% полиэстер, 84 г/м², чёрная с серебристыми точками.</p>
+</div>
+<div class="hw">
+<sc-for list="{{hw}}" as="h" hint-placeholder-count="4"><div class="iso-info"><div class="iso-info__key iso-number">{{h.n}}</div><p class="iso-small" style="margin: var(--space-2) 0 0">{{h.t}}</p></div></sc-for>
+</div>
+</section>
+
+<section class="iso-section iso-section--steel">
+<div class="iso-section__head">
+<h2 class="iso-display iso-nowrap">+5…+18 °C</h2>
+<p class="iso-lead" style="max-width: 30ch">Верхний слой для города в межсезонье. Диапазон ориентировочный.</p>
+</div>
+<div role="img" aria-label="Шкала температуры от минус 10 до плюс 30 градусов, рабочий диапазон от плюс 5 до плюс 18">
+<div class="iso-thermo"><div class="iso-thermo__fill" style="left: 37.5%; width: 32.5%"></div></div>
+<div class="iso-thermo__marks iso-label"><span class="is-first">−10</span><span style="left: 37.5%">+5</span><span style="left: 70%">+18</span><span class="is-last">+30</span></div>
+</div>
+</section>
+</sc-if>
+
+<section class="iso-section iso-section--deep" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: var(--space-14) 80px">
+<sc-if value="{{full}}" hint-placeholder-val="{{true}}"><div>
+<h2 class="iso-h3" style="margin: 0 0 var(--space-5)">Уход</h2>
+<p style="margin: 0 0 var(--space-3)">Локальные загрязнения удалять мягкой влажной тканью с нейтральным средством.</p>
+<p style="margin: 0 0 var(--space-3)">Не отбеливать и не гладить.</p>
+<p>Не хранить долго в сложенном виде: появляются заломы.</p>
+<h2 class="iso-h3" style="margin: var(--space-10) 0 var(--space-5)">Графика</h2>
+<p style="margin: 0 0 var(--space-3)">Логотип InSystemOut по центру кокетки спинки, матовая термотрансферная плёнка.</p>
+<p>Съёмный патч «INSYSTEMOUT» на воротнике, на контактной ленте.</p>
+</div></sc-if>
+<div>
+<h2 class="iso-h3" style="margin: 0 0 var(--space-5)">Сводка</h2>
+<dl><sc-for list="{{facts}}" as="f" hint-placeholder-count="7"><div class="iso-spec"><dt>{{f.k}}</dt><dd>{{f.v}}</dd></div></sc-for></dl>
+</div>
+</section>
+
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+<sc-if value="{{rules}}" hint-placeholder-val="{{false}}"><div class="iso-shade" onClick="{{shade}}"><div class="iso-dialog" role="dialog" aria-modal="true" aria-labelledby="rules-t" onKeyDown="{{keys}}" lang="{{lang}}"><h2 class="iso-h3" id="rules-t">Персональный заказ</h2><p class="iso-body-l" style="margin: var(--space-4) 0 var(--space-5)">Мы сошьём вещь специально для вас. Поэтому условия отличаются от обычной покупки.</p>
+<sc-for list="{{ruleList}}" as="x" hint-placeholder-count="4"><div class="iso-item" style="margin-bottom: var(--space-3)"><span class="iso-item__dot" aria-hidden="true"></span><p>{{x.t}}</p></div></sc-for>
+<p style="margin: var(--space-5) 0 0"><a class="iso-link" href="Order.dc.html">Все условия</a></p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-6); margin-top: var(--space-5)"><button class="iso-btn iso-btn--m" type="button" id="rules-ok" onClick="{{agree}}">Согласен, в корзину</button><button class="iso-link" type="button" onClick="{{refuse}}">Не сейчас</button></div></div></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4000}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); const n = parseInt(p && p.start, 10); this.state = { v: n >= 0 && n < 3 ? n : 2, i: 0, size: 'M', done: false, pin: 0, rules: false };
+    if (!(n >= 0)) try { const j = JSON.parse(sessionStorage.getItem('iso-nereus') || 'null'); if (j && Date.now() - j.t < 15000) this.state.v = j.v; } catch (e) {}
+  }
+  go(d) { this.setState({ i: (this.state.i + d + 3) % 3 }); }
+  ask() { this.setState({ rules: true }); setTimeout(() => { const b = document.getElementById('rules-ok'); if (b) b.focus({ preventScroll: true }); }, 60); }
+  shut(ok) { this.setState(ok ? { rules: false, done: true } : { rules: false }); const b = document.querySelector('.iso-btn--primary'); if (b) b.focus({ preventScroll: true }); }
+  renderVals() {
+    const s = this.state, b = 'https://insystemout.com/service/codex/', B = '/_blob/';
+    const A5 = ['S', 'M', 'L', 'XL', '2XL'];
+    const V = [
+      { name: 'Лунная пыль', level: 'Легендарный', dot: '#ffd02e', sizes: A5, ph: ['27ee893d1cd3a119a04c56b9e561d9ac', '5b6393e522ce81ece9629ad77763a455', 'efd687ceda85603d162f0bd4dc9147e2'] },
+      { name: 'Чёрный', level: 'Эпический', dot: '#b03cff', price: '57 970 ₽', status: 'Под заказ', cta: 'Заказать', sizes: A5, ph: ['1e9c9e61b86c66dad8a36c0993d088c0', '336223f61d5772286213b5ae1d4e29a9', '8b1017b553fc2213feeb8d795a88f101'] },
+      { name: 'Чёрный', level: 'Редкий', dot: '#2fa4ec', price: '37 490 ₽', status: 'Предзаказ', cta: 'Оформить предзаказ', sizes: ['S', 'M', 'L', 'XL'], ph: ['e04bbb6290fd665cd01e7778b6a5d8e7', 'ef0c8e1e2e40f8cd6b966b5e441eab45', '7f0b55536083cd9e799c6f18e73a23a1'] }
+    ];
+    const c = V[s.v], size = c.sizes.includes(s.size) ? s.size : 'M', full = s.v === 2;
+    const P = [
+      ['Воротник-стойка', 'Высокий, из трёх деталей, прикрывает шею. На контактной ленте держится съёмный патч.', '38%', '11%'],
+      ['Свободный крой', 'Длина чуть ниже колен, расширенная линия плеча. Хватает места для движений и нижних слоёв.', '74%', '17%'],
+      ['Съёмный пояс', 'Пристёгивается на Sternum System и затягивает пальто по талии.', '66%', '40%'],
+      ['Карманы', 'Два наклонных на молниях и два внутренних на кнопках.', '60%', '56%'],
+      ['Контрастные вставки', 'Боковины и настрочная планка борта подчёркивают геометрию кроя.', '80%', '76%'],
+      ['Двухзамковая молния', 'Расстёгивается сверху и снизу, отталкивает воду. Внутри ветрозащитная планка.', '43%', '93%']
+    ];
+    return {
+      full, cartCount: s.done && c.price ? 1 : 0,
+      lead: full ? 'Мужское длинное пальто свободного кроя из ткани Карбон Хайпора. Высокий воротник со съёмным патчем, двухзамковая молния, съёмный пояс и контрастные боковины.' : 'Мужское демисезонное пальто свободного силуэта.',
+      thumbs: c.ph.map((id, i) => ({ src: B + id, on: i === s.i, bar: i === s.i ? '#0b0d12' : '#8aa5b8', label: 'Фото ' + (i + 1), alt: 'Нереус 1.0, ' + c.name + ', фото ' + (i + 1), pick: () => this.setState({ i }) })),
+      shift: (-100 * s.i) + '%', count: (s.i + 1) + ' / ' + c.ph.length,
+      prev: () => this.go(-1), next: () => this.go(1),
+      key: (e) => { if (e.key === 'ArrowLeft') this.go(-1); if (e.key === 'ArrowRight') this.go(1); },
+      ts: (e) => { const t = e.touches && e.touches[0]; if (t) { this.x0 = t.clientX; this.y0 = t.clientY; } },
+      te: (e) => { const t = e.changedTouches && e.changedTouches[0]; if (!t || this.x0 == null) return; const d = t.clientX - this.x0, y = t.clientY - this.y0; this.x0 = null; if (Math.abs(d) > 40 && Math.abs(d) > Math.abs(y)) this.go(d < 0 ? 1 : -1); },
+      vars: V.map((v, n) => ({ name: v.name, level: v.level, dot: v.dot, src: B + v.ph[0], price: v.price || 'Нет в наличии', fs: v.price ? '20px' : '16px', on: n === s.v, pick: () => this.setState({ v: n, i: 0, done: false }) })),
+      sizes: c.sizes.map((label) => ({ label, on: label === size, pick: () => this.setState({ size: label, done: false }) })),
+      price: c.price || 'Нет в наличии', priceCls: c.price ? 'iso-price' : 'iso-title', status: c.status || 'Сообщим, когда появится',
+      ctaText: c.price ? (s.done ? 'В корзине, размер ' + size : c.cta + ' ' + size) : (s.done ? 'Сообщим о размере ' + size : 'Сообщить о поступлении'),
+      order: () => { if (s.done && c.price) this.open('Cart'); else if (c.status === 'Под заказ') this.ask(); else this.setState({ done: true }); },
+      rules: s.rules, ruleList: ['Срок изготовления от 14 до 30 рабочих дней с момента оплаты.', 'После оплаты отменить заказ нельзя.', 'Вещь без дефекта вернуть или обменять нельзя.', 'При браке или несоответствии заказу вернём деньги или заменим вещь.'].map((t) => ({ t })),
+      agree: () => this.shut(true), refuse: () => this.shut(false), shade: (e) => { if (e.target === e.currentTarget) this.shut(false); },
+      keys: (e) => {
+        if (e.key === 'Escape') return this.shut(false);
+        if (e.key !== 'Tab') return;
+        const f = [...e.currentTarget.querySelectorAll('a, button')], a = f[0], z = f[f.length - 1];
+        if (e.shiftKey && e.target === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && e.target === z) { e.preventDefault(); a.focus(); }
+      },
+
+      pins: P.map(([name, text, x, y], n) => ({ name, text, x, y, on: n === s.pin, pick: () => this.setState({ pin: n }) })),
+      hw: [['№5', 'Водооттал\u00adкивающая двухзамковая молния'], ['40 мм', 'Sternum System и быстросъёмный фиксатор ремня из ацеталя'], ['25 мм', 'Контактная лента под съёмный патч'], ['18 мм', 'Кнопки']].map(([n, t]) => ({ n, t })),
+      facts: [['Метод', 'Киберфлекс'], ['Версия', c.name], ['Категория', 'Пальто'], ['Силуэт', 'Свободный'], ['Уровень', c.level], ['Пол', 'Мужской'], ['Биом', 'Демисезонный']].map(([k, v]) => ({ k, v }))
+    };
+  }
+}
+</script>
+</body>
+</html>
