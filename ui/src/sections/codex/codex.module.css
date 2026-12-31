@@ -1,0 +1,84 @@
+:global(.iso-page) .gate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-8);
+}
+:global(.iso-page) .facts {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: var(--space-1);
+}
+@container (max-width:860px) {
+  :global(.iso-page) .facts {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+@container (max-width:360px) {
+  :global(.iso-page) .facts {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+:global(.iso-page) .contacts {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: var(--space-1);
+}
+@container (max-width:1180px) {
+  :global(.iso-page) .contacts {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+@container (max-width:600px) {
+  :global(.iso-page) .contacts {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+:global(.iso-page) .ask {
+  display: grid;
+  grid-template-columns: minmax(0,5fr) minmax(0,7fr);
+  gap: var(--space-8) var(--space-14);
+  align-items: center;
+}
+:global(.iso-page) .cards {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: var(--space-1);
+}
+@container (max-width:640px) {
+  :global(.iso-page) .cards {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+@container (max-width:1080px) {
+  :global(.iso-page) .ask {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+:global(.iso-page) .legal {
+  margin-top: var(--space-5);
+  padding: var(--space-6) var(--space-5);
+  background: var(--deep);
+  color: var(--paper);
+}
+:global(.iso-page) .legal dt:not(:first-child) {
+  font-size: var(--fs-small);
+  color: var(--text-light-2);
+}
+:global(.iso-page) .legal dd {
+  margin-bottom: var(--space-3);
+}
+:global(.iso-page) .legal dd:last-child {
+  margin: 0;
+}
+:global(.iso-page) .answer {
+  display: grid;
+  gap: var(--space-3);
+}
+:global(.iso-page) .range {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-2);
+}
