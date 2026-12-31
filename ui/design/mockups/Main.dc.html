@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Огивара 1.0</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.pg .stagebox{position:relative}
+.pg .stagebox__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+.pg .hero{position:relative;display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr)}
+.pg .slab{display:flex;flex-direction:column;gap:var(--space-6);padding:var(--space-10) 15% var(--space-14) var(--gutter);background:var(--ink);clip-path:polygon(0 0,100% 0,88% 56%,88% 100%,0 100%)}
+.pg .stage{position:relative;display:flex;justify-content:center;align-items:flex-end;padding:var(--space-10) 5cqw 0 0;margin-left:clamp(0px,1cqw,20px)}
+.pg .mats{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--space-8) 64px;align-items:center}
+.pg .mats .iso-h2{margin-bottom:var(--space-8)}
+.pg .shot{display:flex;justify-content:center}.pg .shot img{width:min(100%,520px);height:auto;aspect-ratio:2/3}
+.pg .cut{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--space-10) var(--space-14)}
+.pg .slit{position:relative;min-height:560px;background:var(--photo);clip-path:polygon(0 0,calc(100% - var(--cut-l)) 0,100% var(--cut-l),100% 100%,var(--cut-l) 100%,0 calc(100% - var(--cut-l)))}
+.pg .slit img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pg .det{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-8) var(--space-5)}
+.pg .det img{width:100%;aspect-ratio:9/11;object-fit:cover}.pg .det h3{margin:var(--space-4) 0 var(--space-1)}
+.pg .fit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:var(--space-5) var(--space-10);margin-top:var(--space-10);padding-top:var(--space-8);border-top:2px solid var(--ink)}
+@container (max-width:860px){.pg .hero,.pg .cut,.pg .mats{grid-template-columns:minmax(0,1fr)}.pg .slab{clip-path:none;padding:var(--space-10) var(--gutter)}.pg .slit{min-height:0;aspect-ratio:4/5}.pg .shot,.pg .stage{order:-1}.pg .stage{padding-top:var(--space-6)}.pg .shot img{width:min(74%,420px)}}
+@container (max-width:600px){.pg .det{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-8) var(--space-4)}.pg .det .wide{grid-column:1/-1}.pg .det .wide img{aspect-ratio:5/4;object-position:50% 40%}}
+</style>
+</helmet>
+<div class="iso-page iso-page--dark pg">
+<dc-import name="SiteHeader" current="catalog" cart="{{cartCount}}" hint-size="100%,84px"></dc-import>
+
+<div class="stagebox">
+<img class="stagebox__bg" src="/_blob/83820941e45007dcd7093286986df0f2" alt="">
+
+
+<div class="hero">
+<div class="slab iso-on-dark">
+<nav class="iso-small iso-muted" aria-label="Хлебные крошки"><a href="Home.dc.html">Главная</a> / <a href="Catalog.dc.html">Каталог</a> / Огивара 1.0</nav>
+<h1 class="iso-display">Огивара 1.0</h1>
+<p class="iso-body-l iso-muted" style="max-width: 46ch">Демисезонный тренч прямого кроя из жатой крапивы с отделкой искусственной кожей. Высокий воротник-стойка, скрытые карманы, графеновая подкладка и регулировка низа на застёжках.</p>
+<div style="display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-8); align-items: center">
+<span style="display: flex; align-items: center; gap: var(--space-3)"><img src="/_blob/5d5eef982f22f375848f8faf9a33f43d" alt="" style="width: 44px; height: 44px; object-fit: cover; object-position: 100% 0"> Хаяши серый</span>
+<span class="iso-muted" style="display: flex; align-items: center; gap: var(--space-2)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 11h14v10H5zM8 11V7l2-3h4l2 3v4"></path></svg>Кастом пока закрыт</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: var(--space-2)">
+<div class="iso-pair"><span>Размер</span><a href="Sizes.dc.html" class="iso-link iso-link--lime">Как выбрать размер</a></div>
+<div class="iso-sizes" role="group" aria-label="Размер">
+<sc-for list="{{sizes}}" as="s" hint-placeholder-count="6">
+<button class="iso-size" type="button" onClick="{{s.pick}}" aria-pressed="{{s.on}}">{{s.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4) var(--space-8)">
+<div><div class="iso-price">31 970 ₽</div><div class="iso-small iso-muted">Под заказ</div></div>
+<button class="iso-btn iso-btn--primary" type="button" onClick="{{order}}" style="flex: 1 1 220px"><span aria-live="polite">{{ctaText}}</span></button>
+</div>
+</div>
+
+<div class="stage">
+<div style="position: relative; width: min(100%, 700px); aspect-ratio: 100 / 112">
+<svg aria-hidden="true" viewBox="0 0 1000 1120" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<path d="M150 860L230 1120M850 860L770 1120M230 1120L420 860L500 1120L580 860L770 1120" stroke="#0b0d12" stroke-width="16" fill="none"></path>
+<path d="M60 20H900L970 90V880H130L60 810Z" fill="#0b0d12"></path>
+<path d="M84 44H890L946 100V856H140L84 800Z" fill="#cceb57"></path>
+<path d="M84 700L84 800L140 856H300ZM946 260V100L890 44H730Z" fill="#b6d63f"></path>
+<path d="M60 20H300M730 880H970" stroke="#eef3f6" stroke-width="6"></path>
+<path d="M200 0v26M500 0v26M800 0v26" stroke="#0b0d12" stroke-width="10"></path>
+</svg>
+<img src="/_blob/18e2b598895373c65a3cecf308d6848b" alt="Пальто Огивара 1.0, фото вполоборота: жатая серая ткань, чёрный воротник-стойка и планка из экокожи" style="position: absolute; left: 50%; bottom: 0; height: 101.5%; width: auto; max-width: none; transform: translateX(-52%)">
+</div>
+</div>
+</div>
+</div>
+
+<section class="iso-section iso-section--lime">
+<div class="mats">
+<div>
+<h2 class="iso-h2">Разберите пальто на слои</h2>
+<div class="iso-stack" role="group" aria-label="Слои пальто">
+<sc-for list="{{mats}}" as="m" hint-placeholder-count="4">
+<button class="iso-option" type="button" onClick="{{m.pick}}" aria-pressed="{{m.on}}" style="flex-wrap: wrap; justify-content: space-between; gap: var(--space-1) var(--space-6)">
+<span style="flex: 1 1 300px"><span class="iso-title" style="display: block">{{m.name}}</span><span style="display: block; margin-top: var(--space-1)">{{m.text}}</span></span>
+<span class="iso-title" style="white-space: nowrap">{{m.num}}</span>
+</button>
+</sc-for>
+</div>
+</div>
+<div class="shot"><img src="{{matImg}}" alt="{{matAlt}}"></div>
+</div>
+</section>
+
+<section class="iso-section iso-section--steel">
+<div class="iso-section__head">
+<h2 class="iso-display iso-nowrap">+10…+18 °C</h2>
+<p class="iso-lead" style="max-width: 30ch">Городской демисезон: сухая и прохладная погода.</p>
+</div>
+<div role="img" aria-label="Шкала температуры от минус 10 до плюс 30 градусов, рабочий диапазон от плюс 10 до плюс 18">
+<div class="iso-thermo">
+<div class="iso-thermo__fill" style="left: 50%; width: 20%"></div>
+</div>
+<div class="iso-thermo__marks iso-label"><span class="is-first">−10</span><span style="left: 25%">0</span><span style="left: 50%">+10</span><span style="left: 70%">+18</span><span class="is-last">+30</span></div>
+</div>
+</section>
+
+<section class="iso-section">
+<div class="cut">
+<div class="slit">
+<img src="/_blob/8c1117bacc65687a01c51fe92e64de8d" alt="{{openAlt}}">
+<img src="/_blob/1ac90b2b3f67ce66ab3867593d7caa48" alt="{{shutAlt}}" style="opacity: {{shutOpacity}}">
+</div>
+<div style="display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-10)">
+<div style="display: flex; flex-direction: column; gap: var(--space-6); align-items: flex-start">
+<h2 class="iso-h2">Крой под движение</h2>
+<p class="iso-body-l" style="max-width: 46ch">Боковые разрезы держат две застёжки Sternum System. Раскройте их для широкого шага или застегните, чтобы собрать силуэт.</p>
+<div role="group" aria-label="Боковой разрез" style="display: flex; gap: var(--space-1); width: min(100%, 400px)">
+<sc-for list="{{slits}}" as="v" hint-placeholder-count="2"><button class="iso-tab" type="button" onClick="{{v.pick}}" aria-pressed="{{v.on}}" style="flex: 1">{{v.label}}</button></sc-for>
+</div>
+</div>
+<div class="det">
+<div class="wide"><img class="iso-notch" src="/_blob/1d2f06df87d1f9b2acf262ce6e80e418" alt="Воротник-стойка и планка из экокожи"><h3 class="iso-subtitle">Воротник-стойка</h3><p>Ворот и центральная планка борта из двух слоёв экокожи.</p></div>
+<div><img class="iso-notch" src="/_blob/5d5eef982f22f375848f8faf9a33f43d" alt="Плечо и рукав из жатой ткани"><h3 class="iso-subtitle">Свой рисунок</h3><p>Тай-дай с чёрным напылением делает каждое изделие неповторимым.</p></div>
+<div><img class="iso-notch" src="/_blob/ce09f9aac8721ef8b2d809fc4fe491de" alt="Низ пальто с расстёгнутой планкой"><h3 class="iso-subtitle">Свобода шага</h3><p>Двухзамковая молния расстёгивается снизу.</p></div>
+</div>
+</div>
+</div>
+<div class="fit iso-body-l">
+<p>Свободный прямой силуэт длиной ниже колен.</p>
+<p>Спущенная линия плеча, широкий рукав с заужением книзу.</p>
+<p>Нагрудные карманы на потайных молниях, скрытые под лацканом.</p>
+</div>
+</section>
+
+<section class="iso-section iso-section--deep" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: var(--space-14) 80px">
+<div>
+<h2 class="iso-h3" style="margin: 0 0 var(--space-8)">Уход</h2>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-8) var(--space-6)">
+<div><svg aria-hidden="true" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="#cceb57" stroke-width="3"><path d="M18 6h20l12 12v20L38 50H18L6 38V18z"></path><path d="M23 40V17h8l4 4v5l-4 4h-8"></path></svg><p style="margin: var(--space-3) 0 0">Только деликатная сухая чистка.</p></div>
+<div><svg aria-hidden="true" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="#cceb57" stroke-width="3"><path d="M5 16l6 30h34l6-30M7 24c8-6 12 5 21 0s13 5 21 0M8 6l40 46M48 6L8 52"></path></svg><p style="margin: var(--space-3) 0 0">Без машинной стирки и сушки.</p></div>
+<div><svg aria-hidden="true" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="#cceb57" stroke-width="3"><path d="M5 44c0-14 8-20 20-20h18L40 12H18M43 24l7 20H5"></path><path d="M26 34h6"></path></svg><p style="margin: var(--space-3) 0 0">Гладить с изнанки через ткань, до 110 °C.</p></div>
+<div><svg aria-hidden="true" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="#cceb57" stroke-width="3"><path d="M28 5l24 44H4z"></path><path d="M28 20v14M28 39v4"></path></svg><p style="margin: var(--space-3) 0 0">Не касаться утюгом искусственной кожи.</p></div>
+</div>
+</div>
+<div>
+<h2 class="iso-h3" style="margin: 0 0 var(--space-8)">Сводка</h2>
+<dl>
+<sc-for list="{{facts}}" as="f" hint-placeholder-count="8"><div class="iso-spec"><dt>{{f.k}}</dt><dd>{{f.v}}</dd></div></sc-for>
+</dl>
+</div>
+</section>
+
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+<sc-if value="{{rules}}" hint-placeholder-val="{{false}}"><div class="iso-shade" onClick="{{shade}}"><div class="iso-dialog" role="dialog" aria-modal="true" aria-labelledby="rules-t" onKeyDown="{{keys}}" lang="{{lang}}"><h2 class="iso-h3" id="rules-t">Персональный заказ</h2><p class="iso-body-l" style="margin: var(--space-4) 0 var(--space-5)">Мы сошьём вещь специально для вас. Поэтому условия отличаются от обычной покупки.</p>
+<sc-for list="{{ruleList}}" as="x" hint-placeholder-count="4"><div class="iso-item" style="margin-bottom: var(--space-3)"><span class="iso-item__dot" aria-hidden="true"></span><p>{{x.t}}</p></div></sc-for>
+<p style="margin: var(--space-5) 0 0"><a class="iso-link" href="Order.dc.html">Все условия</a></p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-6); margin-top: var(--space-5)"><button class="iso-btn iso-btn--m" type="button" id="rules-ok" onClick="{{agree}}">Согласен, в корзину</button><button class="iso-link" type="button" onClick="{{refuse}}">Не сейчас</button></div></div></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4350}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { size: 'M', mat: 0, inCart: false, shut: false, rules: !!(p && p.rules) }; }
+  ask() { this.setState({ rules: true }); setTimeout(() => { const b = document.getElementById('rules-ok'); if (b) b.focus({ preventScroll: true }); }, 60); }
+  shut(ok) { this.setState(ok ? { rules: false, inCart: true } : { rules: false }); const b = document.querySelector('.iso-btn--primary'); if (b) b.focus({ preventScroll: true }); }
+  renderVals() {
+    const s = this.state, b = 'https://insystemout.com/service/codex/';
+    const M = [
+      ['Жатая крапива', '85% рами, 15% хлопок. Твил тай-дай с чёрным напылением.', '300 г/м²', '/_blob/ce50539afe33da0b5d71b18a36cde191'],
+      ['Искусственная кожа', '55% вискоза, 45% ПУ. Отделка бортов и ворота.', '280 г/м²', '/_blob/f00011993cb8d6243059baf050ec7e85'],
+      ['Графеновая подкладка', '100% полиэстер с графеновым напылением. Равномерно распределяет тепло и не электризуется.', '84 г/м²', '/_blob/bbea3eb51108caa71db8fd41a419330c'],
+      ['Фурнитура', 'Влагозащитная молния с двумя замками и застёжки Sternum System из ацеталя.', '№5', '/_blob/b18859b3ad2d9ab722cf0f8067b94af3']
+    ];
+    return {
+      cartCount: s.inCart ? 1 : 0,
+      ctaText: s.inCart ? 'В корзине, размер ' + s.size : 'Заказать ' + s.size,
+      order: () => { if (s.inCart) this.open('Cart'); else this.ask(); },
+      rules: s.rules, ruleList: ['Срок изготовления от 14 до 30 рабочих дней с момента оплаты.', 'После оплаты отменить заказ нельзя.', 'Вещь без дефекта вернуть или обменять нельзя.', 'При браке или несоответствии заказу вернём деньги или заменим вещь.'].map((t) => ({ t })),
+      agree: () => this.shut(true), refuse: () => this.shut(false), shade: (e) => { if (e.target === e.currentTarget) this.shut(false); },
+      keys: (e) => {
+        if (e.key === 'Escape') return this.shut(false);
+        if (e.key !== 'Tab') return;
+        const f = [...e.currentTarget.querySelectorAll('a, button')], a = f[0], z = f[f.length - 1];
+        if (e.shiftKey && e.target === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && e.target === z) { e.preventDefault(); a.focus(); }
+      },
+
+      sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL'].map((label) => ({ label, on: label === s.size, pick: () => this.setState({ size: label, inCart: false }) })),
+      mats: M.map(([name, text, num], i) => ({ name, text, num, on: i === s.mat, pick: () => this.setState({ mat: i }) })),
+      shutOpacity: s.shut ? 1 : 0, openAlt: s.shut ? '' : 'Боковой разрез раскрыт', shutAlt: s.shut ? 'Боковой разрез застёгнут' : '',
+      slits: [['Раскрыт', false], ['Застёгнут', true]].map(([label, v]) => ({ label, on: v === s.shut, pick: () => this.setState({ shut: v }) })),
+      matImg: M[s.mat][3], matAlt: 'Схема пальто, выделено: ' + M[s.mat][0],
+      facts: [['Метод', 'Неориентал'], ['Версия', 'Хаяши серый'], ['Категория', 'Пальто'], ['Силуэт', 'Свободный'], ['Уровень', 'Эпический'], ['Пол', 'Мужской'], ['Биом', 'Демисезонный'], ['Графика', 'Без принтов']].map(([k, v]) => ({ k, v }))
+    };
+  }
+}
+</script>
+</body>
+</html>

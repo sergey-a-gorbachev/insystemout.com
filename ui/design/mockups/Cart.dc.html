@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Корзина</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.ca .iso-panel .iso-field__name{color:var(--paper)}
+.ca .code{margin:var(--space-6) 0 0}
+.ca .void{display:grid;justify-items:start;gap:var(--space-6);padding:var(--section) var(--gutter)}
+</style>
+</helmet>
+<div class="iso-page">
+<dc-import name="SiteHeader" current="" cart="{{count}}" hint-size="100%,84px"></dc-import>
+<div class="ca">
+<div class="iso-section iso-section--steel iso-section--s"><h1 class="iso-display">Корзина</h1></div>
+<sc-if value="{{has}}" hint-placeholder-val="{{true}}"><main class="iso-duo">
+<div>
+<sc-if value="{{gone}}" hint-placeholder-val="{{false}}"><div class="iso-alert" role="status"><span><span>{{gone}}</span>: <span>убрали из корзины</span></span><button class="iso-link" type="button" onClick="{{undo}}">Вернуть</button></div></sc-if>
+<sc-for list="{{lines}}" as="x" hint-placeholder-count="2"><article class="iso-line">
+<a class="iso-line__photo" href="{{x.href}}" aria-label="{{x.name}}"><img class="iso-photo" src="{{x.src}}" alt=""></a>
+<div><h2 class="iso-title"><a href="{{x.href}}">{{x.name}}</a></h2>
+<p class="iso-muted" style="margin-top: var(--space-1)"><span>{{x.tone}}</span>, <span>размер</span> <span>{{x.size}}</span></p>
+<p class="iso-small iso-muted" style="display: flex; align-items: center; gap: var(--space-2); margin-top: var(--space-1)"><span class="iso-rare" aria-hidden="true" style="background: {{x.dot}}"></span>{{x.level}}</p>
+<p class="iso-small" style="margin-top: var(--space-2)">{{x.when}}</p></div>
+<div class="iso-line__price iso-title">{{x.price}}</div>
+<div class="iso-line__end"><div class="iso-qty" role="group" aria-label="Количество"><button type="button" onClick="{{x.less}}" disabled="{{x.min}}" aria-label="Меньше"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h16"></path></svg></button><output aria-live="polite">{{x.n}}</output><button type="button" onClick="{{x.more}}" aria-label="Больше"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h16M12 4v16"></path></svg></button></div><button class="iso-link" type="button" onClick="{{x.drop}}">Убрать</button></div>
+</article></sc-for>
+<sc-if value="{{mixed}}" hint-placeholder-val="{{true}}"><p class="iso-note" style="margin-top: var(--space-6)">То, что уже на складе, отправим сразу. Предзаказ отправим отдельно, как только он поступит.</p></sc-if>
+</div>
+<aside class="iso-panel iso-panel--stick" aria-label="Итог">
+<h2 class="iso-h3">Итог</h2>
+<form class="code" onSubmit="{{apply}}"><label class="{{codeCls}}"><span class="iso-field__name">Чит-код</span><span class="iso-field__box"><input type="text" autocomplete="off" value="{{code}}" onChange="{{setCode}}" aria-invalid="{{codeBad}}"><button class="iso-field__btn" type="submit">Применить</button></span></label></form>
+<sc-if value="{{codeBad}}" hint-placeholder-val="{{false}}"><p class="iso-alert iso-alert--error iso-small" role="alert" style="margin-top: var(--space-2)">Такого чит-кода нет. Проверьте буквы и срок действия.</p></sc-if>
+<dl class="iso-sum" style="margin: var(--space-6) 0"><div><dt>Вещи</dt><dd>{{sum}}</dd></div><div><dt>Доставка</dt><dd>Рассчитаем при оформлении</dd></div><div class="is-total"><dt class="iso-title">Итого</dt><dd class="iso-price">{{sum}}</dd></div></dl>
+<a class="iso-btn iso-btn--primary iso-btn--wide" href="Checkout.dc.html">Оформить заказ</a>
+<p class="iso-small iso-muted" style="margin-top: var(--space-4)">Вернуть вещь можно в течение 14 дней после получения.</p>
+</aside>
+</main></sc-if>
+<sc-if value="{{none}}" hint-placeholder-val="{{false}}"><main class="void"><h2 class="iso-h2">Пока пусто</h2><p class="iso-lead" style="max-width: 44ch">Добавьте вещь из каталога, и она появится здесь.</p><div style="display: flex; flex-wrap: wrap; gap: var(--space-4)"><a class="iso-btn" href="Catalog.dc.html">Открыть каталог</a><button class="iso-link" type="button" onClick="{{undo}}">Вернуть убранное</button></div></main></sc-if>
+</div>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  goods() { return [
+    { id: 'nereus', name: 'Нереус 1.0', tone: 'Чёрный', size: 'M', rub: 37490, level: 'Редкий', dot: '#2fa4ec', when: 'Предзаказ, отправим до 30 дней', src: '/_blob/e04bbb6290fd665cd01e7778b6a5d8e7', href: 'Nereus.dc.html' },
+    { id: 'killar', name: 'Киллар 1.0', tone: 'RN Красный', size: 'L', rub: 11970, level: 'Коллаб', dot: '#5fe08a', when: 'В наличии', src: '/_blob/0bd79bef20540d9f4a03f5e9890c1fde', href: 'https://insystemout.com/catalog/cyberflex/killar/killar_1_0_rrraaen_red/' }
+  ]; }
+  constructor(p) { super(p); this.state = { n: { nereus: 1, killar: 1 }, out: p && p.empty ? ['nereus', 'killar'] : [], gone: '', code: '', bad: false }; }
+  renderVals() {
+    const s = this.state, L = this.goods().filter((x) => !s.out.includes(x.id)), put = (id, n) => this.setState({ n: { ...s.n, [id]: n } });
+    const sum = L.reduce((a, x) => a + this.cost(x.rub) * s.n[x.id], 0);
+    return {
+      has: L.length > 0, none: !L.length, mixed: L.length > 1, sum: this.cash(sum), count: L.reduce((a, x) => a + s.n[x.id], 0),
+      lines: L.map((x) => ({ ...x, n: String(s.n[x.id]), price: this.cash(this.cost(x.rub) * s.n[x.id]), min: s.n[x.id] < 2, less: () => put(x.id, Math.max(1, s.n[x.id] - 1)), more: () => put(x.id, Math.min(9, s.n[x.id] + 1)), drop: () => this.setState({ out: s.out.concat(x.id), gone: x.name }) })),
+      gone: s.gone, undo: () => this.setState({ out: [], gone: '' }),
+      code: s.code, codeBad: s.bad, codeCls: 'iso-field' + (s.bad ? ' is-error' : ''), setCode: (e) => this.setState({ code: e.target.value, bad: false }), apply: (e) => { e.preventDefault(); this.setState({ bad: !!s.code.trim() }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Размерная сетка</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.sz .tabs{display:flex;flex-wrap:wrap;gap:var(--space-1);margin-bottom:var(--space-8)}
+.sz .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--space-6) var(--space-8);margin-top:var(--space-8)}
+@container (max-width:640px){.sz .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))} .sz .iso-table{font-size:var(--fs-small)} .sz .iso-table :is(th,td){padding:var(--space-3) var(--space-2) var(--space-3) 0}}
+</style>
+</helmet>
+<div class="iso-page">
+<dc-import name="SiteHeader" current="" cart="{{count}}" hint-size="100%,84px"></dc-import>
+<div class="sz">
+<div class="iso-section iso-section--steel iso-section--s"><div class="iso-head"><h1 class="iso-h1">Размерная сетка</h1><p class="iso-lead" style="max-width: 40ch">Сравните свои мерки с таблицей. Все мерки тела в сантиметрах.</p></div></div>
+<main class="iso-section iso-section--s"><div class="tabs" role="group" aria-label="Для кого"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="3"><button class="iso-tab" type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}">{{t.n}}</button></sc-for></div>
+<div class="iso-scroll" tabindex="0"><table class="iso-table"><thead><tr><sc-for list="{{head}}" as="h" hint-placeholder-count="6"><th scope="col">{{h.n}}</th></sc-for></tr></thead><tbody><sc-for list="{{rows}}" as="r" hint-placeholder-count="7"><tr><th scope="row">{{r.k}}</th><sc-for list="{{r.c}}" as="c" hint-placeholder-count="5"><td>{{c.v}}</td></sc-for></tr></sc-for></tbody></table></div></main>
+<section class="iso-section iso-section--ink"><h2 class="iso-h2">Как снять мерки</h2><div class="how"><sc-for list="{{how}}" as="x" hint-placeholder-count="4"><div class="iso-item"><span class="iso-item__n" style="background: var(--slate)" aria-hidden="true">{{x.i}}</span><p><b class="iso-item__title">{{x.n}}</b>{{x.t}}</p></div></sc-for></div>
+<p class="iso-lead" style="margin-top: var(--space-10)">Сомневаетесь? <a class="iso-link iso-link--lime" href="AccountAppeals.dc.html">Напишите нам, поможем подобрать</a></p></section></div>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1400}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { t: Number(p && p.start) || 0 }; }
+  renderVals() {
+    const s = this.state, ru = this.lang() === 'ru';
+    // size, Russian size (for unisex: men's, women's), height, chest, waist, hips
+    const M = ['XS 44 180 87 73 88', 'S 46–48 180 93 79 93', 'M 50 180 99 85 98', 'L 52 180 104 90 103', 'XL 54–56 180 109 95 108', '2XL 58 180 115 101 113', '3XL 60 180 121 107 118'];
+    const W = ['2XS 40 168 79 59 85', 'XS 42 168 83 63 89', 'S 44 168 87 67 93', 'M 46 168 92 72 98', 'L 48 168 97 77 103', 'XL 50–52 168 102 82 108', '2XL 54 168 108 88 114'];
+    const Uw = ['44', '46', '48–50', '50–52', '54–56', '58', '60'], U = M.map((r, i) => { const c = r.split(' '); c.splice(2, 0, Uw[i]); return c.join(' '); });
+    const own = s.t === 2 ? 2 : 1, H = ['Размер'].concat(s.t === 2 ? ['RU муж.', 'RU жен.'] : ['RU'], ['Рост', 'Грудь', 'Талия', 'Бёдра']), cut = (a) => ru ? a : a.filter((x, i) => i < 1 || i > own);
+    return {
+      count: 0, tabs: ['Мужская', 'Женская', 'Унисекс'].map((n, i) => ({ n, on: i === s.t, pick: () => this.setState({ t: i }) })),
+      head: cut(H).map((n) => ({ n })), rows: [M, W, U][s.t].map((r) => { const c = cut(r.split(' ')); return { k: c[0], c: c.slice(1).map((v) => ({ v })) }; }),
+      how: [['Рост', 'Встаньте к стене без обуви, измерьте от пола до макушки.'], ['Грудь', 'Лента идёт по самым выступающим точкам, руки опущены.'], ['Талия', 'Самое узкое место, ленту не затягивайте.'], ['Бёдра', 'Самая широкая часть, лента параллельно полу.']].map(([n, t], i) => ({ i: String(i + 1), n, t }))
+    };
+  }
+}
+</script>
+</body>
+</html>

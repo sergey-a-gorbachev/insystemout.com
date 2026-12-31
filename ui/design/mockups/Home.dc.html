@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>InSystemOut, главная</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.hm .hero{position:relative;padding:0 var(--gutter)}
+.hm .hero__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hm .scr{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-4);padding-top:var(--space-6)}
+.hm .hero__row{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:var(--space-8)}
+.hm .slab{--c:90px;width:calc(58% + var(--gutter));margin:var(--space-8) 0 0 calc(-1*var(--gutter));padding:var(--space-10) 110px var(--space-10) var(--gutter);background:var(--lime);color:var(--ink)}
+.hm .slab__row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-6) var(--space-10);margin-top:var(--space-6)}
+.hm .slab p{flex:1 1 340px}.hm .slab .iso-btn{flex:0 1 240px}
+.hm .street{display:flex;gap:var(--space-2);padding-bottom:var(--space-10)}
+.hm .tabs{display:flex;flex-wrap:wrap;gap:var(--space-1)}
+.hm .cats{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:var(--space-3)}
+.hm .cat{position:relative;display:flex;flex-direction:column;overflow:hidden;background:var(--ink)}
+.hm .cat--all{background:var(--lime)}
+.hm .cat svg{position:absolute;left:14%;top:40px;width:72%;height:200px}
+.hm .cat__name{margin-top:auto;padding:var(--space-3) var(--space-4);background:var(--ink);color:var(--paper)}
+.hm .met{display:flex}
+.hm .met>div{position:relative;height:clamp(420px,38cqw,548px);overflow:hidden;display:flex}
+.hm .big{flex:3 1 0;flex-direction:row-reverse;background:var(--steel);color:var(--ink)}
+.hm .small{flex:1 1 0;flex-direction:column;background:var(--ink);color:var(--paper)}
+.hm .big .iso-photo{flex:none;width:auto;height:100%}.hm .small .iso-photo{flex:none}
+.hm .mt{flex:1 1 0;padding:clamp(24px,4cqw,60px) var(--space-4) clamp(24px,4cqw,60px) var(--gutter);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:var(--space-5)}
+.hm .mt p{max-width:28ch;margin-top:var(--space-4)}
+.hm .met__open{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end}
+.hm .met__open span{display:block;width:100%;padding:var(--space-4) var(--space-5);background:var(--ink)}
+.hm .met__open:hover span{background:var(--slate)}
+.hm .rar{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:var(--space-10) 64px;align-items:start}
+.hm .rar__text{max-width:36ch;margin:var(--space-4) 0 var(--space-8)}
+.hm .goods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-8) var(--space-4)}
+.hm .two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--space-5)}
+.hm .two .main .iso-article__photo{flex:1;aspect-ratio:auto;height:auto;min-height:clamp(260px,32cqw,440px);position:relative}.hm .two .main .iso-article__photo img{position:absolute;inset:0}.hm .two .main .iso-article__text{flex:none}
+.hm .rows{display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:var(--space-3)}
+.hm .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--space-8) var(--space-10);margin-top:var(--space-10);padding-top:var(--space-8);border-top:2px solid var(--ink)}
+.hm .about h3{margin-bottom:var(--space-2)}
+@container (max-width:1180px){.hm .cats{grid-template-columns:repeat(var(--k),minmax(0,1fr))}.hm .met__open .iso-title{font-size:var(--fs-label);padding-inline:var(--space-3)}.hm .street,.hm .scr a:nth-child(1),.hm .scr .iso-caption span+span{display:none}.hm .scr{grid-template-columns:repeat(3,minmax(0,1fr))}.hm .hero__row{display:block}.hm .slab{width:auto;margin:var(--space-8) calc(-1*var(--gutter)) 0;clip-path:none;padding:var(--space-10) var(--gutter);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--space-6) var(--space-10);align-items:center}.hm .slab__row{margin-top:0}.hm .slab p{flex-basis:100%}}
+@container (max-width:1000px){.hm .met__open .iso-title{padding-inline:var(--gutter)}.hm .met{flex-direction:column}.hm .met>div{flex:none}.hm .met>.big{height:440px}.hm .met>.small{height:72px}.hm .small .iso-photo{display:none}.hm .rar{grid-template-columns:minmax(0,1fr)}.hm .lv{flex-direction:row;flex-wrap:wrap}.hm .lv .iso-option{flex:1 1 130px;width:auto}.hm .cats{grid-template-columns:repeat(var(--m),minmax(0,1fr))}.hm .cat--all{grid-column:1/-1;height:160px}.hm .cat svg{top:14px;height:86px}}
+@container (max-width:860px){.hm .two{grid-template-columns:minmax(0,1fr)}}
+@container (max-width:640px){.hm .met>.big{height:auto;flex-direction:column}.hm .big .iso-photo{width:100%;height:auto}.hm .mt{flex:none}.hm .scr{grid-template-columns:repeat(2,minmax(0,1fr))}.hm .scr a:nth-child(4){display:none}.hm .slab{grid-template-columns:minmax(0,1fr);margin-top:var(--space-5)}.hm .goods{grid-template-columns:repeat(2,minmax(0,1fr))}.hm .lv .iso-option{flex:1 1 30%;padding-inline:var(--space-3);gap:var(--space-2)}.hm .cats{grid-template-columns:repeat(2,minmax(0,1fr))}.hm .tabs{width:100%}.hm .tabs .iso-tab{flex:1;padding-inline:var(--space-2)}}
+</style>
+</helmet>
+<div class="iso-page iso-page--dark hm">
+<dc-import name="SiteHeader" current="" hint-size="100%,84px"></dc-import>
+
+<div class="hero">
+<img class="hero__bg" src="/_blob/83820941e45007dcd7093286986df0f2" alt="">
+
+
+<div class="scr">
+<a class="pic" href="https://insystemout.com/catalog/cyberflex/apollo/apollo-1-0-bronze/"><div class="iso-caption"><span>Аполло 1.0</span><span>Бронза</span></div><img class="iso-photo" src="/_blob/1d6e8886fdfc19ba7242ba0bc0070b52" alt="Куртка Аполло 1.0 цвета бронзы с шипами на плечах"></a>
+<a class="pic" href="NereusMoon.dc.html"><div class="iso-caption"><span>Нереус 1.0</span><span>Лунная пыль</span></div><img class="iso-photo" src="/_blob/27ee893d1cd3a119a04c56b9e561d9ac" alt="Пальто Нереус 1.0 цвета лунной пыли"></a>
+<a class="pic" href="https://insystemout.com/catalog/cyberflex/astrea/astrea-1-0-chernyy/"><div class="iso-caption"><span>Астрея 1.0</span><span>Чёрный</span></div><img class="iso-photo" src="/_blob/02b188f2a5cf9eb8cb0d14e1c414bbf8" alt="Чёрное платье Астрея 1.0 с разрезами"></a>
+<a class="pic" href="https://insystemout.com/catalog/cyberflex/aten/aten-1-0-dp-edf/"><div class="iso-caption"><span>Атэн 1.0</span><span>DP EDF</span></div><img class="iso-photo" src="/_blob/91114c91474b5a6c367e1feb6bc58fb3" alt="Джерси Атэн 1.0 DP EDF с графикой"></a>
+</div>
+
+<div class="hero__row">
+<div class="slab iso-notch">
+<h1 class="iso-h1">Футуристичная одежда для&nbsp;города</h1>
+<div class="slab__row">
+<p class="iso-body-l">InSystemOut — российский бренд технологичной и&nbsp;концептуальной одежды, в&nbsp;основе которого лежат футуризм и&nbsp;геймификация.</p>
+<a class="iso-btn" href="Catalog.dc.html">В каталог</a>
+</div>
+</div>
+<div class="street">
+<a class="iso-btn iso-btn--m" href="https://t.me/insystemoutnews">Телеграм</a>
+<a class="iso-btn iso-btn--m" href="Faq.dc.html">О бренде</a>
+</div>
+</div>
+</div>
+
+<section class="iso-section">
+<div class="iso-section__head">
+<h2 class="iso-h2">Категории</h2>
+<div class="tabs" role="group" aria-label="Для кого">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="3"><button class="iso-tab" type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}">{{t.label}}</button></sc-for>
+</div>
+</div>
+<div class="cats" style="--n: {{catN}}; --k: {{catK}}; --m: {{catM}}">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="5">
+<a class="{{c.cls}}" onClick="{{c.go}}" href="{{c.href}}">
+<sc-if value="{{c.img}}" hint-placeholder-val="{{ true }}"><img class="iso-photo" src="{{c.img}}" alt=""></sc-if>
+<sc-if value="{{c.icon}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="#0b0d12" stroke-width="2" stroke-linejoin="round"><path d="{{c.icon}}"></path></svg></sc-if>
+<span class="cat__name iso-label">{{c.name}}</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<dc-import name="Orbit" hint-size="100%,820px"></dc-import>
+
+<section aria-label="Методы одежды">
+<div class="met">
+<sc-for list="{{methods}}" as="m" hint-placeholder-count="3">
+<div class="{{m.cls}}">
+<img class="iso-photo" src="{{m.img}}" alt="">
+<sc-if value="{{m.on}}" hint-placeholder-val="{{ true }}">
+<div class="mt">
+<div><h2 class="iso-h3">{{m.name}}</h2><p class="iso-lead">{{m.text}}</p></div>
+<a class="iso-btn" href="{{m.href}}">Открыть метод</a>
+</div>
+</sc-if>
+<sc-if value="{{m.off}}" hint-placeholder-val="{{ false }}">
+<button class="met__open" type="button" onClick="{{m.pick}}"><span class="iso-title">{{m.name}}</span></button>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="rar iso-section iso-section--ink">
+<div>
+<h2 class="iso-h2">Уровни редкости</h2>
+<p class="rar__text iso-body-l iso-muted">Это система качества и&nbsp;сложности, а&nbsp;не «ценник ради хайпа».</p>
+<div class="lv iso-stack" role="group" aria-label="Уровень редкости">
+<sc-for list="{{levels}}" as="l" hint-placeholder-count="5"><button class="iso-option iso-label" type="button" onClick="{{l.pick}}" aria-pressed="{{l.on}}"><span class="iso-rare" style="background: {{l.chip}}"></span>{{l.name}}</button></sc-for>
+</div>
+<p class="rar__text iso-lead">{{levelText}}</p>
+<a class="iso-link iso-link--lime" href="Faq.dc.html">Подробнее об уровнях</a>
+</div>
+<div>
+<div class="goods">
+<sc-for list="{{goods}}" as="g" hint-placeholder-count="6">
+<a class="{{g.cls}}" href="{{g.href}}">
+<img class="iso-photo" src="{{g.img}}" alt="{{g.alt}}">
+<span class="iso-product__row"><span class="iso-subtitle">{{g.name}}</span><span class="iso-product__price">{{g.price}}</span></span>
+<span class="iso-product__sub">{{g.color}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section class="iso-section iso-section--steel">
+<div class="iso-section__head">
+<h2 class="iso-h2">Блог</h2>
+<a class="iso-link" href="Blog.dc.html">Все статьи</a>
+</div>
+<div class="two">
+<a class="main iso-article iso-article--ink" href="https://insystemout.com/blog/kategoriya-2/kiberpank-estetika-i-populyarnost/">
+<span class="iso-article__photo"><img src="/_blob/53c248cab6a899380596f0651f469c13" alt="Девушка с серебристым каре на фоне ночного города" style="object-position: 50% 22%"></span>
+<span class="iso-article__text"><h3 class="iso-title">Киберпанк одежда: эстетика и&nbsp;популярность</h3><span class="iso-article__ex iso-muted">Почему это не тренд на один сезон, а&nbsp;утилитарная философия.</span></span>
+</a>
+<div class="rows">
+<a class="iso-article iso-article--row" href="https://insystemout.com/blog/kategoriya-2/techwear-odezhda-budushchego/"><span class="iso-article__photo"><img src="/_blob/7c28951fce8b945dc8bda2beb07e7dd1" alt="" style="object-position: 50% 0"></span><span class="iso-article__text"><h3 class="iso-subtitle">Techwear: одежда будущего</h3></span></a>
+<a class="iso-article iso-article--row" href="https://insystemout.com/blog/kategoriya-1/packaging-protocol/"><span class="iso-article__photo"><img src="/_blob/c922bd62f9456329290f07f661352890" alt="" style="object-position: 50% 20%"></span><span class="iso-article__text"><h3 class="iso-subtitle">Протокол упаковки</h3></span></a>
+<a class="iso-article iso-article--row" href="Article.dc.html"><span class="iso-article__photo"><img src="/_blob/5e687a3dbc74b7155c3012c37b31f961" alt="" style=""></span><span class="iso-article__text"><h3 class="iso-subtitle">Принцип многослойности в&nbsp;одежде ECWCS</h3></span></a>
+</div>
+</div>
+</section>
+
+<section class="iso-section iso-section--lime">
+<h2 class="iso-h1" style="max-width: 14ch">Альтернативное настоящее</h2>
+<div class="about">
+<div><h3 class="iso-title">Одежда как система</h3><p>Модуль — любая вещь InSystemOut. Плагин — съёмная деталь: рукав, капюшон, карман. Комплект вы собираете сами.</p></div>
+<div><h3 class="iso-title">Лаборатория в&nbsp;Краснодаре</h3><p>Здесь проходит весь цикл дизайна и&nbsp;проектирования. Часть вещей шьём сами, часть — на партнёрских фабриках под нашим контролем.</p></div>
+<div><h3 class="iso-title">Доставка по РФ и&nbsp;СНГ</h3><p>Заказ оформляется на сайте, напрямую у&nbsp;разработчиков. <a class="iso-link" href="Order.dc.html">Условия доставки</a></p></div>
+</div>
+</section>
+
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5900}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { tab: 0, met: 0, lev: 2 }; }
+  renderVals() {
+    const s = this.state, site = 'https://insystemout.com', cat = site + '/catalog/', b = site + '/service/codex/';
+    const I = { moon: '/_blob/27ee893d1cd3a119a04c56b9e561d9ac', nereus: '/_blob/1e9c9e61b86c66dad8a36c0993d088c0', astrea: '/_blob/02b188f2a5cf9eb8cb0d14e1c414bbf8', bronze: '/_blob/1d6e8886fdfc19ba7242ba0bc0070b52', naka: '/_blob/a296adc18fbfc340b1b0b690701509cd', midas: '/_blob/cce6e18956c7664db6ae9c26ca8dfc7d', kali: '/_blob/7d5ece7e9f6f19bca6fd68b68725441e', edf: '/_blob/91114c91474b5a6c367e1feb6bc58fb3', apollo: '/_blob/07372e64fc6ea753d8b73b1272aee2eb', hunker: '/_blob/14915cf06154b0fc02d7f7a8f6c0ab05', nemiro: '/_blob/3c8cbbcd3cca4d526b3ee6bdcbf9aa8b', ogi: '/_blob/c8fc1c0183c4dbf401902147bde286dc', azure: '/_blob/47befa9db5f4a1e29fea8428a54fe2ee', lilac: '/_blob/ed52087a5349bcec2385b4680ff9344d', odas: '/_blob/d72a528a20ab383ae0549cf60323e668', asaro: '/_blob/ea077c6c71b98c37043423cf72d3e4fd', killar: '/_blob/60998512b094437131c7b4b575fb312d' };
+    const ic = {
+      all: 'M50 10L86 30V70L50 90L14 70V30ZM32 50H68M54 36L68 50L54 64'
+    };
+    const T = [
+      ['Унисекс', [['Все унисекс', 'odezhda-uniseks', 0, 'all'], ['Футболки', 'futbolki-uniseks', 'nemiro'], ['Брюки', 'bryuki-uniseks', 'hunker'], ['Кимоно', 'kimono-uniseks', 'naka'], ['Худи', 'khudi-uniseks', 'killar']]],
+      ['Женские', [['Все женское', 'zhenskaya-odezhda', 0, 'all'], ['Кроп-топы', 'krop-topy', 'azure'], ['Худи', 'zhenskie-khudi', 'lilac']]],
+      ['Мужские', [['Все мужское', 'muzhskaya-odezhda', 0, 'all'], ['Джерси', 'jersey-mujskie', 'edf'], ['Футболки', 'muzhskie-futbolki', 'midas'], ['Брюки', 'muzhskie-bryuki', 'hunker'], ['Пальто', 'muzhskie-palto', 'nereus'], ['Свитшоты', 'muzhskie-svitshoty', 'odas'], ['Майки', 'muzhskie-mayki', 'asaro']]]
+    ];
+    const M = [
+      ['Киберфлекс', 'Идеи Матрицы и киберпанка с элементами мотокультуры и Y2K для уличной среды.', '#8aa5b8', 'nereus', '0', '100%', 'MethodCyberflex.dc.html'],
+      ['Неориентал', 'Культурные коды Востока и восточный футуризм под современный город.', '#cdd4d9', 'ogi', '5%', '95%', 'MethodNeoriental.dc.html'],
+      ['Экипировка', 'Аксессуары и девайсы, усиливающие функциональность или стиль образа.', '#b03cff', 'kali', '35%', '32%', 'MethodEquipment.dc.html']
+    ];
+    const L = [
+      ['Base', '#ffffff', 'Базовый фундамент. Проверенные материалы и посадка, высокий тираж, доступная цена.', [['Кали 1.0', 'Чёрный', '1 970 ₽', 'kali', 'equipment/kali/kali-1-0-black/', '36%', '30%']]],
+      ['Rare', '#2fa4ec', 'Редкие материалы, конструкция и принты. Ограниченный тираж и средняя цена.', [['Аполло 1.0', 'Чёрный', '29 970 ₽', 'apollo', 'cyberflex/apollo/apollo-1-0-black/'], ['Ханкер 1.0', 'Чёрный', '13 500 ₽', 'hunker', 'cyberflex/hunker/hunker-1-0-black/'], ['Немиро 1.1', 'Чёрный восход', '5 990 ₽', 'nemiro', 'neoriental/nemiro/nemiro-1-1-sunrise-black/', '0', '100%']]],
+      ['Epic', '#b03cff', 'Премиальная редкость. Уникальные материалы, дизайн кроя и принтов, модульность и малый тираж.', [['Нереус 1.0', 'Чёрный', '57 970 ₽', 'nereus', 'Nereus', '0', '100%'], ['Огивара 1.0', 'Хаяши серый', '31 970 ₽', 'ogi', 'Main', '6%', '94%'], ['Накамура 1.0', 'Хаяши серый', '19 970 ₽', 'naka', 'neoriental/nakamura/nakamura-1-0-hayashi-grey/', '0', '100%'], ['Астрея 1.0', 'Чёрный', '19 770 ₽', 'astrea', 'cyberflex/astrea/astrea-1-0-chernyy/', '0', '100%'], ['Киллар 1.0', 'Ржавчина', '11 970 ₽', 'killar', 'cyberflex/killar/killar_1_0_rust/'], ['Мидас 1.1', 'Ржавчина', '7 970 ₽', 'midas', 'cyberflex/midas/midas_1_1_rust/']]],
+      ['Collab', '#5fe08a', 'Разовые совместные дропы с художниками и брендами.', [['Атэн 1.0', 'DP EDF', '9 970 ₽', 'edf', 'cyberflex/aten/aten-1-0-dp-edf/']]],
+      ['Legend', '#ffd02e', 'Люксовая редкость. Единичные экземпляры под заказ на грани между одеждой, технологией и искусством.', [['Аполло 1.0', 'Бронза', 'Нет в наличии', 'bronze', 'cyberflex/apollo/apollo-1-0-bronze/'], ['Нереус 1.0', 'Лунная пыль', 'Нет в наличии', 'moon', 'NereusMoon', '0', '100%']]]
+    ];
+    const lev = L[s.lev];
+    const cn = T[s.tab][1].length;
+    return {
+      catN: Math.max(5, cn), catK: cn > 5 ? 4 : 5, catM: cn > 5 ? 3 : cn < 4 ? 2 : 4,
+      tabs: T.map(([label], i) => ({ label, on: i === s.tab, bg: i === s.tab ? '#0b0d12' : '#c6ced4', fg: i === s.tab ? '#eef3f6' : '#0b0d12', pick: () => this.setState({ tab: i }) })),
+      cats: T[s.tab][1].map(([name, u, img, icon], ci) => ({ name: name === 'Пальто' ? { ru: 'Пальто', en: 'Coats', de: 'Mäntel', zh: '大衣' }[this.lang()] : name, href: 'Catalog.dc.html', go: () => { const y = [['', 'Футболка', 'Брюки', 'Кимоно', 'Худи'], ['', 'Кроп-топ', 'Худи'], ['', 'Джерси', 'Футболка', 'Брюки', 'Пальто', 'Свитшот', 'Майка']][s.tab][ci]; try { sessionStorage.setItem('iso-cat', JSON.stringify({ cat: 'uwm'[s.tab] + '|' + y, t: Date.now() })); } catch (e) {} }, img: img ? I[img] : '', icon: icon ? ic[icon] : '', icon: icon ? ic[icon] : '', cls: icon === 'all' ? 'cat cat--all iso-notch' : 'cat iso-notch' })),
+      methods: M.map(([name, text, bg, img, top, h, href], i) => ({ name, text, bg: i === s.met ? '#8aa5b8' : '#0b0d12', fg: i === s.met ? '#0b0d12' : '#eef3f6', img: I[img], href, on: i === s.met, off: i !== s.met, cls: i === s.met ? 'big' : 'small', pick: () => this.setState({ met: i }) })),
+      levels: L.map(([name, chip], i) => ({ name, chip, on: i === s.lev, bg: i === s.lev ? '#eef3f6' : '#26323e', fg: i === s.lev ? '#0b0d12' : '#eef3f6', pick: () => this.setState({ lev: i }) })),
+      levelText: lev[2],
+      goods: lev[3].map(([name, color, price, img, u, top, h]) => ({ name, color, price, img: I[img], alt: name + ', ' + color.toLowerCase(), href: u.includes('/') ? cat + u : u + '.dc.html', cls: price === 'Нет в наличии' ? 'iso-product is-out' : 'iso-product' }))
+    };
+  }
+}
+</script>
+</body>
+</html>

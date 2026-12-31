@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Вход</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.lg .iso-duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.lg .tabs{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-1);margin-bottom:var(--space-8)}
+@container (max-width:1000px){.lg .iso-duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+</helmet>
+<div class="iso-page">
+<dc-import name="SiteHeader" current="" cart="{{count}}" hint-size="100%,84px"></dc-import>
+<div class="lg">
+<div class="iso-section iso-section--steel iso-section--s"><h1 class="iso-display">{{title}}</h1></div>
+<main class="iso-duo"><div>
+<sc-if value="{{both}}" hint-placeholder-val="{{true}}"><div class="tabs" role="group" aria-label="Вход или регистрация"><sc-for list="{{tabs}}" as="x" hint-placeholder-count="2"><button class="iso-tab" type="button" onClick="{{x.pick}}" aria-pressed="{{x.on}}">{{x.n}}</button></sc-for></div></sc-if>
+<sc-if value="{{sent}}" hint-placeholder-val="{{false}}"><div class="iso-alert iso-alert--ok" role="status" style="margin-bottom: var(--space-6)">{{sent}}</div></sc-if>
+<form class="iso-form" noValidate onSubmit="{{send}}">
+<sc-for list="{{list}}" as="f" hint-placeholder-count="2"><label class="{{f.cls}}"><span class="iso-field__name">{{f.name}}</span><span class="iso-field__box"><input type="{{f.type}}" autocomplete="{{f.auto}}" inputmode="{{f.mode}}" value="{{f.val}}" onChange="{{f.set}}" aria-invalid="{{f.bad}}"></span><sc-if value="{{f.note}}" hint-placeholder-val="{{false}}"><span class="iso-field__note">{{f.note}}</span></sc-if></label></sc-for>
+<sc-if value="{{pass}}" hint-placeholder-val="{{true}}"><label class="{{pw.cls}}"><span class="iso-field__name">Пароль</span><span class="iso-field__box"><input type="{{pw.type}}" autocomplete="{{pw.auto}}" value="{{pw.val}}" onChange="{{pw.set}}" aria-invalid="{{pw.bad}}"><button class="iso-field__btn" type="button" onClick="{{eye}}">{{eyeText}}</button></span><sc-if value="{{pw.note}}" hint-placeholder-val="{{false}}"><span class="iso-field__note">{{pw.note}}</span></sc-if></label></sc-if>
+<sc-if value="{{join}}" hint-placeholder-val="{{false}}"><div><label class="{{okCls}}"><input type="checkbox" checked="{{ok}}" onChange="{{setOk}}"><span>Согласен на обработку данных по <a class="iso-link" href="Company.dc.html">политике конфиденциальности</a></span></label><label class="iso-check"><input type="checkbox"><span>Присылайте новости о дропах</span></label></div></sc-if>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4) var(--space-8)"><button class="iso-btn" type="submit">{{cta}}</button><button class="iso-link" type="button" onClick="{{side}}">{{sideText}}</button></div>
+</form></div>
+<aside class="iso-panel"><h2 class="iso-h3" style="margin-bottom: var(--space-6)">Зачем аккаунт</h2><sc-for list="{{why}}" as="x" hint-placeholder-count="5"><div class="iso-item iso-body-l" style="margin-bottom: var(--space-4)"><span class="iso-item__dot" aria-hidden="true"></span><p>{{x.t}}</p></div></sc-for></aside>
+</main></div>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+  // one text field: key, label, type, autocomplete, width class, hint
+  field(k, name, type, auto, size, hint) {
+    const s = this.state, e = s.err[k];
+    return { k, name, type: type || 'text', auto: auto || 'off', mode: type === 'tel' ? 'tel' : type === 'num' ? 'numeric' : 'text', val: s.v[k] || '', bad: !!e, note: e || hint || '', cls: 'iso-field ' + (size || '') + (e ? ' is-error' : ''),
+      set: (x) => this.setState({ v: { ...this.state.v, [k]: x.target.value }, err: { ...this.state.err, [k]: '' } }) };
+  }
+  check(keys) {
+    const err = {}, v = this.state.v;
+    keys.forEach((k) => { if (!String(v[k] || '').trim()) err[k] = 'Заполните это поле'; else if (k === 'mail' && !/^\S+@\S+\.\S+$/.test(v[k])) err[k] = 'Проверьте адрес почты'; });
+    return err;
+  }
+  constructor(p) { super(p); this.state = { m: Number(p && p.start) || 0, v: {}, err: {}, show: false, ok: false, okBad: false, sent: '' }; }
+  renderVals() {
+    const s = this.state, m = s.m, to = (x) => () => this.setState({ m: x, err: {}, sent: '', okBad: false });
+    const mail = this.field('mail', 'Электронная почта', 'email', 'email', '', m === 2 ? 'Пришлём ссылку для нового пароля' : '');
+    const list = m === 1 ? [this.field('nick', 'Ник', 'text', 'nickname', '', 'Его увидите только вы и наша команда'), mail] : [mail];
+    return {
+      title: ['Вход', 'Регистрация', 'Новый пароль'][m], both: m < 2, tabs: ['Вход', 'Регистрация'].map((n, i) => ({ n, on: i === m, pick: to(i) })),
+      list, pass: m < 2, pw: { ...this.field('pw', '', 'password', m ? 'new-password' : 'current-password', '', m ? 'Не короче 8 знаков' : ''), type: s.show ? 'text' : 'password' }, eye: () => this.setState({ show: !s.show }), eyeText: s.show ? 'Скрыть' : 'Показать',
+      join: m === 1, ok: s.ok, setOk: (e) => this.setState({ ok: e.target.checked, okBad: false }), okCls: 'iso-check' + (s.okBad ? ' is-error' : ''),
+      cta: ['Войти', 'Создать аккаунт', 'Прислать ссылку'][m], side: to(m === 2 ? 0 : 2), sideText: m === 2 ? 'Вернуться ко входу' : 'Забыли пароль?', sent: s.sent, count: 0,
+      send: (e) => {
+        e.preventDefault(); const err = this.check(list.map((x) => x.k).concat(m < 2 ? 'pw' : []));
+        if (m === 1 && !err.pw && s.v.pw.length < 8) err.pw = 'Не короче 8 знаков';
+        const bad = m === 1 && !s.ok; this.setState({ err, okBad: bad });
+        if (Object.keys(err).length || bad) return;
+        if (m === 0) this.open('Account'); else this.setState({ sent: m === 1 ? 'Отправили письмо. Откройте ссылку в нём, чтобы подтвердить почту.' : 'Если такой аккаунт есть, письмо со ссылкой уже в пути.' });
+      },
+      why: ['Получать опыт и повышать уровень доступа', 'Покупать закрытые позиции', 'Получать постоянную скидку и чит-коды', 'Видеть историю заказов', 'Писать нам напрямую в «Обращения»'].map((t) => ({ t }))
+    };
+  }
+}
+</script>
+</body>
+</html>

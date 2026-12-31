@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Результат оплаты</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.dn .top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--space-8) var(--space-14);align-items:end}
+.dn .acts{display:flex;flex-wrap:wrap;gap:var(--space-4) var(--space-6);align-items:center;margin-top:var(--space-8)}
+@container (max-width:1000px){.dn .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+</helmet>
+<div class="iso-page">
+<dc-import name="SiteHeader" current="" cart="{{count}}" hint-size="100%,84px"></dc-import>
+<div class="dn">
+<div class="{{band}}"><div class="top"><div><p class="iso-lead" style="margin-bottom: var(--space-3)"><span>Заказ</span> <span>1048</span></p><h1 class="iso-h1">{{title}}</h1></div><p class="iso-lead" style="max-width: 44ch">{{lead}}</p></div>
+<div class="acts"><a class="iso-btn" href="{{href}}">{{act}}</a><a class="iso-link" href="{{href2}}">{{act2}}</a></div></div>
+<main class="iso-duo"><div><h2 class="iso-h3" style="margin-bottom: var(--space-6)">Что дальше</h2>
+<ol class="iso-steps iso-steps--col"><sc-for list="{{steps}}" as="x" hint-placeholder-count="4"><li class="{{x.cls}}">{{x.n}}</li></sc-for></ol>
+<div style="margin-top: var(--space-8)"><sc-for list="{{tips}}" as="x" hint-placeholder-count="3"><div class="iso-item iso-body-l" style="margin-bottom: var(--space-3)"><span class="iso-item__dot" aria-hidden="true"></span><p>{{x.t}}</p></div></sc-for></div></div>
+<aside class="iso-panel" aria-label="Ваш заказ"><h2 class="iso-h3" style="margin-bottom: var(--space-4)">Ваш заказ</h2>
+<sc-for list="{{lines}}" as="x" hint-placeholder-count="2"><div class="iso-line iso-line--s"><img class="iso-photo iso-line__photo" src="{{x.src}}" alt=""><div><div class="iso-label">{{x.name}}</div><div class="iso-small iso-muted"><span>{{x.tone}}</span>, <span>{{x.size}}</span></div></div><div class="iso-line__price">{{x.price}}</div></div></sc-for>
+<dl class="iso-sum" style="margin-top: var(--space-5)"><div><dt>Доставка</dt><dd>{{ship}}</dd></div><div class="is-total"><dt class="iso-title">Итого</dt><dd class="iso-price">{{total}}</dd></div></dl></aside></main>
+</div>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1300}}'>
+class Component extends DCLogic {
+  goods() { return [
+    { id: 'nereus', name: 'Нереус 1.0', tone: 'Чёрный', size: 'M', rub: 37490, level: 'Редкий', dot: '#2fa4ec', when: 'Предзаказ, отправим до 30 дней', src: '/_blob/e04bbb6290fd665cd01e7778b6a5d8e7', href: 'Nereus.dc.html' },
+    { id: 'killar', name: 'Киллар 1.0', tone: 'RN Красный', size: 'L', rub: 11970, level: 'Коллаб', dot: '#5fe08a', when: 'В наличии', src: '/_blob/0bd79bef20540d9f4a03f5e9890c1fde', href: 'https://insystemout.com/catalog/cyberflex/killar/killar_1_0_rrraaen_red/' }
+  ]; }
+  constructor(p) { super(p); this.state = {}; }
+  renderVals() {
+    const k = { paid: 0, wait: 1, fail: 2 }[this.props.state] || 0, G = this.goods(), abroad = this.lang() !== 'ru', ship = abroad ? 29 : 300;
+    const now = [2, 1, 1][k];
+    return {
+      band: 'iso-section iso-section--s ' + ['iso-section--lime', 'iso-section--steel', 'iso-section--deep'][k],
+      title: ['Оплачено, заказ принят', 'Банк проверяет платёж', 'Оплата не прошла'][k],
+      lead: ['Подтверждение отправили на почту. Если письма нет, проверьте папку «Спам».', 'Обычно это занимает несколько минут, иногда до нескольких дней. Второй раз платить не нужно, мы напишем о результате.', 'Деньги не списаны, заказ сохранён. Попробуйте другую карту или способ оплаты.'][k],
+      act: ['Открыть заказ', 'Открыть заказ', 'Оплатить ещё раз'][k], href: k === 2 ? 'Checkout.dc.html' : 'Account.dc.html', act2: k === 2 ? 'Написать нам' : 'Вернуться в каталог', href2: k === 2 ? 'AccountAppeals.dc.html' : 'Catalog.dc.html',
+      steps: ['Принят', now > 1 ? 'Оплачен' : 'Оплата', 'Собираем', 'Отправлен', 'Получен'].map((n, i) => ({ n, cls: i < now ? 'is-done' : i === now ? 'is-now' : '' })),
+      tips: [['Киллар 1.0 уже на складе, отправим его первым.', 'Нереус 1.0 по предзаказу отправим отдельно, до 30 дней.', 'Трек-номер придёт на почту после отправки.'], ['Статус обновится здесь и в личном кабинете.'], ['Заказ можно оплатить позже в личном кабинете, в разделе «Заказы».', 'Если снова не получится, напишите нам и укажите номер заказа.']][k].map((t) => ({ t })),
+      count: k === 2 ? 2 : 0, lines: G.map((x) => ({ ...x, price: this.cash(this.cost(x.rub)) })), ship: this.cash(ship), total: this.cash(G.reduce((a, x) => a + this.cost(x.rub), ship))
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Страница не найдена</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.ls{position:relative;overflow:hidden;min-height:680px;display:flex;flex-direction:column;justify-content:flex-end;padding:var(--section) var(--gutter);background:var(--ink);color:var(--paper)}
+.ls .big{font:700 clamp(120px,34cqw,560px)/.78 var(--font-head);letter-spacing:-.05em;color:var(--lime);margin:0 0 var(--space-10) -.03em}
+.ls .row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--space-6) var(--space-14);align-items:end}
+.ls .acts{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-4) var(--space-8);margin-top:var(--space-6)}
+@container (max-width:860px){.ls{min-height:560px} .ls .row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</helmet>
+<div class="iso-page">
+<dc-import name="SiteHeader" current="" cart="{{count}}" hint-size="100%,84px"></dc-import>
+<main class="ls"><p class="big" aria-hidden="true">{{code}}</p><div class="row"><h1 class="iso-h1">{{title}}</h1><div><p class="iso-lead" style="max-width: 44ch">{{text}}</p><div class="acts"><a class="iso-btn iso-btn--primary" href="{{href}}">{{act}}</a><a class="iso-link" href="{{href2}}">{{act2}}</a></div></div></div></main>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = {}; }
+  renderVals() {
+    return this.props.kind === 'pause' ? { count: 0, code: '503', title: 'Обновляем систему', text: 'Сайт скоро вернётся. Новости о работах публикуем в соцсетях, срочный вопрос можно отправить на почту insystemout@yandex.ru.', act: 'Обновить страницу', href: 'LostPause.dc.html', act2: 'Написать на почту', href2: 'mailto:insystemout@yandex.ru' }
+      : { count: 0, code: '404', title: 'Аномалия: страница не найдена', text: 'Страница, которую вы ищете, возможно, была удалена или никогда не существовала на этой планете.', act: 'В каталог', href: 'Catalog.dc.html', act2: 'На главную', href2: 'Home.dc.html' };
+  }
+}
+</script>
+</body>
+</html>

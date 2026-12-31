@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Меню на телефоне</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+/* @iso */
+</style>
+</helmet>
+<div class="{{cls}}">
+<sc-if value="{{solo}}" hint-placeholder-val="{{ false }}"><div class="iso-header"><span class="iso-logo">INSYSTEMOUT</span></div></sc-if>
+<button type="button" class="iso-burger" onClick="{{toggle}}" aria-expanded="{{open}}" aria-label="{{label}}" style="{{btn}}"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="{{icon}}"></path></svg></button>
+<sc-if value="{{open}}" hint-placeholder-val="{{ false }}">
+<nav class="iso-menu" aria-label="Главное меню">
+<sc-for list="{{links}}" as="l" hint-placeholder-count="5"><a class="iso-menu__link iso-title" href="{{l.h}}" onClick="{{close}}">{{l.n}}<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></a></sc-for>
+<div class="iso-menu__langs iso-section--lime" role="group" aria-label="Язык"><sc-for list="{{langs}}" as="g" hint-placeholder-count="4"><button type="button" class="iso-tab" onClick="{{g.pick}}" aria-pressed="{{g.on}}">{{g.n}}</button></sc-for></div>
+<div class="iso-menu__small"><sc-for list="{{small}}" as="l" hint-placeholder-count="3"><a class="iso-link" href="{{l.h}}">{{l.n}}</a></sc-for></div>
+</nav>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"inset":{"editor":null,"default":""},"$preview":{"width":390,"height":700}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { open: !p.inset }; }
+  renderVals() {
+    const o = this.state.open, solo = !this.props.inset, s = 'https://insystemout.com/';
+    const L = (a) => a.map(([n, h]) => ({ n, h }));
+    return {
+      open: o, solo, cls: solo ? 'iso-page iso-part iso-menu-solo' : '', btn: solo ? 'position: absolute; z-index: 21; right: 16px; top: 20px' : '',
+      label: o ? 'Закрыть меню' : 'Открыть меню', icon: o ? 'M5 5l14 14M19 5L5 19' : 'M3 6h18M3 12h18M3 18h12',
+      toggle: () => this.setState({ open: !o }), close: () => this.setState({ open: false }),
+      links: L([['Главная', 'Home.dc.html'], ['Каталог', 'Catalog.dc.html'], ['Частые вопросы', 'Faq.dc.html'], ['Блог', 'Blog.dc.html'], ['Миссия', s + 'service/codex/system/#mission']]),
+      langs: [['ru', 'RU'], ['en', 'EN'], ['de', 'DE'], ['zh', '中文']].map(([k, n]) => ({ n, on: k === this.lang(), pick: () => this.tell(k) })),
+      small: L([['Личный кабинет', 'Login.dc.html'], ['Написать нам', 'AccountAppeals.dc.html']].concat(this.lang() === 'ru' ? [['Телеграм', 'https://t.me/insystemoutnews'], ['ВКонтакте', 'https://vk.com/isowear']] : [['Instagram', 'https://www.instagram.com/in.system.out']]))
+    };
+  }
+}
+</script>
+</body>
+</html>

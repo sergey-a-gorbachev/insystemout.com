@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Блок «Орбита»</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+/* @iso */
+.iso-page.orbit{position:relative;background:var(--deep);color:var(--paper)}
+</style>
+</helmet>
+<section class="iso-page iso-on-dark orbit" ref="{{root}}" aria-label="Орбита модулей" style="min-height: {{minH}}px">
+
+<div style="position: relative; z-index: 1; box-sizing: border-box; padding: {{headPad}}; max-width: {{hudW}}px">
+<h2 class="iso-h2">Орбита</h2>
+<p class="iso-muted" style="margin: var(--space-4) 0 0">Крутите кольцо и выбирайте модуль.</p>
+</div>
+
+<div onPointerDown="{{down}}" style="position: {{stagePos}}; left: 0; right: 0; top: 0; bottom: 0; height: {{stageH}}; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none">
+<svg aria-hidden="true" width="{{w}}" height="{{sh}}" style="position: absolute; left: 0; top: 0; z-index: 1; pointer-events: none" fill="none">
+<ellipse cx="{{cx}}" cy="{{cy}}" rx="{{r4}}" ry="{{q4}}" stroke="#26323e" stroke-width="2"></ellipse>
+<ellipse cx="{{cx}}" cy="{{cy}}" rx="{{r3}}" ry="{{q3}}" stroke="#2f3e4c" stroke-width="{{band}}" stroke-dasharray="3 13" stroke-dashoffset="{{dash2}}"></ellipse>
+<path d="{{back}}" stroke="#5f82a0" stroke-width="2"></path>
+<ellipse cx="{{cx}}" cy="{{cy}}" rx="{{r1}}" ry="{{q1}}" fill="#0b0d12" stroke="#3a4a59" stroke-width="2"></ellipse>
+</svg>
+
+<div style="position: absolute; z-index: 50; left: {{px}}px; top: {{py}}px; width: {{pw}}px; height: {{ph}}px; pointer-events: none">
+<div style="position: absolute; inset: 0; background: var(--ink); clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 34px 100%, 0 calc(100% - 34px))"></div>
+<img class="iso-photo" src="{{fig}}" alt="{{figAlt}}" draggable="false" style="position: absolute; left: 8px; top: 48px; width: {{fw}}px; height: {{fh}}px; object-fit: cover; object-position: 50% 0; filter: {{dim}}">
+<div class="iso-label" style="position: absolute; left: 20px; right: 44px; top: 0; height: 48px; display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); white-space: nowrap"><span>{{level}}</span><span class="iso-muted">{{num}}</span></div>
+</div>
+
+<svg aria-hidden="true" width="{{w}}" height="{{sh}}" style="position: absolute; left: 0; top: 0; z-index: 60; pointer-events: none" fill="none">
+<path d="{{front}}" stroke="#cceb57" stroke-width="3"></path>
+<path d="{{front2}}" stroke="#cceb57" stroke-width="12" stroke-dasharray="2 22" stroke-dashoffset="{{dash}}"></path>
+</svg>
+
+<sc-for list="{{nodes}}" as="n" hint-placeholder-count="11">
+<button type="button" onClick="{{n.pick}}" aria-label="{{n.label}}" aria-pressed="{{n.on}}" style="position: absolute; left: {{n.x}}px; top: {{n.y}}px; z-index: {{n.z}}; width: {{n.s}}px; height: {{n.s}}px; margin: 0; padding: 0; border: 0; background: {{n.rim}}; cursor: pointer; clip-path: polygon(28% 0, 72% 0, 100% 28%, 100% 72%, 72% 100%, 28% 100%, 0 72%, 0 28%)">
+<span style="position: absolute; inset: {{n.in}}px; overflow: hidden; background: var(--photo); clip-path: polygon(28% 0, 72% 0, 100% 28%, 100% 72%, 72% 100%, 28% 100%, 0 72%, 0 28%)"><img src="{{n.img}}" alt="" draggable="false" style="position: absolute; left: 50%; top: {{n.it}}; width: {{n.iw}}; height: auto; max-width: none; transform: translateX(-50%); pointer-events: none"></span>
+<span style="position: absolute; inset: 0; background: var(--deep); opacity: {{n.shade}}"></span>
+</button>
+</sc-for>
+</div>
+
+<div style="position: {{hudPos}}; z-index: 200; left: 0; bottom: 0; box-sizing: border-box; padding: {{hudPad}}; width: {{hudBox}}">
+<div role="group" aria-label="Метод" style="display: flex; flex-wrap: wrap; gap: var(--space-1); margin-bottom: var(--space-6)">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="3"><button class="iso-tab" type="button" onClick="{{f.pick}}" aria-pressed="{{f.on}}">{{f.label}}</button></sc-for>
+</div>
+<div aria-live="polite">
+<div class="iso-h3">{{name}}</div>
+<div class="iso-muted" style="margin-top: var(--space-2)">{{sub}}</div>
+<dl style="margin: var(--space-4) 0 0">
+<div class="iso-spec"><dt>Метод</dt><dd>{{method}}</dd></div>
+<div class="iso-spec"><dt>Цена</dt><dd>{{price}}</dd></div>
+</dl>
+</div>
+<div style="display: flex; gap: var(--space-1); margin-top: var(--space-6)">
+<button class="iso-icon-btn iso-icon-btn--slate" type="button" onClick="{{prev}}" aria-label="Предыдущий модуль"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 4l-8 8 8 8"></path></svg></button>
+<button class="iso-icon-btn iso-icon-btn--slate" type="button" onClick="{{next}}" aria-label="Следующий модуль"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 4l8 8-8 8"></path></svg></button>
+<a class="iso-btn iso-btn--primary" href="{{href}}" style="flex: 1">Открыть</a>
+</div>
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":820}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { w: 1440, rot: 0, sel: 0, fil: 0 };
+    this.target = 0;
+    this.root = (el) => { this.el = el; };
+    this.move = (e) => this.onMove(e);
+    this.up = () => this.onUp();
+    this.tick = () => this.onTick();
+  }
+  componentDidMount() {
+    const fit = () => { if (this.el && this.el.clientWidth && this.el.clientWidth !== this.state.w) this.setState({ w: this.el.clientWidth }); };
+    fit();
+    if (typeof ResizeObserver !== 'undefined' && this.el) { this.ro = new ResizeObserver(fit); this.ro.observe(this.el); }
+  }
+  componentWillUnmount() {
+    if (this.ro) this.ro.disconnect();
+    cancelAnimationFrame(this.raf);
+    window.removeEventListener('pointermove', this.move);
+    window.removeEventListener('pointerup', this.up);
+    window.removeEventListener('pointercancel', this.up);
+  }
+  all() {
+    const c = 'https://insystemout.com/catalog/', b = '/_blob/';
+    return [
+      ['Нереус 1.0', 'Пальто, чёрный', '57 970 ₽', 'Киберфлекс', 'Epic', b + '1e9c9e61b86c66dad8a36c0993d088c0', 0.542, 'Nereus.dc.html'],
+      ['Аполло 1.0', 'Куртка, бронза', 'Нет в наличии', 'Киберфлекс', 'Legend', b + '1d6e8886fdfc19ba7242ba0bc0070b52', 0.739, c + 'cyberflex/apollo/apollo-1-0-bronze/'],
+      ['Огивара 1.0', 'Пальто, хаяши серый', '31 970 ₽', 'Неориентал', 'Epic', b + 'c8fc1c0183c4dbf401902147bde286dc', 0.397, 'Main.dc.html'],
+      ['Атэн 1.0', 'Джерси, DP EDF', '9 970 ₽', 'Киберфлекс', 'Collab', b + '91114c91474b5a6c367e1feb6bc58fb3', 0.655, c + 'cyberflex/aten/aten-1-0-dp-edf/'],
+      ['Астрея 1.0', 'Платье, чёрный', '19 770 ₽', 'Киберфлекс', 'Epic', b + '02b188f2a5cf9eb8cb0d14e1c414bbf8', 0.363, c + 'cyberflex/astrea/astrea-1-0-chernyy/'],
+      ['Немиро 1.1', 'Футболка, чёрный восход', '5 990 ₽', 'Неориентал', 'Rare', b + '3c8cbbcd3cca4d526b3ee6bdcbf9aa8b', 0.578, c + 'neoriental/nemiro/nemiro-1-1-sunrise-black/'],
+      ['Нереус 1.0', 'Пальто, лунная пыль', 'Нет в наличии', 'Киберфлекс', 'Legend', b + '27ee893d1cd3a119a04c56b9e561d9ac', 0.553, 'NereusMoon.dc.html'],
+      ['Кали 1.0', 'Аксессуар, чёрный', '1 970 ₽', 'Экипировка', 'Base', b + '7d5ece7e9f6f19bca6fd68b68725441e', 1.825, c + 'equipment/kali/kali-1-0-black/'],
+      ['Киллар 1.0', 'Худи, ржавчина', '11 970 ₽', 'Киберфлекс', 'Epic', b + '60998512b094437131c7b4b575fb312d', 0.81, c + 'cyberflex/killar/killar_1_0_rust/'],
+      ['Накамура 1.0', 'Кимоно, хаяши серый', '19 970 ₽', 'Неориентал', 'Epic', b + 'a296adc18fbfc340b1b0b690701509cd', 0.421, c + 'neoriental/nakamura/nakamura-1-0-hayashi-grey/'],
+      ['Ханкер 1.0', 'Брюки, чёрный', '13 500 ₽', 'Киберфлекс', 'Rare', b + '14915cf06154b0fc02d7f7a8f6c0ab05', 0.36, c + 'cyberflex/hunker/hunker-1-0-black/']
+    ].map(([name, sub, price, method, level, img, asp, href]) => ({ name, sub, price, method, level, img, asp, href }));
+  }
+  list(f) { const m = ['', 'Киберфлекс', 'Неориентал'][f]; return this.all().filter((x) => !m || x.method === m); }
+  calm() { return typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches; }
+  near(rot, n) { return ((Math.round(-rot / (2 * Math.PI / n)) % n) + n) % n; }
+  spin(target) {
+    this.target = target;
+    cancelAnimationFrame(this.raf);
+    if (this.calm()) { const n = this.list(this.state.fil).length; this.setState({ rot: target, sel: this.near(target, n) }); return; }
+    this.raf = requestAnimationFrame(this.tick);
+  }
+  onTick() {
+    const n = this.list(this.state.fil).length, d = this.target - this.state.rot;
+    if (Math.abs(d) < 0.002) { this.setState({ rot: this.target, sel: this.near(this.target, n) }); return; }
+    const rot = this.state.rot + d * 0.13;
+    this.setState({ rot, sel: this.near(rot, n) });
+    this.raf = requestAnimationFrame(this.tick);
+  }
+  go(i) {
+    const n = this.list(this.state.fil).length, T = 2 * Math.PI;
+    let t = -i * T / n;
+    t += Math.round((this.state.rot - t) / T) * T;
+    this.spin(t);
+  }
+  step(d) { const n = this.list(this.state.fil).length, s = 2 * Math.PI / n; this.spin((Math.round(this.target / s) - d) * s); }
+  onDown(e) {
+    if (e.button) return;
+    cancelAnimationFrame(this.raf);
+    this.drag = { x: e.clientX, rot: this.state.rot };
+    this.moved = false;
+    window.addEventListener('pointermove', this.move);
+    window.addEventListener('pointerup', this.up);
+    window.addEventListener('pointercancel', this.up);
+  }
+  onMove(e) {
+    if (!this.drag) return;
+    const dx = e.clientX - this.drag.x;
+    if (Math.abs(dx) > 6) this.moved = true;
+    if (!this.moved) return;
+    const n = this.list(this.state.fil).length, rot = this.drag.rot + dx / (this.state.w * (this.state.w < 860 ? 0.4 : 0.27));
+    this.setState({ rot, sel: this.near(rot, n) });
+  }
+  onUp() {
+    window.removeEventListener('pointermove', this.move);
+    window.removeEventListener('pointerup', this.up);
+    window.removeEventListener('pointercancel', this.up);
+    this.drag = null;
+    const s = 2 * Math.PI / this.list(this.state.fil).length;
+    this.spin(Math.round(this.state.rot / s) * s);
+  }
+  renderVals() {
+    const s = this.state, w = s.w, items = this.list(s.fil), n = items.length, cur = items[s.sel] || items[0];
+    const small = w < 860, k = Math.min(1, w / 1440), g = Math.max(16, Math.min(72, w * 0.05), (w - 1600) / 2);
+    const pw = small ? Math.min(330, w * 0.66) : 230 + 190 * k * k, fw = pw - 16, fh = fw * 962 / 749, ph = fh + 56;
+    const cx = small ? w / 2 : w * (0.655 + 0.035 * (1 - k)), px = cx - pw / 2, py = small ? 20 : 70;
+    const R = small ? w * 0.4 : w * (0.268 - 0.03 * (1 - k)), Q = small ? Math.max(58, Math.min(84, w * 0.165)) : 60 + 48 * k, cy = py + ph * 0.9;
+    const base = small ? 62 : 76 + 36 * k;
+    // on small screens the stage is as tall as the ring needs, so the buttons below never touch it
+    const sh = small ? Math.ceil(cy + Q + base / 2 + 32) : 820;
+    const T = 2 * Math.PI;
+    const arc = (r, q, sweep) => 'M' + (cx - r) + ' ' + cy + 'A' + r + ' ' + q + ' 0 0 ' + sweep + ' ' + (cx + r) + ' ' + cy;
+    const f = (v) => Math.round(v * 10) / 10;
+    return {
+      root: this.root, w, sh, minH: small ? 0 : sh,
+      stagePos: small ? 'relative' : 'absolute', stageH: small ? sh + 'px' : 'auto',
+      headPad: small ? '48px ' + g + 'px 8px' : '72px 0 0 ' + g + 'px', hudW: small ? w : g + Math.min(360, w * 0.3),
+      hudPos: small ? 'relative' : 'absolute', hudPad: small ? '8px ' + g + 'px 48px' : '0 0 56px ' + g + 'px', hudBox: small ? '100%' : (g + Math.min(372, w * 0.285)) + 'px',
+      h2: Math.round(Math.max(36, Math.min(64, w * 0.044))), nameSize: small ? 32 : Math.round(28 + 12 * k),
+      cx, cy, px, py, pw, ph, r1: R * 0.62, q1: Q * 0.62, r3: R * 1.16, q3: Q * 1.16, r4: R * 1.34, q4: Q * 1.34, band: small ? 8 : 14,
+      back: arc(R, Q, 1), front: arc(R, Q, 0), front2: arc(R * 1.07, Q * 1.07, 0), dash: f(-s.rot * R), dash2: f(s.rot * R * 0.5),
+      fig: cur.img, figAlt: cur.name + ', ' + cur.sub, fw, fh, dim: cur.price === 'Нет в наличии' ? 'grayscale(1) opacity(0.6)' : 'none',
+      level: cur.level, num: (s.sel + 1) + ' / ' + n, name: cur.name, sub: cur.sub, method: cur.method, price: cur.price, href: cur.href,
+      nodes: items.map((it, i) => {
+        const a = i * T / n + s.rot, d = Math.cos(a), size = Math.max(44, base * (0.78 + 0.22 * d)), on = i === s.sel;
+        return { x: f(cx + R * Math.sin(a) - size / 2), y: f(cy + Q * d - size / 2), z: d > -0.05 ? 100 + Math.round(d * 50) : 20 + Math.round(d * 10), s: f(size), in: on ? 5 : 2, rim: on ? '#cceb57' : '#0b0d12', shade: f((1 - d) * 0.28), img: it.img, it: it.asp > 1 ? '-14%' : '0', iw: '104%', on, label: it.name + ', ' + it.sub, pick: (e) => { if (!this.moved || !e.detail) this.go(i); } };
+      }),
+      filters: ['Все модули', 'Киберфлекс', 'Неориентал'].map((label, i) => ({ label, on: i === s.fil, pick: () => { cancelAnimationFrame(this.raf); this.target = 0; this.setState({ fil: i, sel: 0, rot: this.calm() ? 0 : 1.6 }, () => this.spin(0)); } })),
+      down: (e) => this.onDown(e), prev: () => this.step(-1), next: () => this.step(1)
+    };
+  }
+}
+</script>
+</body>
+</html>

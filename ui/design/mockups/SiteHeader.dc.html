@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Шапка</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+/* @iso */
+</style>
+</helmet>
+<div class="iso-page iso-part">
+<header class="iso-header">
+<a class="iso-logo" href="Home.dc.html">INSYSTEMOUT</a>
+<nav class="iso-header__nav" aria-label="Главное меню">
+<a href="Catalog.dc.html" aria-current="{{c1}}">Каталог</a>
+<a href="Faq.dc.html" aria-current="{{c2}}">Частые вопросы</a>
+<a href="Blog.dc.html" aria-current="{{c3}}">Блог</a>
+<a href="https://insystemout.com/service/codex/system/#mission">Миссия</a>
+</nav>
+<a class="iso-header__acc" href="Login.dc.html" aria-label="Личный кабинет"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3h3l2 2v4l-2 2H9L7 9V5l2-2zM4 21v-4l3-3h10l3 3v4"></path></svg></a>
+<a class="iso-header__cart" href="Cart.dc.html" aria-label="{{cartLabel}}"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 4h4l3 12h10l3-9H7.2"></path><path d="M9 20h2M17 20h2"></path></svg><span>{{count}}</span></a>
+<div class="iso-header__burger"><dc-import name="MobileMenu" inset="0px" hint-size="56px,44px"></dc-import></div>
+</header>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":84}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = {}; }
+  renderVals() {
+    const n = Number(this.props.cart) || 0, cur = (k) => this.props.current === k ? 'page' : undefined;
+    return { count: String(n), cartLabel: n ? 'Корзина, товаров: ' + n : 'Корзина, пусто', c1: cur('catalog'), c2: cur('faq'), c3: cur('blog') };
+  }
+}
+</script>
+</body>
+</html>

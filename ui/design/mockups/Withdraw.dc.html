@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Отказ от договора</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+
+</style>
+</helmet>
+<div class="iso-page">
+<dc-import name="SiteHeader" current="" cart="{{count}}" hint-size="100%,84px"></dc-import>
+<div class="wd"><div class="iso-section iso-section--steel iso-section--s"><div class="iso-head"><h1 class="iso-h1">Отказ от договора</h1><p class="iso-lead" style="max-width: 44ch">Для покупателей из ЕС. От заказа можно отказаться в течение 14 дней после получения, причину указывать не нужно.</p></div></div>
+<main class="iso-duo"><div>
+<sc-if value="{{s1}}" hint-placeholder-val="{{true}}"><form class="iso-form" noValidate onSubmit="{{next}}"><sc-for list="{{list}}" as="f" hint-placeholder-count="3"><label class="{{f.cls}}"><span class="iso-field__name">{{f.name}}</span><span class="iso-field__box"><input type="{{f.type}}" autocomplete="{{f.auto}}" inputmode="{{f.mode}}" value="{{f.val}}" onChange="{{f.set}}" aria-invalid="{{f.bad}}"></span><sc-if value="{{f.note}}" hint-placeholder-val="{{false}}"><span class="iso-field__note">{{f.note}}</span></sc-if></label></sc-for><label class="iso-field"><span class="iso-field__name">Какие вещи возвращаете, если не все</span><span class="iso-field__box"><textarea value="{{what}}" onChange="{{setWhat}}"></textarea></span></label><div><button class="iso-btn" type="submit">Отказаться от договора</button></div></form></sc-if>
+<sc-if value="{{s2}}" hint-placeholder-val="{{false}}"><div><h2 class="iso-h3" style="margin-bottom: var(--space-6)">Проверьте данные</h2><dl><sc-for list="{{list}}" as="f" hint-placeholder-count="3"><div class="iso-spec" style="border-color: var(--line-light)"><dt class="iso-muted" style="color: var(--muted)">{{f.name}}</dt><dd>{{f.val}}</dd></div></sc-for></dl><div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4) var(--space-8); margin-top: var(--space-8)"><button class="iso-btn" type="button" onClick="{{sure}}">Подтвердить отказ</button><button class="iso-link" type="button" onClick="{{back}}">Изменить</button></div></div></sc-if>
+<sc-if value="{{s3}}" hint-placeholder-val="{{false}}"><div class="iso-alert iso-alert--ok" role="status">Отказ принят. Копию с датой и временем отправили на вашу почту.</div></sc-if>
+</div><aside class="iso-panel"><h2 class="iso-h3" style="margin-bottom: var(--space-6)">Что будет дальше</h2><sc-for list="{{tips}}" as="x" hint-placeholder-count="3"><div class="iso-item iso-body-l" style="margin-bottom: var(--space-5)"><span class="iso-item__n" style="background: var(--slate)" aria-hidden="true">{{x.i}}</span><p>{{x.t}}</p></div></sc-for></aside></main></div>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1200}}'>
+class Component extends DCLogic {
+  // one text field: key, label, type, autocomplete, width class, hint
+  field(k, name, type, auto, size, hint) {
+    const s = this.state, e = s.err[k];
+    return { k, name, type: type || 'text', auto: auto || 'off', mode: type === 'tel' ? 'tel' : type === 'num' ? 'numeric' : 'text', val: s.v[k] || '', bad: !!e, note: e || hint || '', cls: 'iso-field ' + (size || '') + (e ? ' is-error' : ''),
+      set: (x) => this.setState({ v: { ...this.state.v, [k]: x.target.value }, err: { ...this.state.err, [k]: '' } }) };
+  }
+  check(keys) {
+    const err = {}, v = this.state.v;
+    keys.forEach((k) => { if (!String(v[k] || '').trim()) err[k] = 'Заполните это поле'; else if (k === 'mail' && !/^\S+@\S+\.\S+$/.test(v[k])) err[k] = 'Проверьте адрес почты'; });
+    return err;
+  }
+  constructor(p) { super(p); this.state = { step: 1, v: {}, err: {}, what: '' }; }
+  renderVals() {
+    const s = this.state, list = [this.field('name', 'Имя и фамилия', 'text', 'name'), this.field('no', 'Номер заказа', 'num', 'off', 'is-half'), this.field('mail', 'Электронная почта', 'email', 'email', 'is-half', 'Сюда придёт подтверждение')];
+    return { count: 0, list, s1: s.step === 1, s2: s.step === 2, s3: s.step === 3, what: s.what, setWhat: (e) => this.setState({ what: e.target.value }),
+      next: (e) => { e.preventDefault(); const err = this.check(['name', 'no', 'mail']); this.setState({ err, step: Object.keys(err).length ? 1 : 2 }); }, sure: () => this.setState({ step: 3 }), back: () => this.setState({ step: 1 }),
+      tips: ['На почту придёт подтверждение с датой и временем.', 'Отправьте вещи обратно в течение 14 дней, адрес будет в письме.', 'Вернём деньги тем же способом, каким вы платили.'].map((t, i) => ({ i: String(i + 1), t })) };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Согласие на cookie</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+/* @iso */
+</style>
+</helmet>
+<div class="iso-page iso-part"><sc-if value="{{ask}}" hint-placeholder-val="{{true}}"><section class="iso-consent" aria-label="Cookie"><p>Для работы корзины нужны обязательные cookie. Статистику включаем, только если вы согласны. <a class="iso-link" href="Company.dc.html">Подробнее</a></p><div class="iso-consent__btns"><button class="iso-btn iso-btn--m" type="button" onClick="{{no}}">Только обязательные</button><button class="iso-btn iso-btn--m" type="button" onClick="{{yes}}">Разрешить все</button></div></section></sc-if></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":140}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { ask: true }; }
+  renderVals() { const done = () => this.setState({ ask: false }); return { ask: this.state.ask, no: done, yes: done }; }
+}
+</script>
+</body>
+</html>

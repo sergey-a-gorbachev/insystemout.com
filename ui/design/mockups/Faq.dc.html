@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Частые вопросы</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Tektur:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0b0d12}
+/* @iso */
+.fq .ask{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--space-8) var(--space-14);align-items:center}
+.fq .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-1)}
+@container (max-width:640px){.fq .cards{grid-template-columns:minmax(0,1fr)}}
+@container (max-width:1080px){.fq .ask{grid-template-columns:minmax(0,1fr)}}
+.fq .gate{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-4) var(--space-8)}
+</style>
+</helmet>
+<div class="iso-page fq">
+<dc-import name="SiteHeader" current="faq" hint-size="100%,84px"></dc-import>
+
+<div class="iso-section iso-section--steel iso-section--s">
+<nav class="iso-subnav" aria-label="Справка"><span aria-current="page">Частые вопросы</span><a href="Order.dc.html">Заказ</a><a href="Contact.dc.html">Связь</a><a href="Company.dc.html">Компания</a></nav>
+<div class="iso-head">
+<h1 class="iso-display">Частые вопросы</h1>
+<label class="iso-field"><span class="iso-field__name">Поиск по вопросам</span><span class="iso-field__box"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0b0d12" stroke-width="2.2"><path d="M10.5 4a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM15.5 15.5L21 21"></path></svg><input type="text" value="{{q}}" onInput="{{setQ}}" onChange="{{setQ}}" placeholder="Например, возврат"></span></label>
+</div>
+</div>
+
+<main class="iso-split">
+<div class="iso-split__side" role="group" aria-label="Темы">
+<sc-for list="{{topics}}" as="t" hint-placeholder-count="5"><button class="iso-tab iso-tab--wide" type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}"><span>{{t.name}}</span><span>{{t.n}}</span></button></sc-for>
+</div>
+<div>
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="4">
+<section class="iso-group">
+<h2 class="iso-group__title iso-h3">{{g.name}}</h2>
+<sc-for list="{{g.items}}" as="i" hint-placeholder-count="4">
+<div class="iso-acc">
+<h3><button class="iso-acc__btn" type="button" onClick="{{i.flip}}" aria-expanded="{{i.open}}"><span>{{i.q}}</span><span class="iso-acc__mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="{{i.mark}}"></path></svg></span></button></h3>
+<sc-if value="{{i.open}}" hint-placeholder-val="{{false}}"><div class="iso-acc__body">
+<sc-for list="{{i.a}}" as="p" hint-placeholder-count="2"><div class="iso-item" style="margin-top: {{p.mt}}"><sc-if value="{{p.dot}}" hint-placeholder-val="{{false}}"><span class="iso-item__dot" aria-hidden="true"></span></sc-if><p><sc-if value="{{p.b}}" hint-placeholder-val="{{false}}"><strong class="iso-item__title">{{p.b}}</strong></sc-if>{{p.t}}</p></div></sc-for>
+</div></sc-if>
+</div>
+</sc-for>
+</section>
+</sc-for>
+<sc-if value="{{empty}}" hint-placeholder-val="{{false}}"><div style="padding: var(--space-2) 0 var(--space-10)"><p class="iso-title" style="margin: 0 0 var(--space-4)">По этому запросу ничего нет</p><button class="iso-btn iso-btn--m" type="button" onClick="{{clear}}">Показать все вопросы</button></div></sc-if>
+<div class="gate iso-note"><div><h2 class="iso-title">Миссия</h2><p style="margin: var(--space-1) 0 0">Этот раздел читают после входа в аккаунт.</p></div><a class="iso-btn iso-btn--m" href="Login.dc.html">Войти</a></div>
+</div>
+</main>
+
+<section class="ask iso-section iso-section--lime iso-section--s">
+<h2 class="iso-h2">Не нашли ответ?</h2>
+<div class="cards">
+<a class="iso-info" href="AccountAppeals.dc.html"><span class="iso-subtitle" style="display: block">Обращения</span>В личном кабинете</a>
+<a class="iso-info" href="https://t.me/insystemoutnews"><span class="iso-subtitle" style="display: block">Телеграм</span>insystemoutnews</a>
+<a class="iso-info" href="https://vk.com/isowear"><span class="iso-subtitle" style="display: block">ВКонтакте</span>isowear</a>
+</div>
+</section>
+<dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { t: -1, q: '', open: { '0.0': true } }; this.land(); }
+  data() { return [["О бренде и концепции", [["Что такое InSystemOut?", ["InSystemOut — это российский бренд технологичной и концептуальной одежды, в основе которого лежит футуризм и геймификация."]], ["Это одежда для повседневной жизни или косплей?", ["Это функциональная одежда для повседневной жизни в футуристичной эстетике.", "Наши вещи спроектированы так, чтобы их можно было легко интегрировать в обычный гардероб, а не выглядеть как костюм."]], ["Для кого создана ваша одежда?", ["Для людей, которые ценят уникальный дизайн, технологии и практичность."]], ["Где находится ваше производство?", ["Весь цикл дизайна и проектирования проходит в нашей исследовательской лаборатории в Краснодаре, Россия.", "Часть ассортимента мы делаем внутри лаборатории, часть на партнёрских фабриках под нашим контролем."]]]], ["О продуктах и ценах", [["Что означает RPG-система редкости?", ["Это система разделения наших продуктов по сложности и уникальности, вдохновлённая компьютерными играми.", "Вещи имеют свой класс, от базового до эксклюзивного. Он определяет сложность кроя, тип материалов и лимит тиража. Чем выше уровень редкости, тем сложнее и уникальнее изделие.", ["*Базовый", "Базовый фундамент. Проверенные материалы и посадка, высокий тираж, оптимизированный ценовой доступ.", "#ffffff"], ["*Редкий", "Редкие материалы, конструкция и принты, с ограниченным тиражом и средним ценовым доступом.", "#2fa4ec"], ["*Эпический", "Премиальная редкость. Уникальные материалы, дизайн кроя и принтов, модульность и малый тираж.", "#b03cff"], ["*Коллаб", "Разовые совместные дропы с художниками и брендами.", "#5fe08a"], ["*Легендарный", "Люксовая редкость. Единичные экземпляры под заказ на грани между одеждой, технологией и искусством.", "#ffd02e"]]], ["Как формируется стоимость изделий?", ["Цена отражает реальную ценность и сложность продукта. Она складывается из пяти факторов.", ["*Технологичные материалы", "Мы фанатичны к подбору и поиску материалов. В зависимости от уровня редкости подбираем эталонное решение в своей категории по сочетанию функции, комфорта и дизайна."], ["*Надёжная фурнитура", "Молнии YKK, магнитные замки Fidlock, корейская фурнитура Woojin Plastic, ТПУ зиплоки для тканей и далее."], ["*Кастомный крой", "Продуманный и протестированный дизайн кроя в исследовательском цехе."], ["*Дизайн принтов", "Собственный визуальный язык и смыслы графики на изделиях."], ["*Ограниченный тираж", "Мы не занимаемся массовым серийным производством, что повышает эксклюзивность каждой вещи."]]], ["Что означает «модульная одежда»?", ["Наша флагманская разработка, доступная в редкостях «Эпический» и «Легендарный».", "Некоторые наши изделия (модули) имеют съёмные заменяемые детали (плагины), которые можно приобрести отдельно.", "Эти решения могут быть доступны только для высокого уровня аккаунта."]], ["Что такое «модуль», «плагин» и «метод»?", ["Это термины нашей вселенной.", ["*Модуль", "Любая вещь InSystemOut: куртка, брюки, футболка."], ["*Плагин", "Съёмный элемент для кастомизации: рукав, капюшон, карман."], ["*Метод", "Набор правил дизайна, определяющий стилистику. Основные методы: Киберфлекс (городской киберпанк) и Неориентал (восточный футуризм)."]]]]], ["Заказ и размеры", [["Как подобрать правильный размер?", ["Самый надёжный способ: взять похожую вещь из вашего гардероба, которая хорошо сидит, измерить её и сравнить с замерами в нашей размерной сетке на странице товара.", "Либо, если знаете размеры своего тела, сориентируйтесь на привычные S/M/L по нашей размерной сетке.", "Если сомневаетесь, напишите нам, мы поможем."]], ["Какие способы оплаты вы принимаете?", ["Мы принимаем к оплате банковские карты Мир, Visa, MasterCard, Яндекс Pay и оплату Долями."]], ["В чём разница между предзаказом и индивидуальным заказом?", ["Предзаказ позволяет гарантированно зарезервировать вещь из будущего лимитированного дропа до её официального релиза.", "Персональный заказ — это индивидуальный отшив уникальных изделий под вас."]], ["Могу ли я отменить или изменить заказ?", ["Да, до момента его передачи в службу доставки. Для этого свяжитесь с нашей службой поддержки, указав номер заказа.", "Это не распространяется на вещи по персональному заказу."]], ["Куда вы доставляете?", ["По всей России и миру."]], ["Сколько стоит и как долго ждать доставку?", ["Стоимость доставки по России рассчитывается автоматически при оформлении заказа.", "Стоимость доставки по миру мы узнаем и передаём вам после оформления заказа.", "После отправки вы получите трек-номер для отслеживания с детализацией сроков."]], ["Можно ли вернуть или обменять вещь?", ["Да, в течение 14 дней с момента получения. Вещь не должна быть в употреблении, товарный вид и бирки должны быть сохранены."]], ["Кто оплачивает доставку при возврате?", ["Если причина — производственный брак, доставку оплачиваем мы. В остальных случаях — покупатель."]], ["Как быстро вернутся деньги?", ["В течение 10 рабочих дней после того, как мы получим и проверим возвращённую вещь."]]]], ["Аккаунт и обратная связь", [["Зачем регистрироваться на сайте?", ["Зарегистрированные в системе пользователи могут:", ["-", "Получать опыт и повышать уровень доступа аккаунта"], ["-", "Приобретать закрытые позиции ассортимента"], ["-", "Получать постоянную скидку и чит-коды на покупки"], ["-", "Отслеживать историю заказов"], ["-", "Давать обратную связь об использовании модулей напрямую в экспериментальную лабораторию через личный кабинет"]]], ["Кто такой «пользователь»?", ["Внутри InSystemOut нет NPC «клиентов». Есть Пользователи.", "Со своим уникальным ником, оболочкой и личностью. Они не просто носят одежду, а адаптируют модули в свою реальность и влияют на развитие нашего комьюнити.", "Добро пожаловать, Пользователь."]], ["Что такое «уровень доступа», «опыт», «чит-код»?", ["Мы перенесли механики видеоигр в реальную жизнь, создав систему лояльности и взаимодействия с брендом.", ["*Уровень доступа", "Ваш статус (ранг) в экосистеме InSystemOut. Высокий ранг позволяет приобретать редкие вещи, недоступные остальным, первыми получать информацию о новых дропах и персональную постоянную скидку."], ["*Опыт (EXP)", "Очки за покупки и активность. Накопленный опыт повышает ваш уровень доступа."], ["*Чит-код", "Секретные промокоды, которые мы прячем в нашем контенте, соцсетях или выдаём за особые достижения. Они активируют скрытые бонусы: скидку, бесплатную доставку или подарок к заказу."]]], ["Куда задать вопрос, которого здесь нет?", ["Напишите нам через личный кабинет в разделе «Обращения» или в наши официальные соцсети: ВКонтакте и Телеграм. Ссылки есть внизу этой страницы."]]]]]; }
+  renderVals() {
+    const s = this.state, b = 'https://insystemout.com/service/codex/', D = this.data();
+    const q = s.q.trim().toLowerCase().replace(/ё/g, 'е');
+    const hit = (it) => !q || JSON.stringify(it).toLowerCase().replace(/ё/g, 'е').includes(q);
+    const total = D.reduce((n, g) => n + g[1].length, 0);
+    const para = (x, n) => typeof x === 'string' ? { t: x, b: '', dot: '', mt: n ? '12px' : '0' } : { t: x[1], b: x[0][0] === '*' ? x[0].slice(1) : '', dot: x[2] || '#cceb57', mt: x[0][0] === '*' ? '16px' : '10px' };
+    const groups = D.map(([name, items], gi) => ({ name, items: (s.t < 0 || s.t === gi || q ? items : []).map((it, n) => [it, gi + '.' + n]).filter(([it]) => hit(it)).map(([it, id]) => {
+      const open = !!s.open[id];
+      return { q: it[0], open, a: it[1].map(para), mark: open ? 'M2 9h14' : 'M2 9h14M9 2v14', flip: () => this.setState({ open: { ...s.open, [id]: !open } }) };
+    }) })).filter((g) => g.items.length);
+    return {
+      groups, empty: !groups.length, q: s.q, setQ: (e) => this.setState({ q: e.target.value }), clear: () => this.setState({ q: '', t: -1 }),
+      topics: [['Все вопросы', total]].concat(D.map((g) => [g[0], g[1].length])).map(([name, n], i) => { const on = !q && s.t === i - 1; return { name, n, on, pick: () => this.setState({ t: i - 1, q: '' }) }; })
+    };
+  }
+}
+</script>
+</body>
+</html>
