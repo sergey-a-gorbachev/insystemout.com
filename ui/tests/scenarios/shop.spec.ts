@@ -38,8 +38,11 @@ test('2. фильтр меняет список, счётчик и адрес, �
 
 test('2а. сортировка по цене, пустой список, ссылка с фильтром открывается сразу', async ({ page }) => {
   await page.goto('/catalog/?type=hoodie')
-  await page.getByLabel('Сортировка').selectOption('price-asc')
-  await expect(page).toHaveURL(/sort=price-asc/)
+  await expect(async () => {
+    await page.getByLabel('Сортировка').selectOption('')
+    await page.getByLabel('Сортировка').selectOption('price-asc')
+    await expect(page).toHaveURL(/sort=price-asc/, { timeout: 1000 })
+  }).toPass()
   await expect(page.locator('.iso-product__price').first()).toHaveText(/5\s970\s₽/)
   await page.goto('/catalog/?type=dress&gender=men')
   await expect(page.getByText('Таких вещей пока нет')).toBeVisible()

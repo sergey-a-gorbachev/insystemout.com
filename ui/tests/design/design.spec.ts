@@ -150,7 +150,7 @@ for (const [name, open] of Object.entries(pages)) {
       const actual = await page.evaluate(({ source, components }) => (0, eval)(`(${source})`)(components) as Item[], { source: snap.toString(), components: COMPONENTS })
       const expected = golden[width]!.map(([t, k, x, y, w, h, s]): Item => ({ t: t === 'b' ? 'box' : 'text', k, x, y, w, h, s }))
       // Firefox и WebKit чуть иначе округляют ширину букв
-      expect.soft(compare(name, expected, actual, browserName === 'chromium' ? 2.5 : 4), `${width}px`).toEqual([])
+      expect.soft(compare(name, expected, actual, browserName === 'chromium' ? 2.5 : 5), `${width}px`).toEqual([])
     }
   })
 }

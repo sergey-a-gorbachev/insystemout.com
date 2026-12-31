@@ -13,7 +13,7 @@
     "build": "next build",
     "build:demo": "node scripts/with-demo.ts npm run build",
     "start": "next start",
-    "start:demo": "node scripts/with-demo.ts next start",
+    "start:demo": "node scripts/with-demo.ts next start --keepAliveTimeout 70000",
     "types": "next typegen && tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run",

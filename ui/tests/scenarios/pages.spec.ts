@@ -35,9 +35,13 @@ test('кабинет: уровень, активные заказы, раскр�
 test('поиск по вопросам: находит, сбрасывается, «Миссия» открывается из меню', async ({ page }) => {
   await page.goto('/service/codex/system/')
   const search = page.getByLabel('Поиск по вопросам')
-  await search.fill('возврат')
+  // Первый ввод может прийти раньше, чем страница оживёт
+  await expect(async () => {
+    await search.fill('')
+    await search.fill('возврат')
+    expect(await page.locator('.iso-acc:visible').count()).toBeLessThan(21)
+  }).toPass()
   await expect(page.locator('.iso-acc:visible').first()).toBeVisible()
-  expect(await page.locator('.iso-acc:visible').count()).toBeLessThan(21)
   await search.fill('ъъъ')
   await expect(page.getByText('По этому запросу ничего нет')).toBeVisible()
   await page.getByRole('button', { name: /^Показать/ }).click()
