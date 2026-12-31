@@ -27,7 +27,11 @@ jobs:
         run: npm run contract && git diff --exit-code openapi.json
       - run: npm run build:demo
       - name: Подготовить фото
-        run: node scripts/with-demo.ts sh -c 'npx next start -p 3100 & sleep 5 && npm run warm -- http://127.0.0.1:3100; code=$?; kill %1; exit $code'
+        run: |
+          PORT=3100 npm run start:demo &
+          sleep 5
+          npm run warm -- http://127.0.0.1:3100
+          fuser -k 3100/tcp 4000/tcp || true
       - run: npx playwright install --with-deps chromium
       - run: npm run e2e
       - run: npm run lighthouse
@@ -60,7 +64,11 @@ jobs:
       - run: npm ci
       - run: npm run build:demo
       - name: Подготовить фото
-        run: node scripts/with-demo.ts sh -c 'npx next start -p 3100 & sleep 5 && npm run warm -- http://127.0.0.1:3100; code=$?; kill %1; exit $code'
+        run: |
+          PORT=3100 npm run start:demo &
+          sleep 5
+          npm run warm -- http://127.0.0.1:3100
+          fuser -k 3100/tcp 4000/tcp || true
       - run: npx playwright install --with-deps ${{ matrix.project == 'firefox' && 'firefox' || 'webkit' }}
       - run: npx playwright test --project=${{ matrix.project }}
       - uses: actions/upload-artifact@v4
