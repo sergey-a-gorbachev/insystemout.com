@@ -63,3 +63,12 @@
     grid-template-columns: minmax(0,1fr);
   }
 }
+:global(.iso-page) .intro {
+  max-width: 40ch;
+}
+:global(.iso-page) .help {
+  margin-top: var(--space-10);
+}
+:global(.iso-page) .lost__text {
+  max-width: 44ch;
+}

@@ -11,7 +11,7 @@ export function InfoCard({ name, value, big, href, links, children }: Props) {
       {name}
       {value && <span className={cx('iso-info__key', big ? 'iso-number' : 'iso-subtitle')}>{value}</span>}
       {links && (
-        <span style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-1) var(--space-5)' }}>
+        <span className="iso-info__links">
           {links.map((link) => (
             <SmartLink key={link.href} className="iso-info__key iso-subtitle" href={link.href}>
               {link.label}
@@ -20,7 +20,7 @@ export function InfoCard({ name, value, big, href, links, children }: Props) {
         </span>
       )}
       {big && children ? (
-        <span className="iso-small" style={{ display: 'block' }}>
+        <span className="iso-info__note iso-small">
           {children}
         </span>
       ) : (

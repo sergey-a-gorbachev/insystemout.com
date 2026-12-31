@@ -20,7 +20,7 @@ async function Result({ params, searchParams }: Props) {
 async function Wait({ params }: Params) {
   const site = siteOf((await params).site)
   return (
-    <div className="iso-section iso-section--page" style={{ minHeight: '100vh' }}>
+    <div className="wait iso-section iso-section--page">
       <p className="iso-lead" role="status">
         {dictionaries[site].catalog.loading}
       </p>

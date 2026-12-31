@@ -29,7 +29,7 @@ export function Orders() {
       {list?.length === 0 && (
         <>
           <p className="iso-title">{a.empty}</p>
-          <p className="iso-body-l" style={{ margin: 'var(--space-3) 0 var(--space-8)', maxWidth: '52ch' }}>
+          <p className={`${s.first} iso-body-l`}>
             {a.emptyText}
           </p>
           <ButtonLink href={path('/catalog/')}>{a.choose}</ButtonLink>
@@ -51,7 +51,7 @@ function OrderRow({ order: o, open, onToggle }: { order: Order; open: boolean; o
       <button className={s.ordh} type="button" aria-expanded={open} onClick={onToggle}>
         <span className="iso-title">{o.id}</span>
         <span>
-          <span className="iso-label" style={{ display: 'block' }}>
+          <span className={`${s.line} iso-label`}>
             {formatMoney(site, o.total)}
           </span>
           <span className="iso-small iso-muted">{formatDate(site, o.createdAt, 'short')}</span>
@@ -61,7 +61,7 @@ function OrderRow({ order: o, open, onToggle }: { order: Order; open: boolean; o
       </button>
       {open && (
         <div className={s.ordb}>
-          <div style={{ marginBottom: 'var(--space-6)' }}>
+          <div className={s.steps}>
             <Steps steps={o.steps} />
           </div>
           {o.items.map((x) => (

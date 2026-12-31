@@ -6,6 +6,7 @@ import { Qty } from '@/ui/Qty'
 import { Rare } from '@/ui/Rare'
 import { SmartLink } from '@/ui/SmartLink'
 import { TextButton } from '@/ui/TextLink'
+import s from './cart.module.css'
 
 export function Line({ item, onChange, onRemove }: { item: CartItem; onChange: (qty: number) => void; onRemove: () => void }) {
   const { site, t } = useSite()
@@ -19,15 +20,15 @@ export function Line({ item, onChange, onRemove }: { item: CartItem; onChange: (
         <h2 className="iso-title">
           <SmartLink href={item.href}>{item.name}</SmartLink>
         </h2>
-        <p className="iso-muted" style={{ marginTop: 'var(--space-1)' }}>
+        <p className={`${s.kind} iso-muted`}>
           {item.version}
           {item.size !== 'ONE' && `, ${c.size} ${item.size}`}
         </p>
-        <p className="iso-small iso-muted" style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)', marginTop: 'var(--space-1)' }}>
+        <p className={`${s.level} iso-small iso-muted`}>
           <Rare level={item.level.code} />
           {item.level.label}
         </p>
-        <p className="iso-small" style={{ marginTop: 'var(--space-2)' }}>
+        <p className={`${s.when} iso-small`}>
           {item.status}
         </p>
       </div>

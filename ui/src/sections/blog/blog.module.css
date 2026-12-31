@@ -30,7 +30,6 @@
   height: 100%;
   aspect-ratio: 1.1;
   object-fit: cover;
-  object-position: 60% 40%;
 }
 :global(.iso-page) .toc {
   gap: 0;
@@ -156,4 +155,23 @@
 :global(.iso-page) .question {
   padding: var(--space-6) 0;
   border-top: 2px solid var(--ink);
+}
+:global(.iso-page) .intro {
+  max-width: 34ch;
+}
+:global(.iso-page) .more {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-8);
+}
+:global(.iso-page) .ah__nav {
+  margin: 0;
+  color: var(--lime);
+}
+:global(.iso-page) .ah__lead {
+  max-width: 42ch;
+  margin-top: var(--space-6);
+}
+:global(.iso-page) .ah__date {
+  margin-top: var(--space-5);
 }

@@ -1,16 +1,17 @@
 'use client'
-import { useState, type CSSProperties } from 'react'
+import { useState } from 'react'
 import { useSite } from '@/i18n/SiteProvider'
 import { cx } from '@/ui/cx'
 import { Photo } from '@/ui/Photo'
 import { Section } from '@/ui/Section'
 import { SmartLink } from '@/ui/SmartLink'
 import { Tab } from '@/ui/Tab'
+import { vars } from '@/ui/vars'
 import type { BlockProps } from '../registry'
 import s from './home.module.css'
 
 /** Число колонок зависит от числа категорий: ряд всегда заполнен */
-const columns = (n: number) => ({ '--n': Math.max(5, n), '--k': n > 5 ? 4 : 5, '--m': n > 5 ? 3 : n < 4 ? 2 : 4 }) as CSSProperties
+const columns = (n: number) => vars({ '--n': Math.max(5, n), '--k': n > 5 ? 4 : 5, '--m': n > 5 ? 3 : n < 4 ? 2 : 4 })
 
 export function Categories({ block }: BlockProps<'categories'>) {
   const { t } = useSite()
@@ -28,7 +29,7 @@ export function Categories({ block }: BlockProps<'categories'>) {
         </div>
       </div>
       {block.groups.map((group, i) => (
-        <div key={group.label} className={s.cats} style={columns(group.items.length)} hidden={i !== current}>
+        <div key={group.label} className={s.cats} {...columns(group.items.length)} hidden={i !== current}>
           {group.items.map((item) => (
             <SmartLink key={item.href} className={cx(s.cat, !item.image && s['cat--all'], 'iso-notch')} href={item.href}>
               {item.image ? (

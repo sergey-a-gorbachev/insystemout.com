@@ -6,6 +6,7 @@ import { useSite } from '@/i18n/SiteProvider'
 import { SmartLink } from '@/ui/SmartLink'
 import { Section } from '@/ui/Section'
 import { TextButton } from '@/ui/TextLink'
+import { vars } from '@/ui/vars'
 import s from './account.module.css'
 
 const sections = ['orders', 'appeals', 'profile'] as const
@@ -24,7 +25,7 @@ export function AccountFrame({ account, section, children }: Props) {
   return (
     <div className={s.account}>
       <Section tone="steel" small>
-        <div className="iso-section__head" style={{ marginBottom: 0 }}>
+        <div className={`${s.head} iso-section__head`}>
           <h1 className="iso-h1">{a.title}</h1>
           <TextButton onClick={logout}>{a.logout}</TextButton>
         </div>
@@ -39,7 +40,7 @@ export function AccountFrame({ account, section, children }: Props) {
           {a.next}
           <div className="iso-info__key iso-number">{level ? `${level.next - level.exp} EXP` : '…'}</div>
           <div className="iso-meter" role="progressbar" aria-label={a.exp} aria-valuenow={part} aria-valuemin={0} aria-valuemax={100}>
-            <span style={{ width: `${part}%` }} />
+            <span {...vars({ '--part': part })} />
           </div>
         </div>
         <div className="iso-info">
@@ -57,7 +58,7 @@ export function AccountFrame({ account, section, children }: Props) {
           ))}
         </nav>
         <div>
-          <h2 className="iso-h2" style={{ marginBottom: 'var(--space-8)' }}>
+          <h2 className={`${s.title} iso-h2`}>
             {a[section]}
           </h2>
           {children}

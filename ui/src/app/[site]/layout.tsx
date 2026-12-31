@@ -10,6 +10,7 @@ import { Footer } from '@/sections/layout/Footer'
 import { Header } from '@/sections/layout/Header'
 import '@/styles/fonts.css'
 import '@/styles/iso.css'
+import '@/styles/ui.css'
 import '@/styles/base.css'
 import { siteOf, siteParams, type Params } from './params'
 

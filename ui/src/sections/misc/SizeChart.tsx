@@ -17,7 +17,7 @@ export function SizeChart({ block }: BlockProps<'sizes'>) {
       <Section tone="steel" small>
         <div className="iso-head">
           <h1 className="iso-h1">{block.title}</h1>
-          <p className="iso-lead" style={{ maxWidth: '40ch' }}>
+          <p className={`${s.intro} iso-lead`}>
             {block.text}
           </p>
         </div>
@@ -46,7 +46,7 @@ export function SizeChart({ block }: BlockProps<'sizes'>) {
           ))}
         </div>
         {block.how.help && (
-          <p className="iso-lead" style={{ marginTop: 'var(--space-10)' }}>
+          <p className={`${s.help} iso-lead`}>
             {block.how.help.text}{' '}
             <TextLink lime href={block.how.help.link.href}>
               {block.how.help.link.label}

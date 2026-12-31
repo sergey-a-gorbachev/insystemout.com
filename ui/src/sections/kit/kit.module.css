@@ -8,3 +8,26 @@
 .card {
   flex: 0 1 260px;
 }
+.form {
+  flex: 1 1 100%;
+  max-width: 720px;
+}
+.grow {
+  flex: 1;
+}
+.full {
+  flex: 1 1 100%;
+}
+.stack {
+  display: grid;
+  gap: var(--space-3);
+}
+.spec {
+  flex: 0 1 480px;
+}
+.panel {
+  flex: 0 1 440px;
+}
+:global(.iso-page) .text {
+  margin: var(--space-4) 0 var(--space-6);
+}

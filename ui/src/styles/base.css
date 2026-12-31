@@ -20,3 +20,6 @@ dialog.iso-dialog::backdrop { background: rgba(11, 13, 18, 0.72); }
 
 /* width и height у фото держат место, пока оно грузится. Высоту решает пропорция. */
 :where(.iso-page) img { height: auto; }
+
+/* Пока грузится страница фильтра, подвал не прыгает вверх */
+.wait { min-height: 100vh; }

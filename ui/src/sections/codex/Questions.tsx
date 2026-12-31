@@ -93,8 +93,8 @@ export function Questions({ block }: BlockProps<'questions'>) {
             )
           })}
           {query && !found.length && (
-            <div role="status" style={{ padding: 'var(--space-2) 0 var(--space-10)' }}>
-              <p className="iso-title" style={{ marginBottom: 'var(--space-4)' }}>
+            <div role="status" className={s.empty}>
+              <p className="iso-title">
                 {t.codex.empty}
               </p>
               <Button size="m" onClick={() => choose(first)}>

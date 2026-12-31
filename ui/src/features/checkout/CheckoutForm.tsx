@@ -87,7 +87,7 @@ export function CheckoutForm() {
     <form ref={ref} className="iso-duo" noValidate onSubmit={submit(rules, send, missing)}>
       <div>
         {(wrong || failure || problem) && (
-          <div style={{ marginBottom: 'var(--space-8)' }}>
+          <div className={s.problem}>
             <Alert tone="error">{failure || problem || c.check}</Alert>
           </div>
         )}
@@ -108,7 +108,7 @@ export function CheckoutForm() {
           <h2 className="iso-h3">{c.you}</h2>
           <div className="iso-form">{inputs(options.contacts)}</div>
           {!me?.user && (
-            <p style={{ marginTop: 'var(--space-4)' }}>
+            <p className={s.after}>
               {c.haveAccount} <TextLink href={path('/personal/')}>{c.login}</TextLink>
             </p>
           )}
@@ -119,13 +119,13 @@ export function CheckoutForm() {
             {options.countries.length > 1 && <SelectField label={c.country} autoComplete="country" value={options.country} onChange={(e) => pick(e.target.value, '')} options={options.countries} />}
             {inputs(delivery?.fields ?? [])}
           </div>
-          <div className="iso-stack" role="radiogroup" aria-label={c.way} style={{ marginTop: 'var(--space-6)' }}>
+          <div className={`${s.ways} iso-stack`} role="radiogroup" aria-label={c.way}>
             {options.deliveries.map((d) => (
               <Pick key={d.code} name="delivery" title={d.title} text={d.text} end={money(d.price)} checked={d.code === options.delivery} onChange={() => pick(options.country, d.code)} />
             ))}
           </div>
           {options.deliveryNote && (
-            <p className="iso-note" style={{ marginTop: 'var(--space-4)' }}>
+            <p className={`${s.after} iso-note`}>
               {options.deliveryNote}
             </p>
           )}
@@ -147,7 +147,7 @@ export function CheckoutForm() {
         <section className={s.part}>
           <h2 className="iso-h3">{c.comment}</h2>
           <TextArea label={c.commentLabel} {...field('comment')} />
-          <div style={{ marginTop: 'var(--space-4)' }}>
+          <div className={s.after}>
             <Check name="call" checked={call} onChange={(e) => setCall(e.target.checked)}>
               {c.call}
             </Check>
@@ -169,13 +169,13 @@ export function CheckoutForm() {
         </section>
       </div>
       <aside className="iso-panel iso-panel--stick" aria-label={c.order}>
-        <h2 className="iso-h3" style={{ marginBottom: 'var(--space-4)' }}>
+        <h2 className={`${s.order} iso-h3`}>
           {c.order}
         </h2>
         {cart.items.map((x) => (
           <SmallLine key={x.id} image={x.image} name={x.name} text={[x.version, x.size, x.qty > 1 && `× ${x.qty}`].filter((v) => v && v !== 'ONE').join(', ')} price={money(x.sum)} />
         ))}
-        <div style={{ margin: 'var(--space-5) 0 var(--space-6)' }}>
+        <div className={`${s.sum} ${s['sum--button']}`}>
           <SumList
             rows={[
               { label: t.cart.goods, value: money(options.totals.goods) },
@@ -188,7 +188,7 @@ export function CheckoutForm() {
         <Button type="submit" variant="primary" wide busy={busy}>
           {options.submit}
         </Button>
-        <p className="iso-small iso-muted" style={{ marginTop: 'var(--space-4)' }}>
+        <p className={`${s.after} iso-small iso-muted`}>
           {c.mail}
         </p>
       </aside>

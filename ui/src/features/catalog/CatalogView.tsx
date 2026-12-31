@@ -1,6 +1,6 @@
 'use client'
 import { useRouter } from 'next/navigation'
-import { useEffect, useOptimistic, useRef, useState, useTransition, type CSSProperties } from 'react'
+import { useEffect, useOptimistic, useRef, useState, useTransition } from 'react'
 import type { Catalog } from '@/api/types'
 import { fill, plural } from '@/i18n/format'
 import { useSite } from '@/i18n/SiteProvider'
@@ -14,6 +14,7 @@ import { Rare } from '@/ui/Rare'
 import { SmartLink } from '@/ui/SmartLink'
 import { Tab } from '@/ui/Tab'
 import { TextButton, TextLink } from '@/ui/TextLink'
+import { vars } from '@/ui/vars'
 import s from './catalog.module.css'
 import { focusKey, memory } from './memory'
 import { countSelected, NONE, toggle, toHref, type Filters } from './filters'
@@ -61,11 +62,11 @@ export function CatalogView({ data, filters }: { data: Catalog; filters: Filters
       <Crumbs label={t.crumbs} links={data.crumbs}>
         {data.title}
       </Crumbs>
-      <h1 className="iso-h1" style={{ margin: 'var(--space-4) 0 var(--space-6)' }}>
+      <h1 className={cx(s.title, 'iso-h1')}>
         {data.title}
       </h1>
       {data.lead && (
-        <p className="iso-lead" style={{ marginBottom: 'var(--space-6)', maxWidth: '48ch' }}>
+        <p className={cx(s.lead, 'iso-lead')}>
           {data.lead}
         </p>
       )}
@@ -79,7 +80,7 @@ export function CatalogView({ data, filters }: { data: Catalog; filters: Filters
           ))}
         </div>
         {data.categories.map((g, i) => (
-          <nav key={g.label} className={s.cats} aria-label={`${c.categories}: ${g.label}`} hidden={i !== group} style={{ '--n': Math.max(5, n), '--m': n > 5 ? 4 : 5 } as CSSProperties}>
+          <nav key={g.label} className={s.cats} aria-label={`${c.categories}: ${g.label}`} hidden={i !== group} {...vars({ '--n': Math.max(5, n), '--m': n > 5 ? 4 : 5 })}>
             {g.items.map((x) => (
               <SmartLink key={x.href} className="iso-option iso-option--photo" href={x.href} aria-current={x.current ? 'page' : undefined}>
                 <Photo image={x.image} sizes="64px" />
@@ -151,7 +152,7 @@ export function CatalogView({ data, filters }: { data: Catalog; filters: Filters
               </div>
             </details>
           ))}
-          <TextLink href={path('/sizes/')} style={{ display: 'inline-block', marginTop: 'var(--space-4)' }}>
+          <TextLink href={path('/sizes/')} className={s.sizes}>
             {c.sizes}
           </TextLink>
           <Button size="m" className={s.done} onClick={() => setOpen(false)}>
@@ -159,7 +160,7 @@ export function CatalogView({ data, filters }: { data: Catalog; filters: Filters
           </Button>
         </div>
 
-        <div aria-busy={pending} style={{ opacity: pending ? 0.55 : 1 }}>
+        <div aria-busy={pending} className={s.result}>
           <div className={s.grid}>
             {data.items.slice(0, limit).map((p, i) => (
               <Tile key={p.id} product={p} first={i < 2} />
@@ -178,8 +179,8 @@ export function CatalogView({ data, filters }: { data: Catalog; filters: Filters
             </ul>
           )}
           {!data.total && (
-            <div style={{ padding: 'var(--space-10) 0 var(--space-6)' }}>
-              <p className="iso-title" style={{ marginBottom: 'var(--space-4)' }}>
+            <div className={s.empty}>
+              <p className="iso-title">
                 {data.empty.text}
               </p>
               <ButtonLink size="m" href={data.empty.action.href}>

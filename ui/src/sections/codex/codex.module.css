@@ -103,3 +103,25 @@
   gap: var(--space-4);
   margin-bottom: var(--space-2);
 }
+:global(.iso-page) .intro {
+  max-width: 34ch;
+}
+:global(.iso-page) .card__name {
+  display: block;
+}
+:global(.iso-page) .note__text {
+  margin-top: var(--space-1);
+}
+:global(.iso-page) .empty {
+  padding: var(--space-2) 0 var(--space-10);
+}
+:global(.iso-page) .empty p {
+  margin-bottom: var(--space-4);
+}
+:global(.iso-page) .topic__lead {
+  max-width: 44ch;
+  margin-top: var(--space-5);
+}
+:global(.iso-page) .topic__action {
+  margin-top: var(--space-8);
+}

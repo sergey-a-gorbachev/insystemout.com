@@ -14,7 +14,7 @@
         "categories:accessibility": ["error", { "minScore": 0.95 }],
         "categories:seo": ["error", { "minScore": 0.95 }],
         "resource-summary:script:size": ["error", { "maxNumericValue": 194560 }],
-        "resource-summary:stylesheet:size": ["error", { "maxNumericValue": 14336 }],
+        "resource-summary:stylesheet:size": ["error", { "maxNumericValue": 16384 }],
         "resource-summary:font:size": ["error", { "maxNumericValue": 92160 }]
       }
     },

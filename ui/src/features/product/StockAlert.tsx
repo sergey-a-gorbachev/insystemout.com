@@ -7,6 +7,7 @@ import { useForm } from '@/lib/useForm'
 import { Alert } from '@/ui/Alert'
 import { Button } from '@/ui/Button'
 import { TextField } from '@/ui/Field'
+import s from './product.module.css'
 
 /** «Сообщить о поступлении» для вещи без остатка */
 export function StockAlert({ variantId, size }: { variantId: string; size: string }) {
@@ -28,7 +29,7 @@ export function StockAlert({ variantId, size }: { variantId: string; size: strin
     setDone(email)
   }
   return (
-    <form ref={ref} noValidate onSubmit={submit([{ name: 'email', email: true }], send)} style={{ display: 'grid', gap: 'var(--space-4)' }}>
+    <form ref={ref} noValidate onSubmit={submit([{ name: 'email', email: true }], send)} className={s.notify}>
       {failure && <Alert tone="error">{failure}</Alert>}
       <TextField label={p.email} type="email" autoComplete="email" autoFocus note={p.notifyText} {...field('email')} />
       <Button type="submit" variant="primary" busy={busy}>

@@ -2,6 +2,7 @@
 import { useRef, useState } from 'react'
 import { IconButton } from './IconButton'
 import { Photo, type PhotoImage } from './Photo'
+import { vars } from './vars'
 
 type Labels = { all: string; label: string; photo: string; prev: string; next: string }
 
@@ -35,7 +36,7 @@ export function Gallery({ images, labels }: { images: PhotoImage[]; labels: Labe
         }}
       >
         <div className="iso-gallery__frame">
-          <div className="iso-gallery__track" style={{ transform: `translateX(${-100 * index}%)` }}>
+          <div className="iso-gallery__track" {...vars({ '--index': index })}>
             {images.map((image, i) => (
               <Photo key={image.src} image={image} sizes="(max-width: 860px) 92vw, 600px" first={i === 0} />
             ))}

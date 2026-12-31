@@ -75,8 +75,8 @@ export function LoginForm() {
               </Tab>
             </div>
           )}
-          {sent && <Alert tone="ok" style={{ marginBottom: 'var(--space-6)' }}>{l.sent}</Alert>}
-          {failure && <Alert tone="error" style={{ marginBottom: 'var(--space-6)' }}>{failure}</Alert>}
+          {sent && <Alert tone="ok" className={s.message}>{l.sent}</Alert>}
+          {failure && <Alert tone="error" className={s.message}>{failure}</Alert>}
           <form ref={ref} className="iso-form" noValidate onSubmit={submit(rules[mode], send, () => (mode === 'register' && !consent ? { consent: t.error.required } : ({} as Record<string, string>)))}>
             {mode === 'register' && <TextField label={l.nick} autoComplete="nickname" note={l.nickHint} {...field('name')} />}
             <TextField label={l.email} type="email" autoComplete="email" note={mode === 'reset' ? l.emailHint : undefined} {...field('email')} />
@@ -112,7 +112,7 @@ export function LoginForm() {
                 </Check>
               </div>
             )}
-            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 'var(--space-4) var(--space-8)' }}>
+            <div className={s.actions}>
               <Button type="submit" busy={busy}>
                 {action}
               </Button>
@@ -121,10 +121,10 @@ export function LoginForm() {
           </form>
         </div>
         <aside className="iso-panel">
-          <h2 className="iso-h3" style={{ marginBottom: 'var(--space-6)' }}>
+          <h2 className={`${s.why__title} iso-h3`}>
             {l.why}
           </h2>
-          <div className="iso-body-l" style={{ display: 'grid', gap: 'var(--space-4)', paddingBottom: 'var(--space-4)' }}>
+          <div className={`${s.why} iso-body-l`}>
             {l.reasons.map((x) => (
               <Item key={x}>{x}</Item>
             ))}

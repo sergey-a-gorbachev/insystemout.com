@@ -9,6 +9,10 @@ const config = [
   ...next,
   ...typescript,
   { rules: { '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_', ignoreRestSiblings: true }] } },
+  {
+    files: ['src/**/*.tsx'],
+    rules: { 'no-restricted-syntax': ['error', { selector: "JSXAttribute[name.name='style']", message: 'Оформление пишем в CSS. Число из данных передаём через vars() из ui/vars' }] },
+  },
   deny(['src/ui/**'], ['@/api/*', '@/features/*', '@/sections/*', '@/app/*', '@/i18n/*', '@/config/*', '@/lib/*'], 'Компонент дизайн-системы получает всё через props'),
   deny(['src/features/**'], ['@/sections/*', '@/app/*', '@/features/*', '@/api/server', '@/api/queries'], 'Сценарий не зависит от страниц и других сценариев. Файлы своего сценария подключаем через ./'),
   deny(['src/sections/**'], ['@/app/*', '@/api/server', '@/api/queries', '@/api/browser'], 'Блок не ходит в API: данные загружает маршрут, действия выполняет features'),
