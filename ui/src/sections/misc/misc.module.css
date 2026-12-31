@@ -15,6 +15,9 @@
     display: grid;
     grid-template-columns: repeat(3,minmax(0,1fr));
   }
+  :global(.iso-page) .tabs :global(.iso-tab) {
+    padding-inline: var(--space-2);
+  }
   :global(.iso-page) .sizes :global(.iso-table) {
     font-size: var(--fs-small);
   }

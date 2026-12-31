@@ -105,3 +105,16 @@ test('кабинет закрыт без входа', async () => {
   expect((await call('GET /orders')).data).toHaveLength(3)
   expect((await call('POST /appeals', '', { topic: 'order', message: 'Где заказ?' })).data.items[0].message).toBe('Где заказ?')
 })
+
+test('мои данные сохраняются, активные заказы посчитаны, версии модели идут от самой редкой', async () => {
+  const call = buyer()
+  await call('POST /auth/login', '', { email: 'a@b.ru', password: 'demo-pass' })
+  const { data } = await call('GET /account')
+  expect(data.active).toEqual({ count: 2, text: 'Один ждёт оплаты' })
+  const user = { ...data.user, name: 'Иван', email: 'new@b.ru', news: true }
+  expect((await call('PATCH /account', '', user)).data.user).toEqual(user)
+  expect((await call('PATCH /account', '', { ...user, email: 'нет' })).status).toBe(422)
+  expect((await call('GET /me')).data.user.email).toBe('new@b.ru')
+  const { variants } = (await call('GET /products/{code}', '/products/nemeus-1-0')).data
+  expect(variants.map((v: { level: { code: string } }) => v.level.code)).toEqual(['legend', 'epic', 'rare'])
+})

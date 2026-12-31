@@ -5,7 +5,7 @@ import { tile } from '@/lib/product'
 import { cx } from '@/ui/cx'
 import { Photo } from '@/ui/Photo'
 import { ProductCard } from '@/ui/ProductCard'
-import { Rare } from '@/ui/Rare'
+import { Rare, rareNames } from '@/ui/Rare'
 import { Section } from '@/ui/Section'
 import { TextLink } from '@/ui/TextLink'
 import type { BlockProps } from '../registry'
@@ -26,7 +26,7 @@ export function Rarity({ block }: BlockProps<'rarity'>) {
           {block.levels.map(({ level }, i) => (
             <button key={level.code} type="button" className="iso-option iso-label" aria-pressed={i === current} onClick={() => setCurrent(i)}>
               <Rare level={level.code} />
-              {level.label}
+              {rareNames[level.code]}
             </button>
           ))}
         </div>

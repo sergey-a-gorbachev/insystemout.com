@@ -5,7 +5,7 @@ import { card } from './views.ts'
 
 type Line = { id: string; productId: string; size: string; qty: number }
 type OrderRecord = { id: string; site: SiteCode; createdAt: string; payment: 'paid' | 'pending' | 'failed' | 'unpaid'; stage: number; lines: Line[]; prices: number[]; discount: number; delivery: { title: string; amount: number; track?: string }; country: string }
-export type Session = { cart: Line[]; code: string; user: { name: string; email: string } | null; orders: OrderRecord[]; appeals: Texts[] }
+export type Session = { cart: Line[]; code: string; user: { name: string; email: string } | null; profile: Texts; orders: OrderRecord[]; appeals: Texts[] }
 
 export class Problem extends Error {
   status: number
@@ -27,7 +27,7 @@ export const resetSessions = () => {
 }
 export function session(sid: string): Session {
   let s = sessions.get(sid)
-  if (!s) sessions.set(sid, (s = { cart: [], code: '', user: null, orders: [], appeals: [] }))
+  if (!s) sessions.set(sid, (s = { cart: [], code: '', user: null, profile: {}, orders: [], appeals: [] }))
   return s
 }
 
@@ -116,6 +116,7 @@ export function options(s: Session, site: SiteCode, country?: string | null, del
     delivery: way.code,
     ...(place.deliveryNote ? { deliveryNote: place.deliveryNote } : {}),
     express: place.express,
+    ...(t.paymentNote ? { paymentNote: t.paymentNote } : {}),
     payments: place.payments.map(({ code, title, text }: Texts) => ({ code, title, text })),
     consents: t.consents,
     submit: place.submit ?? t.submit,
@@ -170,7 +171,7 @@ export function orderView(o: OrderRecord, site: SiteCode) {
     o.payment !== 'paid'
       ? t.tips[o.payment === 'pending' ? 'pending' : 'failed']
       : [
-          ...names('in_stock').map((x) => fill(t.tips.stock, { x })),
+          ...names('in_stock').map((x) => fill(names('preorder').length ? t.tips.first : t.tips.stock, { x })),
           ...names('preorder').map((x) => fill(t.tips.preorder, { x })),
           ...names('made_to_order').map((x) => fill(t.tips.made, { x })),
           ...t.tips.paid,
@@ -204,7 +205,7 @@ export function login(s: Session, site: SiteCode, email: string, password: strin
     const place = shop(site).countries.at(-1)
     const past = (id: string, createdAt: string, payment: OrderRecord['payment'], stage: number, l: Line, track?: string): OrderRecord => ({
       id, site, createdAt, payment, stage, lines: [l], prices: [priceOf(site, l.productId)], discount: 0, country: place.code,
-      delivery: { title: place.deliveries[0].title, amount: place.deliveries[0].amount, ...(track ? { track } : {}) },
+      delivery: { title: place.deliveries[0].title, amount: 0, ...(track ? { track } : {}) },
     })
     s.orders.push(
       past('1052', '2026-12-30', 'unpaid', 1, line('nemeus-1-0', 'M')),
@@ -223,9 +224,20 @@ export function requireUser(s: Session, site: SiteCode) {
 
 export function account(s: Session, site: SiteCode) {
   const user = requireUser(s, site)
-  const { level, exp, next, text } = shop(site).account
+  const { level, exp, next, active } = shop(site).account
   const fresh = !s.orders.some((o) => o.payment === 'paid')
-  return { user: { ...user, phone: '', address: '', news: false }, level: { label: fresh ? '1' : level, exp: fresh ? 0 : exp, next, text } }
+  const open = s.orders.map((o) => orderView(o, site)).filter((o) => o.steps.some((x: { state: string }) => x.state === 'now'))
+  const waiting = open.some((o) => o.payUrl)
+  return {
+    user: { name: '', nick: user.name, email: user.email, phone: '', address: '', news: false, ...s.profile },
+    level: { label: fresh ? '1' : level, exp: fresh ? 0 : exp, next },
+    active: { count: open.length, text: active[!open.length ? 'none' : waiting ? 'waiting' : 'moving'] },
+  }
+}
+export function saveProfile(s: Session, site: SiteCode, body: Texts) {
+  s.user = { ...requireUser(s, site), email: body.email }
+  s.profile = body
+  return account(s, site)
 }
 
 export const appeals = (s: Session, site: SiteCode) => ({

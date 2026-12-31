@@ -134,7 +134,7 @@
 :global(.iso-page) .met__open span {
   display: block;
   width: 100%;
-  padding: var(--space-4) var(--space-5);
+  padding: var(--space-8) var(--space-10);
   background: var(--ink);
 }
 :global(.iso-page) .met__open:hover span {
@@ -196,7 +196,7 @@
   }
   :global(.iso-page) .met__open :global(.iso-title) {
     font-size: var(--fs-label);
-    padding-inline: var(--space-3);
+    padding-inline: var(--space-8);
   }
   :global(.iso-page) .street,
   :global(.iso-page) .scr a:nth-child(1),
@@ -228,7 +228,7 @@
 }
 @container (max-width:1000px) {
   :global(.iso-page) .met__open :global(.iso-title) {
-    padding-inline: var(--gutter);
+    padding: var(--space-4) var(--gutter);
   }
   :global(.iso-page) .met {
     flex-direction: column;
@@ -299,7 +299,7 @@
     grid-template-columns: repeat(2,minmax(0,1fr));
   }
   :global(.iso-page) .lv :global(.iso-option) {
-    flex: 1 1 auto;
+    flex: 1 1 30%;
     padding-inline: var(--space-3);
     gap: var(--space-2);
   }

@@ -13,7 +13,7 @@ export type ProductRecord = {
   status: 'in_stock' | 'preorder' | 'made_to_order' | 'out'
   price: { RUB: number; USD: number } | null
   sizes: { label: string; available: boolean }[]
-  images: { src: string; width: number; height: number }[]
+  images: { src: string; width: number; height: number; small?: boolean }[]
   text: Record<SiteCode, { name: string; version: string; type: string }>
 }
 // Тексты приходят из JSON, их форму проверяет контракт на выходе из API

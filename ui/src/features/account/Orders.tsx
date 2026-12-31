@@ -21,10 +21,9 @@ export function Orders() {
   const [opened, setOpened] = useState<string | null>(null)
   const list = orders.data
   const current = opened ?? list?.[0]?.id
-  const active = list?.filter((o) => o.steps.some((x) => x.state === 'now')).length
 
   return (
-    <AccountFrame account={account.data} active={active} section="orders">
+    <AccountFrame account={account.data} section="orders">
       {orders.problem && <Alert tone="error">{orders.problem}</Alert>}
       {!list && !orders.problem && <p role="status">{a.loading}</p>}
       {list?.length === 0 && (
@@ -55,7 +54,7 @@ function OrderRow({ order: o, open, onToggle }: { order: Order; open: boolean; o
           <span className="iso-label" style={{ display: 'block' }}>
             {formatMoney(site, o.total)}
           </span>
-          <span className="iso-small iso-muted">{formatDate(site, o.createdAt)}</span>
+          <span className="iso-small iso-muted">{formatDate(site, o.createdAt, 'short')}</span>
         </span>
         <Status {...o.status} />
         <AccordionMark open={open} />

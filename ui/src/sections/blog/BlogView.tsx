@@ -9,15 +9,16 @@ import { Section } from '@/ui/Section'
 import { SmartLink } from '@/ui/SmartLink'
 import s from './blog.module.css'
 
-const FIRST = 9
-/** Ряды по две, потом по три карточки: сетка всегда заполнена */
-const span = (i: number) => (i < 2 ? 3 : 2)
+const FIRST = 11
+/** Ряды по две и по три карточки через один. Шесть карточек встают двумя рядами по три. */
+const span = (i: number, total: number) => (total % 5 === 1 ? 2 : i % 5 < 2 ? 3 : 2)
 
 export function BlogView({ data }: { data: Blog }) {
   const { t } = useSite()
   const [all, setAll] = useState(false)
   const [lead, ...rest] = data.items
   const hiddenFrom = all ? rest.length : FIRST - 1
+  const shown = Math.min(rest.length, hiddenFrom)
   return (
     <>
       <Section tone="steel" small>
@@ -40,7 +41,7 @@ export function BlogView({ data }: { data: Blog }) {
         {lead && <ArticleCard {...lead} look="lead" first />}
         <div className="iso-article-grid">
           {rest.map((post, i) => (
-            <ArticleCard key={post.href} {...post} span={span(i)} className={i >= hiddenFrom ? s.hidden : undefined} />
+            <ArticleCard key={post.href} {...post} span={span(i, shown)} className={i >= hiddenFrom ? s.hidden : undefined} />
           ))}
         </div>
         {rest.length > hiddenFrom && (

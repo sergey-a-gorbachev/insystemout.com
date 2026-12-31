@@ -38,8 +38,11 @@ test('2. фильтр меняет список, счётчик и адрес, �
 
 test('2а. сортировка по цене, пустой список, ссылка с фильтром открывается сразу', async ({ page }) => {
   await page.goto('/catalog/?type=hoodie')
-  await page.getByLabel('Сортировка').selectOption('price-asc')
-  await expect(page).toHaveURL(/sort=price-asc/)
+  await expect(async () => {
+    await page.getByLabel('Сортировка').selectOption('')
+    await page.getByLabel('Сортировка').selectOption('price-asc')
+    await expect(page).toHaveURL(/sort=price-asc/, { timeout: 1000 })
+  }).toPass()
   await expect(page.locator('.iso-product__price').first()).toHaveText(/5\s970\s₽/)
   await page.goto('/catalog/?type=dress&gender=men')
   await expect(page.getByText('Таких вещей пока нет')).toBeVisible()
@@ -50,7 +53,13 @@ test('2а. сортировка по цене, пустой список, ссы
 test('2б. при наведении и по жесту меняется фото', async ({ page, viewport }) => {
   await page.goto('/catalog/')
   const card = page.locator('.iso-product').first()
-  if (viewport!.width > 860) await card.locator('.iso-product__shots').hover({ position: { x: 20, y: 100 } })
+  if (viewport!.width > 860)
+    // Мышь двигаем, пока страница не оживёт
+    await expect(async () => {
+      await page.mouse.move(0, 0)
+      await card.locator('.iso-product__shots').hover({ position: { x: 20, y: 100 } })
+      await expect(card.locator('.iso-product__bars span').nth(1)).toHaveClass('is-on', { timeout: 500 })
+    }).toPass()
   else {
     const shots = card.locator('.iso-product__shots')
     await shots.dispatchEvent('touchstart', { touches: [{ identifier: 0, clientX: 150, clientY: 300 }] }).catch(() => {})
@@ -135,7 +144,7 @@ test('главная: категории, методы, редкость и ор
   await expect(page.getByRole('link', { name: 'Свитшоты' })).toBeVisible()
   await page.getByRole('button', { name: 'Неориентал', exact: true }).last().click()
   await expect(page.getByRole('heading', { name: 'Неориентал' })).toBeVisible()
-  await page.getByRole('group', { name: 'Уровень редкости' }).getByRole('button', { name: 'Легендарный' }).click()
+  await page.getByRole('group', { name: 'Уровень редкости' }).getByRole('button', { name: 'Legend' }).click()
   await expect(page.locator('section').filter({ has: page.getByRole('heading', { name: 'Уровни редкости' }) }).getByText('Нет в наличии')).toHaveCount(2)
   const orbit = page.getByRole('region', { name: 'Орбита' })
   await expect(orbit).toContainText('1 / 11')

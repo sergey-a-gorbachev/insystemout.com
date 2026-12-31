@@ -1,10 +1,8 @@
+import dynamic from 'next/dynamic'
 import type { ComponentType } from 'react'
 import type { Block, BlockOf } from '@/api/types'
 import type { SiteCode } from '@/config/sites'
-import { WithdrawalForm } from '@/features/withdrawal/WithdrawalForm'
 import { Ask, Facts, Note, PageHead } from './codex/parts'
-import { Questions } from './codex/Questions'
-import { Topics } from './codex/Topics'
 import { About } from './home/About'
 import { BlogRow } from './home/BlogRow'
 import { Categories } from './home/Categories'
@@ -12,11 +10,16 @@ import { Hero } from './home/Hero'
 import { Methods } from './home/Methods'
 import { OrbitSection } from './home/OrbitSection'
 import { Rarity } from './home/Rarity'
-import { SizeChart } from './misc/SizeChart'
 import { Cut } from './product/Cut'
 import { Fabric, Summary, Temperature } from './product/details'
 import { Layers } from './product/Layers'
 import { Parts } from './product/Parts'
+
+/** Блоки справки не нужны на главной и у товара, поэтому их код грузится отдельно. HTML готов сразу. */
+const Questions = dynamic(() => import('./codex/Questions').then((m) => m.Questions))
+const Topics = dynamic(() => import('./codex/Topics').then((m) => m.Topics))
+const SizeChart = dynamic(() => import('./misc/SizeChart').then((m) => m.SizeChart))
+const WithdrawalForm = dynamic<BlockProps<'withdrawal'>>(() => import('@/features/withdrawal/WithdrawalForm').then((m) => m.WithdrawalForm))
 
 export type BlockProps<T extends Block['type']> = { block: BlockOf<T>; site: SiteCode }
 

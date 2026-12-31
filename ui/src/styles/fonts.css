@@ -1,10 +1,7 @@
-/* Шрифты лежат у нас, внешних запросов нет. Подмножества и начертания урезаны до нужных.
+/* Шрифты лежат у нас, внешних запросов нет. Начертания и знаки урезаны до нужных.
+   Кириллица, латиница и ₽ в одном файле: иначе браузер теряет кернинг на стыках и строки переносятся не так, как в макете.
    Fallback подогнан по ширине, чтобы текст не прыгал, пока шрифт грузится. */
-@font-face { font-family: 'Golos Text'; src: url('/fonts/golos-cyrillic.woff2') format('woff2'); font-weight: 400 600; font-display: swap; unicode-range: U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+2116; }
-@font-face { font-family: 'Golos Text'; src: url('/fonts/golos-latin.woff2') format('woff2'); font-weight: 400 600; font-display: swap; unicode-range: U+20-7E, U+A0-FF, U+152-153, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212; }
-@font-face { font-family: 'Golos Text'; src: url('/fonts/golos-ruble.woff2') format('woff2'); font-weight: 400 600; font-display: swap; unicode-range: U+20BD; }
-@font-face { font-family: Tektur; src: url('/fonts/tektur-cyrillic.woff2') format('woff2'); font-weight: 600 700; font-display: swap; unicode-range: U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+2116; }
-@font-face { font-family: Tektur; src: url('/fonts/tektur-latin.woff2') format('woff2'); font-weight: 600 700; font-display: swap; unicode-range: U+20-7E, U+A0-FF, U+152-153, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212; }
-@font-face { font-family: Tektur; src: url('/fonts/tektur-ruble.woff2') format('woff2'); font-weight: 600 700; font-display: swap; unicode-range: U+20BD; }
+@font-face { font-family: 'Golos Text'; src: url('/fonts/golos.woff2') format('woff2'); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: Tektur; src: url('/fonts/tektur.woff2') format('woff2'); font-weight: 600 700; font-display: swap; }
 @font-face { font-family: 'Golos Fallback'; src: local('Arial'); size-adjust: 109%; ascent-override: 90%; descent-override: 20%; line-gap-override: 0%; }
 @font-face { font-family: 'Tektur Fallback'; src: local('Arial Bold'), local('Arial'); size-adjust: 106%; ascent-override: 91%; descent-override: 23%; line-gap-override: 0%; }

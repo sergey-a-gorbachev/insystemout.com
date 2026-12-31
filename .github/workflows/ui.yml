@@ -1,7 +1,7 @@
 name: ui
 on:
   push:
-    branches: [main]
+    branches: [main, 'ui-*']
     paths: ['ui/**', '.github/workflows/ui.yml']
   pull_request:
     paths: ['ui/**', '.github/workflows/ui.yml']
@@ -26,6 +26,12 @@ jobs:
       - name: Контракт и openapi.json совпадают
         run: npm run contract && git diff --exit-code openapi.json
       - run: npm run build:demo
+      - name: Подготовить фото
+        run: |
+          PORT=3100 npm run start:demo &
+          sleep 5
+          npm run warm -- http://127.0.0.1:3100
+          fuser -k 3100/tcp 4000/tcp || true
       - run: npx playwright install --with-deps chromium
       - run: npm run e2e
       - run: npm run lighthouse
@@ -37,3 +43,38 @@ jobs:
             ui/playwright-report
             ui/test-results
             ui/.lighthouseci
+
+  browsers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [firefox, safari, iphone]
+    defaults:
+      run:
+        working-directory: ui
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: ui/package-lock.json
+      - run: npm ci
+      - run: npm run build:demo
+      - name: Подготовить фото
+        run: |
+          PORT=3100 npm run start:demo &
+          sleep 5
+          npm run warm -- http://127.0.0.1:3100
+          fuser -k 3100/tcp 4000/tcp || true
+      - run: npx playwright install --with-deps ${{ matrix.project == 'firefox' && 'firefox' || 'webkit' }}
+      - run: npx playwright test --project=${{ matrix.project }}
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: reports-${{ matrix.project }}
+          path: |
+            ui/playwright-report
+            ui/test-results

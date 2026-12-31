@@ -45,9 +45,13 @@ test.describe('первый визит', () => {
 
 test('справка: поиск, темы, ссылка на тему', async ({ page }) => {
   await page.goto('/service/codex/system/')
-  await page.getByLabel('Поиск по вопросам').fill('возвр')
+  // Первый ввод может прийти раньше, чем страница оживёт
+  await expect(async () => {
+    await page.getByLabel('Поиск по вопросам').fill('')
+    await page.getByLabel('Поиск по вопросам').fill('возвр')
+    await expect(page.getByRole('button', { name: 'Что такое InSystemOut?' })).toBeHidden({ timeout: 1000 })
+  }).toPass()
   await expect(page.getByRole('button', { name: 'Как быстро вернутся деньги?' })).toBeVisible()
-  await expect(page.getByRole('button', { name: 'Что такое InSystemOut?' })).toBeHidden()
   await page.getByLabel('Поиск по вопросам').fill('ъъъ')
   await page.getByRole('button', { name: 'Показать всё' }).click()
   await page.getByRole('button', { name: 'Что такое InSystemOut?' }).click()

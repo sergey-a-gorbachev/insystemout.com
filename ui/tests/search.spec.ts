@@ -38,7 +38,8 @@ test('товар: цена и наличие в HTML и в разметке со
   await expect(page.getByText('Main fabric and panels: 100% polyester.')).toBeVisible()
   const [product, crumbs] = JSON.parse((await page.locator('script[type="application/ld+json"]').first().textContent())!)
   expect(product).toMatchObject({ '@type': 'Product', offers: { price: 445.9, priceCurrency: 'USD', availability: 'https://schema.org/PreOrder' } })
-  expect(crumbs.itemListElement).toHaveLength(4)
+  // Разметка повторяет видимые крошки: Home, Catalog, Nereus 1.0
+  expect(crumbs.itemListElement).toHaveLength(3)
 })
 
 test('фильтры, корзина и кабинет закрыты от поиска', async ({ request }) => {
@@ -63,4 +64,12 @@ test('категории текущего сайта сохранили адре
 
 test('несуществующая страница отвечает 404', async ({ request }) => {
   for (const href of ['/nope/', '/en/a/b/c/', '/catalog/cyberflex/killar/nope/', '/catalog/neoriental/killar/killar_1_0_black/', '/home/']) expect((await request.get(href)).status(), href).toBe(404)
+})
+
+test('шрифты кешируются надолго, фото товара отдаются в современном формате', async ({ request }) => {
+  const font = await request.get('/fonts/golos.woff2')
+  expect(font.headers()['cache-control']).toBe('public, max-age=31536000, immutable')
+  const html = await (await request.get('/')).text()
+  const photo = html.match(/\/_next\/image\/?\?url=[^"\s,]+/)![0].replaceAll('&amp;', '&')
+  expect((await request.get(photo, { headers: { accept: 'image/avif,image/webp' } })).headers()['content-type']).toBe('image/avif')
 })

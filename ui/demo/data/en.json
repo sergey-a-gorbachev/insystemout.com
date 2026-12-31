@@ -22,8 +22,8 @@
     "href": "/en/blog/"
    },
    {
-    "label": "Size chart",
-    "href": "/en/sizes/"
+    "label": "Mission",
+    "href": "/en/service/codex/system/#mission"
    }
   ],
   "account": [
@@ -56,6 +56,10 @@
       {
        "label": "Account and feedback",
        "href": "/en/service/codex/system/#account"
+      },
+      {
+       "label": "Mission",
+       "href": "/en/service/codex/system/#mission"
       }
      ]
     },
@@ -1471,16 +1475,14 @@
         "title": "Hips",
         "text": "The widest part, tape parallel to the floor."
        }
-      ]
-     }
-    },
-    {
-     "type": "note",
-     "title": "Not sure?",
-     "text": "Write to us, we will help you choose",
-     "action": {
-      "label": "Write to us",
-      "href": "/en/personal/appeals/"
+      ],
+      "help": {
+       "text": "Not sure?",
+       "link": {
+        "label": "Write to us, we will help you choose",
+        "href": "/en/personal/appeals/"
+       }
+      }
      }
     }
    ]
@@ -1494,32 +1496,6 @@
     "index": true
    },
    "blocks": [
-    {
-     "type": "pageHead",
-     "title": "FAQ",
-     "nav": [
-      {
-       "label": "FAQ",
-       "href": "/en/service/codex/system/",
-       "current": true
-      },
-      {
-       "label": "Orders",
-       "href": "/en/service/codex/order/",
-       "current": false
-      },
-      {
-       "label": "Contact",
-       "href": "/en/service/codex/connection/",
-       "current": false
-      },
-      {
-       "label": "Company",
-       "href": "/en/service/codex/politics/",
-       "current": false
-      }
-     ]
-    },
     {
      "type": "questions",
      "search": {
@@ -1893,15 +1869,40 @@
         }
        ]
       }
-     ]
-    },
-    {
-     "type": "note",
-     "title": "Mission",
-     "text": "Log in to read this section.",
-     "action": {
-      "label": "Log in",
-      "href": "/en/personal/"
+     ],
+     "head": {
+      "title": "FAQ",
+      "nav": [
+       {
+        "label": "FAQ",
+        "href": "/en/service/codex/system/",
+        "current": true
+       },
+       {
+        "label": "Orders",
+        "href": "/en/service/codex/order/",
+        "current": false
+       },
+       {
+        "label": "Contact",
+        "href": "/en/service/codex/connection/",
+        "current": false
+       },
+       {
+        "label": "Company",
+        "href": "/en/service/codex/politics/",
+        "current": false
+       }
+      ]
+     },
+     "note": {
+      "code": "mission",
+      "title": "Mission",
+      "text": "Log in to read this section.",
+      "action": {
+       "label": "Log in",
+       "href": "/en/personal/"
+      }
      }
     },
     {
@@ -2502,9 +2503,14 @@
       },
       {
        "name": "Follow us",
-       "value": "Instagram",
-       "text": "in.system.out",
-       "href": "https://www.instagram.com/in.system.out"
+       "value": "",
+       "text": "",
+       "links": [
+        {
+         "label": "Instagram",
+         "href": "https://www.instagram.com/in.system.out"
+        }
+       ]
       }
      ]
     },
@@ -2794,7 +2800,8 @@
         }
        ]
       }
-     ]
+     ],
+     "dense": true
     }
    ]
   },
@@ -3173,7 +3180,12 @@
       ]
      }
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-02",
+    "more": [
+     "modulnyy-garderob-base-rare-epic-techwear",
+     "membrannaya-tkan",
+     "total-black-bez-skuki"
+    ]
    },
    {
     "href": "/en/blog/kategoriya-2/kiberpank-estetika-i-populyarnost/",
@@ -3574,7 +3586,8 @@
     "failed": [
      "You can also pay later in your account, under “Orders”.",
      "If it fails again, write to us with the order number."
-    ]
+    ],
+    "first": "{x} is in stock and ships first."
    },
    "withdraw": "Withdraw from contract"
   },
@@ -3627,8 +3640,12 @@
    "level": "2",
    "exp": 660,
    "next": 1000,
-   "text": "You earn EXP with every purchase. It raises your access level.",
-   "demo": true
+   "demo": true,
+   "active": {
+    "none": "None yet",
+    "waiting": "One is awaiting payment",
+    "moving": "On the way"
+   }
   },
   "errors": {
    "required": "Please fill in this field",
@@ -3645,6 +3662,7 @@
    "consent": "We need your consent",
    "down": "The service is temporarily unavailable. Please try again later.",
    "notFound": "Nothing found"
-  }
+  },
+  "paymentNote": "Payment is handled by Stripe. Your card details never reach our site."
  }
 }

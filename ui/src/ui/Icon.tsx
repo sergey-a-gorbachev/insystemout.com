@@ -37,7 +37,7 @@ const care = {
 /** Крупный знак ухода 56 px */
 export function CareIcon({ name }: { name: keyof typeof care }) {
   return (
-    <svg aria-hidden="true" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="var(--lime)" strokeWidth="2.6">
+    <svg aria-hidden="true" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="var(--lime)" strokeWidth="3">
       {care[name].map((d) => (
         <path key={d} d={d} />
       ))}

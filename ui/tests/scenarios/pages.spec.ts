@@ -1,0 +1,97 @@
+import { addToCart, expect, fillCheckout, login, person, products, test } from '../helpers'
+
+test('мои данные: сохранить, увидеть после перезагрузки, новый пароль', async ({ page }) => {
+  await login(page)
+  await page.getByRole('link', { name: 'Мои данные' }).click()
+  await expect(page.getByLabel('Электронная почта')).toHaveValue('ivan@example.com')
+  await page.getByLabel('Имя и фамилия').fill('Иван Петров')
+  await page.getByLabel('Электронная почта').fill('нет почты')
+  await page.getByRole('button', { name: 'Сохранить' }).click()
+  await expect(page.getByText('Проверьте адрес почты')).toBeVisible()
+  await page.getByLabel('Электронная почта').fill('petrov@example.com')
+  await page.getByLabel('Присылайте новости о дропах').check()
+  await page.getByRole('button', { name: 'Сохранить' }).click()
+  await expect(page.getByText('Сохранили')).toBeVisible()
+  await page.reload()
+  await expect(page.getByLabel('Имя и фамилия')).toHaveValue('Иван Петров')
+  await expect(page.getByLabel('Электронная почта')).toHaveValue('petrov@example.com')
+  await expect(page.getByLabel('Присылайте новости о дропах')).toBeChecked()
+  await page.getByRole('button', { name: 'Сменить пароль' }).click()
+  await expect(page.getByText('письмо со ссылкой уже в пути')).toBeVisible()
+})
+
+test('кабинет: уровень, активные заказы, раскрытый заказ', async ({ page }) => {
+  await login(page)
+  await expect(page.getByText('340 EXP')).toBeVisible()
+  await expect(page.getByText('Один ждёт оплаты')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Оплатить' })).toBeVisible()
+  await page.getByRole('button', { name: /1048/ }).click()
+  await expect(page.getByRole('link', { name: 'Отследить посылку' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Оплатить' })).toHaveCount(0)
+  await page.getByRole('link', { name: 'Вопрос по заказу' }).click()
+  await expect(page.getByLabel('Номер заказа, если есть')).toHaveValue('1048')
+})
+
+test('поиск по вопросам: находит, сбрасывается, «Миссия» открывается из меню', async ({ page }) => {
+  await page.goto('/service/codex/system/')
+  const search = page.getByLabel('Поиск по вопросам')
+  // Первый ввод может прийти раньше, чем страница оживёт
+  await expect(async () => {
+    await search.fill('')
+    await search.fill('возврат')
+    expect(await page.locator('.iso-acc:visible').count()).toBeLessThan(21)
+  }).toPass()
+  await expect(page.locator('.iso-acc:visible').first()).toBeVisible()
+  await search.fill('ъъъ')
+  await expect(page.getByText('По этому запросу ничего нет')).toBeVisible()
+  await page.getByRole('button', { name: /^Показать/ }).click()
+  await expect(search).toHaveValue('')
+  await expect(page.locator('.iso-acc:visible')).toHaveCount(21)
+  await page.goto('/')
+  await page.locator('footer').getByRole('link', { name: 'Миссия' }).click()
+  await expect(page).toHaveURL(/system\/#mission$/)
+  await expect(page.locator('#mission')).toBeInViewport()
+})
+
+test('блог: сначала 11 статей, потом все, рубрика — своя страница', async ({ page }) => {
+  await page.goto('/blog/')
+  const cards = page.locator('main .iso-article:visible')
+  await expect(cards).toHaveCount(11)
+  await page.getByRole('button', { name: 'Показать остальные: 7' }).click()
+  await expect(cards).toHaveCount(18)
+  await page.getByRole('link', { name: /Материалы/ }).first().click()
+  await expect(page).toHaveURL(/\/blog\/kategoriya-1\/$/)
+  await expect(cards).toHaveCount(7)
+})
+
+test('корзина из двух вещей: пояснение о двух отправках, звонок и комментарий в заказе', async ({ page }) => {
+  await addToCart(page, products.nereus)
+  await addToCart(page)
+  await page.goto('/cart/')
+  await expect(page.getByText('Предзаказ отправим отдельно')).toBeVisible()
+  await page.goto('/cart/order/')
+  await fillCheckout(page, { ...person, 'Что нам важно знать, если есть': 'Подъезд 2' })
+  await expect(page.getByLabel('Позвоните мне, чтобы подтвердить заказ')).toBeChecked()
+  const [request] = await Promise.all([page.waitForRequest((r) => r.url().includes('/orders') && r.method() === 'POST'), page.getByRole('button', { name: 'Заказать и оплатить' }).click()])
+  expect(request.postDataJSON()).toMatchObject({ comment: 'Подъезд 2', call: true })
+  await page.getByRole('button', { name: 'Оплатить' }).click()
+  await expect(page.getByText('Киллар 1.0 уже на складе, отправим его первым.')).toBeVisible()
+  await expect(page.getByText('Нереус 1.0 по предзаказу отправим отдельно')).toBeVisible()
+})
+
+test('размеры: таблица меняется, помощь ведёт в обращения', async ({ page }) => {
+  await page.goto('/sizes/')
+  await page.getByRole('button', { name: 'Женская' }).click()
+  await expect(page.getByRole('region', { name: /Женская/ })).toBeVisible()
+  await expect(page.getByRole('region', { name: /Мужская/ })).toBeHidden()
+  await expect(page.getByRole('link', { name: 'Напишите нам, поможем подобрать' })).toHaveAttribute('href', '/personal/appeals/')
+})
+
+test('статья: содержание ведёт к разделу, внизу другие статьи', async ({ page }) => {
+  await page.goto('/blog/kategoriya-2/printsip-mnogosloynosti-v-odezhde-ecwcs/')
+  const link = page.getByRole('navigation', { name: 'Содержание' }).getByRole('link').nth(2)
+  const id = (await link.getAttribute('href'))!
+  await link.click()
+  await expect(page.locator(id)).toBeInViewport()
+  await expect(page.locator('.iso-article-grid .iso-article')).toHaveCount(3)
+})

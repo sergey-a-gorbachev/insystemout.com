@@ -75,7 +75,7 @@ export function WithdrawalForm({ block }: { block: BlockOf<'withdrawal'> }) {
           <h2 className="iso-h3" style={{ marginBottom: 'var(--space-6)' }}>
             {block.next.title}
           </h2>
-          <div className="iso-body-l" style={{ display: 'grid', gap: 'var(--space-5)' }}>
+          <div className="iso-body-l" style={{ display: 'grid', gap: 'var(--space-5)', paddingBottom: 'var(--space-5)' }}>
             {block.next.items.map((x, i) => (
               <Item key={x} marker="number" number={i + 1} slate>
                 {x}

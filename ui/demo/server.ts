@@ -49,6 +49,7 @@ const handlers: Record<Route, (c: Context) => unknown> = {
   'GET /orders': (c) => (shop.requireUser(c.session, c.site), c.session.orders.map((o) => shop.orderView(o, c.site))),
   'GET /orders/{id}': (c) => shop.orderView(shop.findOrder(c.session, c.site, c.id), c.site),
   'GET /account': (c) => shop.account(c.session, c.site),
+  'PATCH /account': (c) => shop.saveProfile(c.session, c.site, parse(contract.Profile, c)),
   'GET /appeals': (c) => (shop.requireUser(c.session, c.site), shop.appeals(c.session, c.site)),
   'POST /appeals': (c) => (shop.requireUser(c.session, c.site), shop.addAppeal(c.session, c.site, parse(contract.AppealCreate, c))),
   'POST /auth/login': (c) => {
@@ -56,8 +57,9 @@ const handlers: Record<Route, (c: Context) => unknown> = {
     return shop.login(c.session, c.site, email, password)
   },
   'POST /auth/register': (c) => {
-    const { name, email } = parse(contract.Register, c)
+    const { name, email, news } = parse(contract.Register, c)
     c.session.user = { name, email }
+    c.session.profile = { news }
     return shop.me(c.session)
   },
   'POST /auth/reset': (c) => (parse(contract.Reset, c), { ok: true }),

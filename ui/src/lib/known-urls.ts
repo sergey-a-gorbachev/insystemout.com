@@ -1,7 +1,7 @@
 import { path, siteCodes, type SiteCode } from '@/config/sites'
 
 /** Страницы, которые есть в каждой версии и не приходят из API */
-const SERVICE = ['/cart/', '/cart/order/', '/cart/done/', '/personal/', '/personal/orders/', '/personal/appeals/', '/ui/']
+const SERVICE = ['/cart/', '/cart/order/', '/cart/done/', '/personal/', '/personal/orders/', '/personal/appeals/', '/personal/profile/', '/ui/']
 const service = new Set(siteCodes.flatMap((site) => SERVICE.map((to) => path(site, to))))
 
 const REFRESH = 60_000

@@ -127,7 +127,7 @@ export function CatalogView({ data, filters }: { data: Catalog; filters: Filters
             <details key={facet.title} className="iso-acc" open>
               <summary className={s.facet}>
                 <h2 className="iso-label">{facet.title}</h2>
-                <Icon name="down" size={18} />
+                <Icon name="up" size={18} />
               </summary>
               <div className={s.opts}>
                 {facet.values.map((v) => {
