@@ -55,12 +55,12 @@ export function OrderResult() {
       <Section tone={tones[order.payment]} small>
         <div className={s.top}>
           <div>
-            <p className="iso-lead" style={{ marginBottom: 'var(--space-3)' }}>
+            <p className={`${s.number} iso-lead`}>
               {d.order} {order.id}
             </p>
             <h1 className="iso-h1">{title}</h1>
           </div>
-          <p className="iso-lead" style={{ maxWidth: '44ch' }}>
+          <p className={`${s.result__lead} iso-lead`}>
             {lead}
           </p>
         </div>
@@ -72,24 +72,24 @@ export function OrderResult() {
       </Section>
       <div className="iso-duo">
         <div>
-          <h2 className="iso-h3" style={{ marginBottom: 'var(--space-6)' }}>
+          <h2 className={`${s.next} iso-h3`}>
             {d.next}
           </h2>
           <Steps steps={order.steps} />
-          <div className="iso-body-l" style={{ display: 'grid', gap: 'var(--space-3)', margin: 'var(--space-8) 0 var(--space-3)' }}>
+          <div className={`${s.tips} iso-body-l`}>
             {order.tips.map((x) => (
               <Item key={x}>{x}</Item>
             ))}
           </div>
         </div>
         <aside className="iso-panel" aria-label={d.your}>
-          <h2 className="iso-h3" style={{ marginBottom: 'var(--space-4)' }}>
+          <h2 className={`${s.order} iso-h3`}>
             {d.your}
           </h2>
           {order.items.map((x) => (
             <SmallLine key={x.id} image={x.image} name={x.name} text={[x.version, x.size].filter((v) => v !== 'ONE').join(', ')} price={money(x.sum)} />
           ))}
-          <div style={{ marginTop: 'var(--space-5)' }}>
+          <div className={s.sum}>
             <SumList rows={[{ label: t.cart.delivery, value: money(order.delivery.price) }]} total={{ label: t.cart.total, value: money(order.total) }} />
           </div>
         </aside>

@@ -1,0 +1,21 @@
+:global(.iso-page) .intro {
+  max-width: 44ch;
+}
+:global(.iso-page) .title {
+  margin-bottom: var(--space-6);
+}
+:global(.iso-page) .data {
+  clip-path: none;
+}
+:global(.iso-page) .actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-8);
+  margin-top: var(--space-8);
+}
+:global(.iso-page) .next {
+  display: grid;
+  gap: var(--space-5);
+  padding-bottom: var(--space-5);
+}

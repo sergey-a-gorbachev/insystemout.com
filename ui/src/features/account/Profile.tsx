@@ -46,7 +46,7 @@ function ProfileForm({ user, onSaved }: { user: Account['user']; onSaved: (next:
   return (
     <>
       {failure && <Alert tone="error">{failure}</Alert>}
-      {message && <Alert tone="ok" style={{ marginBottom: 'var(--space-6)' }}>{message}</Alert>}
+      {message && <Alert tone="ok" className={s.message}>{message}</Alert>}
       <form ref={ref} className="iso-form" noValidate onSubmit={submit([{ name: 'nick' }, { name: 'email', email: true }], save)}>
         <TextField label={a.name} width="half" autoComplete="name" {...field('name')} />
         <TextField label={a.nick} width="half" autoComplete="nickname" {...field('nick')} />
@@ -58,7 +58,7 @@ function ProfileForm({ user, onSaved }: { user: Account['user']; onSaved: (next:
             {a.news}
           </Check>
         </div>
-        <div className={s.acts} style={{ margin: 0 }}>
+        <div className={`${s.acts} ${s['acts--form']}`}>
           <Button type="submit" busy={busy}>
             {a.save}
           </Button>

@@ -10,7 +10,7 @@ export function Check({ error, children, ...input }: ComponentProps<'input'> & {
         <span>{children}</span>
       </label>
       {error && (
-        <p className="iso-small" role="alert" style={{ color: 'var(--error)' }}>
+        <p className="iso-small iso-check__error" role="alert">
           {error}
         </p>
       )}

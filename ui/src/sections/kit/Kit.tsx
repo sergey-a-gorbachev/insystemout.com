@@ -101,7 +101,7 @@ export function Kit() {
         ))}
       </Sample>
       <Sample name="Field, Check, Pick">
-        <form className="iso-form" style={{ flex: '1 1 100%', maxWidth: 720 }}>
+        <form className={`${s.form} iso-form`}>
           <TextField label="Имя и фамилия" name="kit-name" />
           <TextField label="Электронная почта" name="kit-email" width="half" error="Проверьте адрес почты" defaultValue="name@mail" />
           <TextField label="Телефон" name="kit-phone" width="half" note="Нужен курьерской службе" />
@@ -118,7 +118,7 @@ export function Kit() {
         </form>
       </Sample>
       <Sample name="Accordion, Item">
-        <div style={{ flex: 1 }}>
+        <div className={s.grow}>
           <Accordion title="Что такое InSystemOut?" open={open} onToggle={() => setOpen(!open)}>
             <Item marker="none">Российский бренд технологичной одежды.</Item>
           </Accordion>
@@ -129,7 +129,7 @@ export function Kit() {
         </div>
       </Sample>
       <Sample name="Thermo, Bar" tone="steel">
-        <div style={{ flex: '1 1 100%' }}>
+        <div className={s.full}>
           <Thermo from={5} to={18} label="От +5 до +18" />
           <Bar from={10} to={33} />
         </div>
@@ -141,7 +141,7 @@ export function Kit() {
         <InfoCard name="Поддержка" value="insystemout@yandex.ru" href="mailto:insystemout@yandex.ru" />
       </Sample>
       <Sample name="Spec" tone="deep">
-        <div style={{ flex: '0 1 480px' }}>
+        <div className={s.spec}>
           <SpecList items={[{ name: 'Метод', value: 'Киберфлекс' }, { name: 'Уровень', value: 'Эпический' }]} />
         </div>
       </Sample>
@@ -165,13 +165,13 @@ export function Kit() {
       </Sample>
       <Sample name="Qty, SmallLine, SumList">
         <Qty value={qty} max={9} labels={{ group: 'Количество', less: 'Меньше', more: 'Больше' }} onChange={setQty} />
-        <aside className="iso-panel" style={{ flex: '0 1 440px' }}>
+        <aside className={`${s.panel} iso-panel`}>
           <SmallLine image={photo(1)} name="Нереус 1.0" text="Чёрный, M" price="37 490 ₽" />
           <SumList rows={[{ label: 'Доставка', value: '300 ₽' }]} total={{ label: 'Итого', value: '37 790 ₽' }} />
         </aside>
       </Sample>
       <Sample name="Alert, Status, Steps">
-        <div style={{ flex: '1 1 100%', display: 'grid', gap: 12 }}>
+        <div className={`${s.full} ${s.stack}`}>
           <Alert>Киллар 1.0 убрали из корзины</Alert>
           <Alert tone="ok">Обращение отправлено</Alert>
           <Alert tone="error">Заполните отмеченные поля</Alert>
@@ -182,14 +182,14 @@ export function Kit() {
         <Status label="Получен" tone="plain" />
       </Sample>
       <Sample name="Table, Dialog">
-        <div style={{ flex: '1 1 100%' }}>
+        <div className={s.full}>
           <Table label="Размеры" columns={['Размер', 'Грудь', 'Талия']} rows={[['S', '93', '79'], ['M', '99', '85']]} />
         </div>
         <Button size="m" onClick={() => setDialog(true)}>
           Открыть окно
         </Button>
         <Dialog title="Персональный заказ" open={dialog} onClose={() => setDialog(false)}>
-          <p style={{ margin: '16px 0 24px' }}>Вещь сошьём под вас.</p>
+          <p className={s.text}>Вещь сошьём под вас.</p>
           <Button size="m" onClick={() => setDialog(false)}>
             Закрыть
           </Button>

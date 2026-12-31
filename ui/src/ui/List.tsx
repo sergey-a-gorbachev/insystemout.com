@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { cx } from './cx'
 
 /** Пункт списка: точка, номер или простой абзац */
 export function Item({ marker = 'dot', number, title, children, slate }: { marker?: 'dot' | 'number' | 'none'; number?: number; title?: string; children: ReactNode; slate?: boolean }) {
@@ -6,7 +7,7 @@ export function Item({ marker = 'dot', number, title, children, slate }: { marke
     <div className="iso-item">
       {marker === 'dot' && <span className="iso-item__dot" aria-hidden="true" />}
       {marker === 'number' && (
-        <span className="iso-item__n" aria-hidden="true" style={slate ? { background: 'var(--slate)' } : undefined}>
+        <span className={cx('iso-item__n', slate && 'iso-item__n--slate')} aria-hidden="true">
           {number}
         </span>
       )}

@@ -5,6 +5,7 @@ import { useSite } from '@/i18n/SiteProvider'
 import { tile } from '@/lib/product'
 import { Photo } from '@/ui/Photo'
 import { ProductCard } from '@/ui/ProductCard'
+import s from './catalog.module.css'
 
 const SIZES = '(max-width: 640px) 46vw, (max-width: 1000px) 31vw, 300px'
 
@@ -52,7 +53,7 @@ export function Tile({ product, first }: { product: Product; first?: boolean }) 
         }}
       >
         {images.map((image, i) => (
-          <Photo key={image.src} image={image} sizes={SIZES} first={first && i === 0} style={{ opacity: i === shown ? 1 : 0 }} />
+          <Photo key={image.src} image={image} sizes={SIZES} first={first && i === 0} className={i === shown ? undefined : s.off} />
         ))}
         {n > 1 && (
           <span className="iso-product__bars" aria-hidden="true">

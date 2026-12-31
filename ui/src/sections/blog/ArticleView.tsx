@@ -82,7 +82,7 @@ export function ArticleView({ article, site }: { article: Article; site: SiteCod
     <>
       <div className={cx(s.ah, 'iso-on-dark')}>
         <div className={s.ah__text}>
-          <nav className="iso-subnav" aria-label={t.category} style={{ margin: 0, color: 'var(--lime)' }}>
+          <nav className={cx(s.ah__nav, 'iso-subnav')} aria-label={t.category}>
             {article.nav.map((link) => (
               <SmartLink key={link.href} href={link.href}>
                 {link.label}
@@ -90,16 +90,16 @@ export function ArticleView({ article, site }: { article: Article; site: SiteCod
             ))}
           </nav>
           <h1 className="iso-h1">{article.title}</h1>
-          <p className="iso-lead iso-muted" style={{ marginTop: 'var(--space-6)', maxWidth: '42ch' }}>
+          <p className={cx(s.ah__lead, 'iso-lead iso-muted')}>
             {article.lead}
           </p>
           {article.date && (
-            <time className="iso-muted" dateTime={article.date} style={{ marginTop: 'var(--space-5)' }}>
+            <time className={cx(s.ah__date, 'iso-muted')} dateTime={article.date}>
               {formatDate(site, article.date)}
             </time>
           )}
         </div>
-        <Photo image={article.image} sizes="(max-width: 1000px) 100vw, 46vw" style={{ objectPosition: article.focus }} first />
+        <Photo image={article.image} sizes="(max-width: 1000px) 100vw, 46vw" focus={article.focus} first />
       </div>
       {article.sections.length > 0 && (
         <article className={cx('iso-split', s.article)}>

@@ -66,3 +66,35 @@
   align-content: start;
   padding: var(--section) var(--gutter);
 }
+:global(.iso-page) .problem {
+  margin-bottom: var(--space-8);
+}
+:global(.iso-page) .after {
+  margin-top: var(--space-4);
+}
+:global(.iso-page) .ways {
+  margin-top: var(--space-6);
+}
+:global(.iso-page) .order {
+  margin-bottom: var(--space-4);
+}
+:global(.iso-page) .sum {
+  margin-top: var(--space-5);
+}
+:global(.iso-page) .sum--button {
+  margin-bottom: var(--space-6);
+}
+:global(.iso-page) .number {
+  margin-bottom: var(--space-3);
+}
+:global(.iso-page) .result__lead {
+  max-width: 44ch;
+}
+:global(.iso-page) .next {
+  margin-bottom: var(--space-6);
+}
+:global(.iso-page) .tips {
+  display: grid;
+  gap: var(--space-3);
+  margin: var(--space-8) 0 var(--space-3);
+}

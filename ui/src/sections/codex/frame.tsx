@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { ButtonLink } from '@/ui/Button'
 import { Section } from '@/ui/Section'
 import { SmartLink } from '@/ui/SmartLink'
+import s from './codex.module.css'
 
 type NavLink = { label: string; href: string; current: boolean }
 
@@ -29,7 +30,7 @@ export function NoteBody({ title, text, action }: { title: string; text: string;
     <>
       <div>
         <h2 className="iso-title">{title}</h2>
-        <p style={{ marginTop: 'var(--space-1)' }}>{text}</p>
+        <p className={s.note__text}>{text}</p>
       </div>
       <ButtonLink size="m" href={action.href}>
         {action.label}

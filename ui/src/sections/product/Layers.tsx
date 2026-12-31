@@ -18,12 +18,12 @@ export function Layers({ block }: BlockProps<'layers'>) {
           <h2 className="iso-h2">{block.title}</h2>
           <div className="iso-stack" role="group" aria-label={t.product.layers}>
             {block.items.map((item, i) => (
-              <button key={item.name} type="button" className="iso-option" aria-pressed={i === current} onClick={() => setCurrent(i)} style={{ flexWrap: 'wrap', justifyContent: 'space-between', gap: 'var(--space-1) var(--space-6)' }}>
-                <span style={{ flex: '1 1 300px' }}>
-                  <span className="iso-title" style={{ display: 'block' }}>
+              <button key={item.name} type="button" className={`${s.layer} iso-option`} aria-pressed={i === current} onClick={() => setCurrent(i)}>
+                <span className={s.layer__text}>
+                  <span className={`${s.option__name} iso-title`}>
                     {item.name}
                   </span>
-                  <span style={{ display: 'block', marginTop: 'var(--space-1)' }}>{item.text}</span>
+                  <span className={s.option__text}>{item.text}</span>
                 </span>
                 <span className="iso-title iso-nowrap">{item.value}</span>
               </button>

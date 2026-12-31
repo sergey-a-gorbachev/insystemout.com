@@ -158,6 +158,8 @@
 }
 :global(.iso-page) .pin {
   position: absolute;
+  left: calc(var(--x) * 1%);
+  top: calc(var(--y) * 1%);
   display: grid;
   place-items: center;
   width: 48px;
@@ -307,10 +309,49 @@
 }
 :global(.iso-page) .slab {
   --size-gap: var(--space-2);
+  --lead: 46ch;
 }
 :global(.iso-page) .swatch img {
   width: 44px;
   height: 44px;
   object-fit: cover;
   object-position: 100% 0;
+}
+:global(.iso-page) .slit .slit__photo {
+  opacity: 0;
+  transition: opacity .3s;
+}
+:global(.iso-page) .slit .slit__photo--on {
+  opacity: 1;
+}
+:global(.iso-page) .cut__lead {
+  max-width: 46ch;
+}
+:global(.iso-page) .lead {
+  max-width: var(--lead, 48ch);
+}
+:global(.iso-page) .temp__text {
+  max-width: 30ch;
+}
+:global(.iso-page) .mats .layer {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-6);
+}
+:global(.iso-page) .layer__text {
+  flex: 1 1 300px;
+}
+:global(.iso-page) .option__name {
+  display: block;
+}
+:global(.iso-page) .option__text:not([hidden]) {
+  display: block;
+  max-width: 52ch;
+  margin-top: var(--space-1);
+}
+:global(.iso-page) .mats .option__text {
+  max-width: none;
+}
+:global(.iso-page) .parts {
+  margin-top: var(--space-8);
 }

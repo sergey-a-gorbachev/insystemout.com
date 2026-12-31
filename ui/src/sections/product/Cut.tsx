@@ -1,6 +1,7 @@
 'use client'
 import { useState } from 'react'
 import { useSite } from '@/i18n/SiteProvider'
+import { cx } from '@/ui/cx'
 import { Photo } from '@/ui/Photo'
 import { Section } from '@/ui/Section'
 import { Tab } from '@/ui/Tab'
@@ -16,13 +17,13 @@ export function Cut({ block }: BlockProps<'cut'>) {
       <div className={s.cut}>
         <div className={s.slit}>
           {block.states.map((state, i) => (
-            <Photo key={state.label} image={i === current ? state.image : { ...state.image, alt: '' }} sizes="(max-width: 860px) 90vw, 40vw" style={{ opacity: i === current ? 1 : 0, transition: 'opacity .3s' }} />
+            <Photo key={state.label} image={i === current ? state.image : { ...state.image, alt: '' }} sizes="(max-width: 860px) 90vw, 40vw" className={cx(s.slit__photo, i === current && s['slit__photo--on'])} />
           ))}
         </div>
         <div className={s.cut__text}>
           <div className={s.cut__head}>
             <h2 className="iso-h2">{block.title}</h2>
-            <p className="iso-body-l" style={{ maxWidth: '46ch' }}>
+            <p className={cx(s.cut__lead, 'iso-body-l')}>
               {block.text}
             </p>
             <div className={s.cut__tabs} role="group" aria-label={t.product.details}>

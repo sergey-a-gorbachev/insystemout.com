@@ -5,5 +5,5 @@ export const rareNames: Record<RareLevel, string> = { base: 'Base', rare: 'Rare'
 
 /** Метка редкости. Цвет подсказывает, название уровня всегда написано рядом. */
 export function Rare({ level }: { level: RareLevel }) {
-  return <span className="iso-rare" aria-hidden="true" style={{ background: `var(--rare-${level})` }} />
+  return <span className={`iso-rare iso-rare--${level}`} aria-hidden="true" />
 }

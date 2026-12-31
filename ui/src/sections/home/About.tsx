@@ -6,7 +6,7 @@ import s from './home.module.css'
 export function About({ block }: BlockProps<'about'>) {
   return (
     <Section tone="lime">
-      <h2 className="iso-h1" style={{ maxWidth: '14ch' }}>
+      <h2 className={`${s.about__title} iso-h1`}>
         {block.title}
       </h2>
       <div className={s.about}>

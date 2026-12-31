@@ -24,7 +24,7 @@ export function BlogView({ data }: { data: Blog }) {
       <Section tone="steel" small>
         <div className="iso-head">
           <h1 className="iso-display">{data.title}</h1>
-          <p className="iso-lead" style={{ maxWidth: '34ch' }}>
+          <p className={`${s.intro} iso-lead`}>
             {data.lead}
           </p>
         </div>
@@ -45,9 +45,9 @@ export function BlogView({ data }: { data: Blog }) {
           ))}
         </div>
         {rest.length > hiddenFrom && (
-          <Button onClick={() => setAll(true)} style={{ display: 'flex', margin: 'var(--space-8) auto 0' }}>
-            {fill(t.blog.more, { n: rest.length - hiddenFrom })}
-          </Button>
+          <div className={s.more}>
+            <Button onClick={() => setAll(true)}>{fill(t.blog.more, { n: rest.length - hiddenFrom })}</Button>
+          </div>
         )}
       </div>
     </>

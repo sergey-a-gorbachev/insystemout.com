@@ -1,0 +1,12 @@
+/* Дополнения к дизайн-системе: варианты, которые в макетах были записаны прямо в разметке */
+.iso-page .iso-focus{object-position:var(--at)}
+.iso-article--span-2{grid-column:span 2} .iso-article--span-3{grid-column:span 3}
+.iso-item__n--slate{background:var(--slate)}
+.iso-rare--base{background:var(--rare-base)} .iso-rare--rare{background:var(--rare-rare)} .iso-rare--epic{background:var(--rare-epic)} .iso-rare--collab{background:var(--rare-collab)} .iso-rare--legend{background:var(--rare-legend)}
+.iso-thermo__fill,.iso-scale__fill{left:calc(var(--from)*1%);width:calc((var(--to) - var(--from))*1%)}
+.iso-thermo__marks .is-from{left:calc(var(--from)*1%)} .iso-thermo__marks .is-to{left:calc(var(--to)*1%)}
+.iso-meter>span{width:calc(var(--part)*1%)}
+.iso-gallery__track{transform:translateX(calc(var(--index)*-100%))}
+.iso-info__links{display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-5)}
+.iso-info__note{display:block}
+.iso-check__error{color:var(--error)}

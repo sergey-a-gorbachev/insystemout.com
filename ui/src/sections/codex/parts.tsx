@@ -11,7 +11,7 @@ export function PageHead({ block, site }: BlockProps<'pageHead'>) {
   return (
     <CodexHead {...block} label={dictionaries[site].codex.nav}>
       {block.text && (
-        <p className="iso-lead" style={{ maxWidth: '34ch' }}>
+        <p className={cx(s.intro, 'iso-lead')}>
           {block.text}
         </p>
       )}
@@ -48,7 +48,7 @@ export function Ask({ block }: BlockProps<'ask'>) {
       <div className={s.cards}>
         {block.items.map((x) => (
           <SmartLink key={x.href} className="iso-info" href={x.href}>
-            <span className="iso-subtitle" style={{ display: 'block' }}>
+            <span className={cx(s.card__name, 'iso-subtitle')}>
               {x.name}
             </span>
             {x.text}

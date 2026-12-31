@@ -77,3 +77,42 @@
   padding: var(--space-3) 0;
   border-bottom: 1px solid var(--line-light);
 }
+:global(.iso-page) .head {
+  margin-bottom: 0;
+}
+:global(.iso-page) .title {
+  margin-bottom: var(--space-8);
+}
+:global(.iso-page) .message {
+  margin-bottom: var(--space-6);
+}
+:global(.iso-page) .first {
+  max-width: 52ch;
+  margin: var(--space-3) 0 var(--space-8);
+}
+:global(.iso-page) .line {
+  display: block;
+}
+:global(.iso-page) .steps {
+  margin-bottom: var(--space-6);
+}
+:global(.iso-page) .acts--form {
+  margin: 0;
+}
+:global(.iso-page) .actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-8);
+}
+:global(.iso-page) .why__title {
+  margin-bottom: var(--space-6);
+}
+:global(.iso-page) .why {
+  display: grid;
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+}
+:global(.iso-page) .history__title {
+  margin: var(--space-14) 0 var(--space-4);
+}

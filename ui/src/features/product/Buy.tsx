@@ -11,6 +11,7 @@ import { Button } from '@/ui/Button'
 import { cx } from '@/ui/cx'
 import { SizePicker } from '@/ui/SizePicker'
 import { TextLink } from '@/ui/TextLink'
+import s from './product.module.css'
 import { RulesDialog } from './RulesDialog'
 import { StockAlert } from './StockAlert'
 
@@ -53,7 +54,7 @@ export function Buy({ variant, sizeChart }: { variant: Variant; sizeChart: Link 
   return (
     <>
       {!oneSize && (
-        <div style={{ display: 'grid', gap: 'var(--size-gap, 0px)' }}>
+        <div className={s.sizes}>
           <div className="iso-pair">
             <span>{p.size}</span>
             <TextLink lime href={sizeChart.href}>
@@ -71,13 +72,13 @@ export function Buy({ variant, sizeChart }: { variant: Variant; sizeChart: Link 
           />
         </div>
       )}
-      <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 'var(--space-4) var(--space-8)' }}>
+      <div className={s.buy}>
         <div>
           <div className={cx(available ? 'iso-price' : 'iso-title')}>{priceText(variant, site, t)}</div>
           {available && <div className="iso-small iso-muted">{variant.statusLabel}</div>}
         </div>
         {available && (
-          <Button variant="primary" busy={busy} onClick={act} style={{ flex: '1 1 260px' }}>
+          <Button variant="primary" busy={busy} onClick={act} className={s.buy__button}>
             <span aria-live="polite">{label.trim()}</span>
           </Button>
         )}

@@ -28,7 +28,7 @@ export function Topics({ block }: BlockProps<'topics'>) {
         {block.topics.map((topic, i) => (
           <article key={topic.code} hidden={i !== current}>
             <h2 className="iso-h2">{topic.title}</h2>
-            <p className="iso-lead" style={{ marginTop: 'var(--space-5)', maxWidth: '44ch' }}>
+            <p className={cx(s.topic__lead, 'iso-lead')}>
               {topic.lead}
             </p>
             {topic.rows.map((row) => (
@@ -54,7 +54,7 @@ export function Topics({ block }: BlockProps<'topics'>) {
                 </div>
               </section>
             ))}
-            <ButtonLink href={topic.action.href} style={{ marginTop: 'var(--space-8)' }}>
+            <ButtonLink href={topic.action.href} className={s.topic__action}>
               {topic.action.label}
             </ButtonLink>
           </article>

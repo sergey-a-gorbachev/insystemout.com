@@ -12,6 +12,7 @@ import { Item } from '@/ui/List'
 import { Section } from '@/ui/Section'
 import { SpecList } from '@/ui/Spec'
 import { TextButton } from '@/ui/TextLink'
+import s from './withdrawal.module.css'
 
 /** Отказ от договора в два шага: данные, затем подтверждение */
 export function WithdrawalForm({ block }: { block: BlockOf<'withdrawal'> }) {
@@ -34,7 +35,7 @@ export function WithdrawalForm({ block }: { block: BlockOf<'withdrawal'> }) {
       <Section tone="steel" small>
         <div className="iso-head">
           <h1 className="iso-h1">{block.title}</h1>
-          <p className="iso-lead" style={{ maxWidth: '44ch' }}>
+          <p className={`${s.intro} iso-lead`}>
             {block.text}
           </p>
         </div>
@@ -46,13 +47,13 @@ export function WithdrawalForm({ block }: { block: BlockOf<'withdrawal'> }) {
             <Alert tone="ok">{fill(w.done, { date: formatDate(site, done.receivedAt), email: done.email })}</Alert>
           ) : checking ? (
             <>
-              <h2 className="iso-h3" style={{ marginBottom: 'var(--space-6)' }}>
+              <h2 className={`${s.title} iso-h3`}>
                 {w.check}
               </h2>
-              <div className="iso-info" style={{ clipPath: 'none' }}>
+              <div className={`${s.data} iso-info`}>
                 <SpecList items={[[w.name, values.name], [w.order, values.orderId], [w.email, values.email], [w.items, values.items]].flatMap(([name, value]) => (name && value ? [{ name, value }] : []))} />
               </div>
-              <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 'var(--space-4) var(--space-8)', marginTop: 'var(--space-8)' }}>
+              <div className={s.actions}>
                 <Button busy={busy} onClick={submit(rules, async () => setDone(await api<WithdrawalDone>(site, 'POST', '/withdrawals', values)))}>
                   {w.confirm}
                 </Button>
@@ -72,10 +73,10 @@ export function WithdrawalForm({ block }: { block: BlockOf<'withdrawal'> }) {
           )}
         </div>
         <aside className="iso-panel">
-          <h2 className="iso-h3" style={{ marginBottom: 'var(--space-6)' }}>
+          <h2 className={`${s.title} iso-h3`}>
             {block.next.title}
           </h2>
-          <div className="iso-body-l" style={{ display: 'grid', gap: 'var(--space-5)', paddingBottom: 'var(--space-5)' }}>
+          <div className={`${s.next} iso-body-l`}>
             {block.next.items.map((x, i) => (
               <Item key={x} marker="number" number={i + 1} slate>
                 {x}

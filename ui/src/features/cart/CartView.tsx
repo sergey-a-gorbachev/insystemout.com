@@ -72,10 +72,10 @@ export function CartView() {
     return (
       <div className={s.void}>
         <h2 className="iso-h2">{c.empty}</h2>
-        <p className="iso-lead" style={{ maxWidth: '44ch' }}>
+        <p className={`${s.void__text} iso-lead`}>
           {c.emptyText}
         </p>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-4)' }}>
+        <div className={s.void__actions}>
           <ButtonLink href={path('/catalog/')}>{c.catalog}</ButtonLink>
           {removed && <TextButton onClick={undo}>{c.undoAll}</TextButton>}
         </div>
@@ -97,7 +97,7 @@ export function CartView() {
           <Line key={item.id} item={item} onChange={(qty) => change(item, qty)} onRemove={() => remove(item)} />
         ))}
         {cart.note && (
-          <p className="iso-note" style={{ marginTop: 'var(--space-6)' }}>
+          <p className={`${s.split} iso-note`}>
             {cart.note}
           </p>
         )}
@@ -105,7 +105,7 @@ export function CartView() {
       <aside className="iso-panel iso-panel--stick" aria-label={c.summary}>
         <h2 className="iso-h3">{c.summary}</h2>
         <CheatCode applied={cart.code?.value ?? ''} onApplied={show} />
-        <div style={{ margin: 'var(--space-6) 0' }}>
+        <div className={s.sum}>
           <SumList
             rows={[{ label: c.goods, value: money(cart.goods) }, ...(cart.code ? [{ label: `${c.discount}, ${cart.code.value}`, value: `\u2212${money(cart.code.discount)}` }] : []), { label: c.delivery, value: c.later }]}
             total={{ label: c.total, value: money(cart.total) }}
@@ -115,7 +115,7 @@ export function CartView() {
           {c.checkout}
         </ButtonLink>
         {cart.returns && (
-          <p className="iso-small iso-muted" style={{ marginTop: 'var(--space-4)' }}>
+          <p className={`${s.returns} iso-small iso-muted`}>
             {cart.returns}
           </p>
         )}

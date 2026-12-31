@@ -173,3 +173,26 @@
 :global(.iso-page) details:not([open]) .facet svg {
   transform: rotate(180deg);
 }
+:global(.iso-page) .title {
+  margin: var(--space-4) 0 var(--space-6);
+}
+:global(.iso-page) .lead {
+  max-width: 48ch;
+  margin-bottom: var(--space-6);
+}
+:global(.iso-page) .sizes {
+  display: inline-block;
+  margin-top: var(--space-4);
+}
+:global(.iso-page) .result[aria-busy=true] {
+  opacity: .55;
+}
+:global(.iso-page) .empty {
+  padding: var(--space-10) 0 var(--space-6);
+}
+:global(.iso-page) .empty p {
+  margin-bottom: var(--space-4);
+}
+:global(.iso-page) .off {
+  opacity: 0;
+}

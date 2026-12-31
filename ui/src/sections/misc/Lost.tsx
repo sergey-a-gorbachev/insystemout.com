@@ -11,7 +11,7 @@ export function Lost({ code, title, text, children }: { code: string; title: str
       <div className={s.row}>
         <h1 className="iso-h1">{title}</h1>
         <div>
-          <p className="iso-lead" style={{ maxWidth: '44ch' }}>
+          <p className={`${s.lost__text} iso-lead`}>
             {text}
           </p>
           <div className={s.acts}>{children}</div>

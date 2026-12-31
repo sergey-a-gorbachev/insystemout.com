@@ -29,7 +29,7 @@ export function ProductHero({ product, site }: { product: Product; site: SiteCod
         {product.name}
       </Crumbs>
       <h1 className="iso-display">{product.name}</h1>
-      <p className="iso-body-l iso-muted" style={{ maxWidth: stage ? '46ch' : '48ch' }}>
+      <p className={cx(s.lead, 'iso-body-l iso-muted')}>
         {product.lead}
       </p>
       {stage && (

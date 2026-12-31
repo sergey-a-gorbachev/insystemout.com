@@ -17,7 +17,7 @@ export function Temperature({ block, site }: BlockProps<'temperature'>) {
         <h2 className="iso-display iso-nowrap">
           {degrees(from)}…{degrees(to)} °C
         </h2>
-        <p className="iso-lead" style={{ maxWidth: '30ch' }}>
+        <p className={cx(s.temp__text, 'iso-lead')}>
           {text}
         </p>
       </div>
