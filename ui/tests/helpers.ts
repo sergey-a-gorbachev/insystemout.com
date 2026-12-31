@@ -1,9 +1,21 @@
 import { test as base, expect, type Page } from '@playwright/test'
 
+/**
+ * В сборке WebKit от Playwright событие load после нескольких переходов иногда не приходит, хотя страница
+ * и сеть уже готовы. В WebKitGTK 2.52 на тех же страницах оно приходит всегда, поэтому ждём тишину в сети.
+ */
+function waitForNetwork(page: Page) {
+  const { goto, reload, waitForURL } = page
+  page.goto = (url, options) => goto.call(page, url, { waitUntil: 'networkidle', ...options })
+  page.reload = (options) => reload.call(page, { waitUntil: 'networkidle', ...options })
+  page.waitForURL = (url, options) => waitForURL.call(page, url, { waitUntil: 'networkidle', ...options })
+}
+
 /** Согласие на cookie уже выбрано, ошибка скрипта на странице валит тест */
 export const test = base.extend<{ consent: boolean }>({
   consent: [true, { option: true }],
-  page: async ({ page, consent, baseURL }, run) => {
+  page: async ({ page, consent, baseURL, browserName }, run) => {
+    if (browserName === 'webkit') waitForNetwork(page)
     const errors: string[] = []
     page.on('pageerror', (error) => errors.push(error.message))
     if (consent) await page.context().addCookies([{ name: 'iso_consent', value: 'essential', url: baseURL! }])
