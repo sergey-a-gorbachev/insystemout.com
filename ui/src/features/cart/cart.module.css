@@ -1,0 +1,12 @@
+:global(.iso-page) .code :global(.iso-field__name) {
+  color: var(--paper);
+}
+:global(.iso-page) .code {
+  margin: var(--space-6) 0 0;
+}
+:global(.iso-page) .void {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-6);
+  padding: var(--section) var(--gutter);
+}

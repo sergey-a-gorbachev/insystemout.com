@@ -1,0 +1,50 @@
+/** Старые адреса текущего сайта → новые. Ответ 301. Адрес без последней косой черты. */
+export const redirects: Record<string, string> = {
+  '/cyberflex': '/catalog/cyberflex/',
+  '/neoriental': '/catalog/neoriental/',
+  '/equipment': '/catalog/equipment/',
+  '/en/cyberflex': '/en/catalog/cyberflex/',
+  '/en/neorienta': '/en/catalog/neoriental/',
+  '/en/equipment': '/en/catalog/equipment/',
+  '/service/codex': '/service/codex/system/',
+  '/en/service/codex': '/en/service/codex/system/',
+  '/personal/orders/make': '/cart/order/',
+}
+
+/** Папки моделей и их старые имена ведут на вещь этой модели */
+const models: Record<string, string> = {
+  'cyberflex/apollo': 'cyberflex/apollo/apollo-1-0-black',
+  'cyberflex/aten': 'cyberflex/aten/aten-1-0-dp-kitchen',
+  'cyberflex/enyo': 'cyberflex/enyo/enyo-1-0-black',
+  'cyberflex/killar': 'cyberflex/killar/killar_1_0_black',
+  'cyberflex/killar_1_0': 'cyberflex/killar/killar_1_0_black',
+  'cyberflex/killar_2_0': 'cyberflex/killar/killar_2_0_black',
+  'cyberflex/medea': 'cyberflex/medea/medea_1_0_space_azure',
+  'cyberflex/medea_1_0_wip': 'cyberflex/medea/medea_1_0_space_azure',
+  'cyberflex/midas': 'cyberflex/midas/midas_1_1_rust',
+  'cyberflex/midas_1_1': 'cyberflex/midas/midas_1_1_rust',
+  'cyberflex/nemeus': 'cyberflex/nemeus/nemeus-1-0',
+  'cyberflex/nemeus-1-0': 'cyberflex/nemeus/nemeus-1-0',
+  'cyberflex/odas': 'cyberflex/odas/odas_beta_black',
+  'cyberflex/odas_beta': 'cyberflex/odas/odas_beta_black',
+  'neoriental/asaro': 'neoriental/asaro/asaro_1_0_black',
+  'neoriental/asaro_1_0': 'neoriental/asaro/asaro_1_0_black',
+  'neoriental/nakamura': 'neoriental/nakamura/nakamura-1-0-t400-black',
+  'neoriental/nakamura-1-0': 'neoriental/nakamura/nakamura-1-0-t400-black',
+  'neoriental/nemiro': 'neoriental/nemiro/nemiro_1_0_go_jirra',
+  'neoriental/nemiro_1_0_wip': 'neoriental/nemiro/nemiro_1_0_go_jirra',
+  'neoriental/ogiwara': 'neoriental/ogiwara/ogiwara-1-0-hayashi-grey',
+  'neoriental/ogiwara-1-0': 'neoriental/ogiwara/ogiwara-1-0-hayashi-grey',
+  'neoriental/sigyn_1_0_wip': 'neoriental/sigyn_1_0_wip/sigyn_1_0_t400_black',
+  'neoriental/yakiimo': 'neoriental/yakiimo/yakiimo_1_0_smoke_gray',
+  'neoriental/yakiimo_1_0': 'neoriental/yakiimo/yakiimo_1_0_smoke_gray',
+  'equipment/adam': 'equipment/adam/adam_1_0_grafit',
+  'equipment/adam_1_0': 'equipment/adam/adam_1_0_grafit',
+  'equipment/fuser': 'equipment/fuser/fuser_1_0_signal_black',
+  'equipment/fuser_1_0': 'equipment/fuser/fuser_1_0_signal_black',
+  'equipment/kali': 'equipment/kali/kali-1-0-black',
+  'equipment/zippin': 'equipment/zippin/zippin-1-0-metal-white',
+  'equipment/zippin-1-0': 'equipment/zippin/zippin-1-0-metal-white',
+}
+for (const [from, to] of Object.entries(models))
+  for (const prefix of ['', '/en']) redirects[`${prefix}/catalog/${from}`] = `${prefix}/catalog/${to}/`

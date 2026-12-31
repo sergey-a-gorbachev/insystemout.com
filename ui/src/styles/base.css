@@ -1,0 +1,20 @@
+/* Всё, чего нет в дизайн-системе, потому что относится к странице целиком */
+html { background: var(--ink); -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
+body { margin: 0; }
+.iso-page { min-height: 100vh; }
+.skip { position: absolute; z-index: 50; left: 16px; top: -80px; padding: 14px 20px; background: var(--lime); color: var(--ink); font-weight: 600; }
+.skip:focus { top: 16px; }
+
+/* <dialog> поверх страницы: ловушку фокуса и Escape даёт браузер */
+dialog.iso-dialog { max-width: calc(100vw - 32px); max-height: calc(100dvh - 32px); margin: clamp(16px, 10vh, 110px) auto auto; border: 0; overflow: auto; }
+dialog.iso-dialog::backdrop { background: rgba(11, 13, 18, 0.72); }
+
+/* Плашка согласия закреплена внизу окна */
+.consent-dock { position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; }
+.consent-dock .iso-page { min-height: 0; }
+
+/* Ссылка, которая выглядит как вариант или вкладка */
+.iso-page a:is(.iso-option, .iso-tab):hover { text-decoration: none; }
+
+/* width и height у фото держат место, пока оно грузится. Высоту решает пропорция. */
+:where(.iso-page) img { height: auto; }

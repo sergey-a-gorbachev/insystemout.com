@@ -1,0 +1,23 @@
+{
+  "ci": {
+    "collect": {
+      "startServerCommand": "npx next start -p 3100",
+      "startServerReadyPattern": "Ready",
+      "url": ["http://127.0.0.1:3100/", "http://127.0.0.1:3100/catalog/", "http://127.0.0.1:3100/catalog/neoriental/ogiwara/ogiwara-1-0-hayashi-grey/", "http://127.0.0.1:3100/en/catalog/cyberflex/nemeus/nemeus-1-0/"],
+      "numberOfRuns": 3
+    },
+    "assert": {
+      "assertions": {
+        "largest-contentful-paint": ["warn", { "maxNumericValue": 2000 }],
+        "cumulative-layout-shift": ["error", { "maxNumericValue": 0.05 }],
+        "total-blocking-time": ["warn", { "maxNumericValue": 200 }],
+        "categories:accessibility": ["error", { "minScore": 0.95 }],
+        "categories:seo": ["error", { "minScore": 0.95 }],
+        "resource-summary:script:size": ["error", { "maxNumericValue": 184320 }],
+        "resource-summary:stylesheet:size": ["error", { "maxNumericValue": 14336 }],
+        "resource-summary:font:size": ["error", { "maxNumericValue": 92160 }]
+      }
+    },
+    "upload": { "target": "filesystem", "outputDir": ".lighthouseci" }
+  }
+}

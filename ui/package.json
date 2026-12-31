@@ -1,0 +1,43 @@
+{
+  "name": "insystemout-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node demo/server.ts",
+    "dev": "node scripts/with-demo.ts next dev",
+    "prebuild": "node scripts/clean.ts",
+    "build": "next build",
+    "build:demo": "node scripts/with-demo.ts npm run build",
+    "start": "next start",
+    "start:demo": "node scripts/with-demo.ts next start",
+    "types": "next typegen && tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "check": "npm run types && npm run lint && npm run test",
+    "e2e": "playwright test",
+    "lighthouse": "node scripts/with-demo.ts lhci autorun",
+    "contract": "node scripts/openapi.ts"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@lhci/cli": "^0.18.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

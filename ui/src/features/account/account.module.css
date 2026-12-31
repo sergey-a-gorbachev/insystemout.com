@@ -1,0 +1,79 @@
+:global(.iso-page) .rank {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: var(--space-1);
+}
+:global(.iso-page) .rank :global(.iso-meter) {
+  margin-top: var(--space-3);
+}
+:global(.iso-page) .ord {
+  border-bottom: 1px solid var(--line-light);
+}
+:global(.iso-page) .ordh {
+  display: grid;
+  grid-template-columns: 120px minmax(0,1fr) auto auto;
+  gap: var(--space-2) var(--space-6);
+  align-items: center;
+  width: 100%;
+  min-height: 80px;
+  padding: var(--space-3) 0;
+}
+:global(.iso-page) .ordb {
+  padding: var(--space-2) 0 var(--space-8);
+}
+:global(.iso-page) .ordb :global(.iso-line--s) {
+  border-color: var(--line-light);
+}
+:global(.iso-page) .acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+  align-items: center;
+  margin-top: var(--space-6);
+}
+@container (max-width:860px) {
+  :global(.iso-page) .rank {
+    grid-template-columns: minmax(0,1fr);
+  }
+  :global(.iso-page) .ordh {
+    grid-template-columns: minmax(0,1fr) auto;
+  }
+  :global(.iso-page) .ordh>:nth-child(2n) {
+    justify-self: end;
+    text-align: right;
+  }
+  :global(.iso-page) .ordh :global(.iso-status) {
+    justify-self: start;
+  }
+  :global(.iso-page) .account :global(.iso-split__side) {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+:global(.iso-page) .login {
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+}
+:global(.iso-page) .tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-1);
+  margin-bottom: var(--space-8);
+}
+@container (max-width:1000px) {
+  :global(.iso-page) .login {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+:global(.iso-page) .history {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+:global(.iso-page) .history li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--line-light);
+}

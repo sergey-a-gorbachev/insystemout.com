@@ -1,0 +1,68 @@
+:global(.iso-page) .part {
+  padding: var(--space-8) 0;
+  border-top: 2px solid var(--ink);
+}
+:global(.iso-page) .part:first-of-type {
+  padding-top: 0;
+  border: 0;
+}
+:global(.iso-page) .part>h2 {
+  margin-bottom: var(--space-6);
+}
+:global(.iso-page) .fast {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: var(--space-2);
+}
+:global(.iso-page) .or {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin: var(--space-6) 0 0;
+  color: var(--muted);
+}
+:global(.iso-page) .or::before,
+:global(.iso-page) .or::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--line-light);
+}
+:global(.iso-page) .lockline {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-5);
+}
+:global(.iso-page) .lockline svg {
+  flex: none;
+}
+@container (max-width:640px) {
+  :global(.iso-page) .fast {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+:global(.iso-page) .top {
+  display: grid;
+  grid-template-columns: minmax(0,7fr) minmax(0,5fr);
+  gap: var(--space-8) var(--space-14);
+  align-items: end;
+}
+:global(.iso-page) .acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-6);
+  align-items: center;
+  margin-top: var(--space-8);
+}
+@container (max-width:1000px) {
+  :global(.iso-page) .top {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+:global(.iso-page) .state {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-6);
+  min-height: 420px;
+  align-content: start;
+  padding: var(--section) var(--gutter);
+}

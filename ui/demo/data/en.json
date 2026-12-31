@@ -1,0 +1,3650 @@
+{
+ "site": {
+  "code": "en",
+  "brand": {
+   "name": "InSystemOut",
+   "description": "InSystemOut is a Russian label for technical, concept-driven clothing, built on futurism and game mechanics.",
+   "sameAs": [
+    "https://www.instagram.com/in.system.out"
+   ]
+  },
+  "menu": [
+   {
+    "label": "Catalog",
+    "href": "/en/catalog/"
+   },
+   {
+    "label": "FAQ",
+    "href": "/en/service/codex/system/"
+   },
+   {
+    "label": "Blog",
+    "href": "/en/blog/"
+   },
+   {
+    "label": "Size chart",
+    "href": "/en/sizes/"
+   }
+  ],
+  "account": [
+   {
+    "label": "Your account",
+    "href": "/en/personal/orders/"
+   },
+   {
+    "label": "Write to us",
+    "href": "/en/personal/appeals/"
+   }
+  ],
+  "footer": {
+   "columns": [
+    {
+     "title": "FAQ",
+     "links": [
+      {
+       "label": "Brand and concept",
+       "href": "/en/service/codex/system/#brand"
+      },
+      {
+       "label": "Products and prices",
+       "href": "/en/service/codex/system/#products"
+      },
+      {
+       "label": "Orders and sizes",
+       "href": "/en/service/codex/system/#ordering"
+      },
+      {
+       "label": "Account and feedback",
+       "href": "/en/service/codex/system/#account"
+      }
+     ]
+    },
+    {
+     "title": "Orders",
+     "links": [
+      {
+       "label": "Ordering and payment",
+       "href": "/en/service/codex/order/#payment"
+      },
+      {
+       "label": "Delivery",
+       "href": "/en/service/codex/order/#delivery"
+      },
+      {
+       "label": "Exchanges and returns",
+       "href": "/en/service/codex/order/#returns"
+      },
+      {
+       "label": "Pre-order",
+       "href": "/en/service/codex/order/#pre-order"
+      },
+      {
+       "label": "Made to order",
+       "href": "/en/service/codex/order/#made-to-order"
+      },
+      {
+       "label": "Withdraw from contract",
+       "href": "/en/withdraw/"
+      }
+     ]
+    },
+    {
+     "title": "Contact",
+     "links": [
+      {
+       "label": "Get in touch",
+       "href": "/en/service/codex/connection/"
+      },
+      {
+       "label": "Stockists",
+       "href": "/en/service/codex/connection/#distributors"
+      },
+      {
+       "label": "Partnerships",
+       "href": "/en/service/codex/connection/#partnership"
+      },
+      {
+       "label": "Careers",
+       "href": "/en/service/codex/connection/#career"
+      }
+     ]
+    },
+    {
+     "title": "Company",
+     "links": [
+      {
+       "label": "Seller details",
+       "href": "/en/service/codex/politics/"
+      }
+     ]
+    }
+   ],
+   "social": [
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/in.system.out"
+    }
+   ],
+   "extra": [
+    {
+     "label": "Write to us",
+     "href": "/en/personal/appeals/"
+    }
+   ]
+  },
+  "consent": {
+   "text": "The cart needs essential cookies. We only turn on statistics if you agree.",
+   "link": {
+    "label": "About cookies",
+    "href": "/en/service/codex/politics/"
+   }
+  }
+ },
+ "catalog": {
+  "title": "Catalog",
+  "home": "Home",
+  "methods": {
+   "cyberflex": [
+    "Cyberflex",
+    "The Matrix and cyberpunk, with a dose of biker culture and Y2K, made for the street."
+   ],
+   "neoriental": [
+    "Neoriental",
+    "Eastern cultural codes and oriental futurism, tuned to the modern city."
+   ],
+   "equipment": [
+    "Equipment",
+    "Accessories and gear that add function or sharpen the look."
+   ]
+  },
+  "genders": {
+   "men": "Men",
+   "women": "Women",
+   "unisex": "Unisex"
+  },
+  "tabs": [
+   [
+    "unisex",
+    "Unisex"
+   ],
+   [
+    "women",
+    "Women"
+   ],
+   [
+    "men",
+    "Men"
+   ]
+  ],
+  "levels": {
+   "base": "Base",
+   "rare": "Rare",
+   "epic": "Epic",
+   "collab": "Collab",
+   "legend": "Legend"
+  },
+  "types": {
+   "jacket": "Jacket",
+   "coat": "Coat",
+   "kimono": "Kimono",
+   "dress": "Dress",
+   "t-shirt": "T-shirt",
+   "jersey": "Jersey",
+   "crop-top": "Crop top",
+   "hoodie": "Hoodie",
+   "sweatshirt": "Sweatshirt",
+   "tank-top": "Tank top",
+   "trousers": "Trousers",
+   "choker": "Choker",
+   "balaclava": "Balaclava",
+   "apron": "Apron",
+   "retractor": "Retractor"
+  },
+  "facets": [
+   [
+    "size",
+    "Size",
+    [
+     "2XS",
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL",
+     "2XL"
+    ]
+   ],
+   [
+    "gender",
+    "Gender",
+    [
+     "men",
+     "women",
+     "unisex"
+    ]
+   ],
+   [
+    "type",
+    "Outerwear",
+    [
+     "jacket",
+     "coat",
+     "kimono"
+    ]
+   ],
+   [
+    "type",
+    "Tops",
+    [
+     "dress",
+     "t-shirt",
+     "jersey",
+     "crop-top",
+     "hoodie",
+     "sweatshirt",
+     "tank-top"
+    ]
+   ],
+   [
+    "type",
+    "Bottoms",
+    [
+     "trousers"
+    ]
+   ],
+   [
+    "type",
+    "Accessories",
+    [
+     "choker",
+     "balaclava",
+     "apron",
+     "retractor"
+    ]
+   ],
+   [
+    "method",
+    "Line",
+    [
+     "cyberflex",
+     "neoriental",
+     "equipment"
+    ]
+   ],
+   [
+    "level",
+    "Rarity",
+    [
+     "base",
+     "rare",
+     "epic",
+     "collab",
+     "legend"
+    ]
+   ]
+  ],
+  "categories": {
+   "odezhda-uniseks": {
+    "gender": "unisex",
+    "type": null,
+    "name": "All unisex",
+    "title": "Unisex clothing",
+    "image": {
+     "src": "/media/nakamura-1-0-hayashi-grey-1.webp",
+     "width": 943,
+     "height": 1212,
+     "alt": ""
+    }
+   },
+   "futbolki-uniseks": {
+    "gender": "unisex",
+    "type": "t-shirt",
+    "name": "T-shirts",
+    "title": "Unisex T-shirts",
+    "image": {
+     "src": "/media/nemiro-1-1-sunrise-black-1.webp",
+     "width": 941,
+     "height": 1210,
+     "alt": ""
+    }
+   },
+   "bryuki-uniseks": {
+    "gender": "unisex",
+    "type": "trousers",
+    "name": "Trousers",
+    "title": "Unisex trousers",
+    "image": {
+     "src": "/media/sigyn-1-0-t400-black-1.webp",
+     "width": 749,
+     "height": 963,
+     "alt": ""
+    }
+   },
+   "kimono-uniseks": {
+    "gender": "unisex",
+    "type": "kimono",
+    "name": "Kimonos",
+    "title": "Unisex kimonos",
+    "image": {
+     "src": "/media/nakamura-1-0-t400-black-1.webp",
+     "width": 749,
+     "height": 962,
+     "alt": ""
+    }
+   },
+   "khudi-uniseks": {
+    "gender": "unisex",
+    "type": "hoodie",
+    "name": "Hoodies",
+    "title": "Unisex hoodies",
+    "image": {
+     "src": "/media/killar-1-0-rust-1.webp",
+     "width": 941,
+     "height": 1210,
+     "alt": ""
+    }
+   },
+   "zhenskaya-odezhda": {
+    "gender": "women",
+    "type": null,
+    "name": "All women’s",
+    "title": "Women’s clothing",
+    "image": {
+     "src": "/media/astrea-1-0-chernyy-1.webp",
+     "width": 941,
+     "height": 1210,
+     "alt": ""
+    }
+   },
+   "krop-topy": {
+    "gender": "women",
+    "type": "crop-top",
+    "name": "Crop tops",
+    "title": "Women’s crop tops",
+    "image": {
+     "src": "/media/medea-1-0-space-azure-1.webp",
+     "width": 749,
+     "height": 962,
+     "alt": ""
+    }
+   },
+   "zhenskie-khudi": {
+    "gender": "women",
+    "type": "hoodie",
+    "name": "Hoodies",
+    "title": "Women’s hoodies",
+    "image": {
+     "src": "/media/killar-1-0-lilac-rift-1.webp",
+     "width": 749,
+     "height": 963,
+     "alt": ""
+    }
+   },
+   "muzhskaya-odezhda": {
+    "gender": "men",
+    "type": null,
+    "name": "All men’s",
+    "title": "Men’s clothing",
+    "image": {
+     "src": "/media/apollo-1-0-black-1.webp",
+     "width": 940,
+     "height": 1207,
+     "alt": ""
+    }
+   },
+   "jersey-mujskie": {
+    "gender": "men",
+    "type": "jersey",
+    "name": "Jerseys",
+    "title": "Men’s jerseys",
+    "image": {
+     "src": "/media/aten-1-0-dp-edf-1.webp",
+     "width": 941,
+     "height": 1210,
+     "alt": ""
+    }
+   },
+   "muzhskie-futbolki": {
+    "gender": "men",
+    "type": "t-shirt",
+    "name": "T-shirts",
+    "title": "Men’s T-shirts",
+    "image": {
+     "src": "/media/midas-1-1-rust-1.webp",
+     "width": 941,
+     "height": 1210,
+     "alt": ""
+    }
+   },
+   "muzhskie-bryuki": {
+    "gender": "men",
+    "type": "trousers",
+    "name": "Trousers",
+    "title": "Men’s trousers",
+    "image": {
+     "src": "/media/hunker-1-0-black-1.webp",
+     "width": 940,
+     "height": 1207,
+     "alt": ""
+    }
+   },
+   "muzhskie-palto": {
+    "gender": "men",
+    "type": "coat",
+    "name": "Coats",
+    "title": "Men’s coats",
+    "image": {
+     "src": "/media/nemeus-1-0-1.webp",
+     "width": 940,
+     "height": 1207,
+     "alt": ""
+    }
+   },
+   "muzhskie-svitshoty": {
+    "gender": "men",
+    "type": "sweatshirt",
+    "name": "Sweatshirts",
+    "title": "Men’s sweatshirts",
+    "image": {
+     "src": "/media/odas-beta-black-1.webp",
+     "width": 749,
+     "height": 963,
+     "alt": ""
+    }
+   },
+   "muzhskie-mayki": {
+    "gender": "men",
+    "type": "tank-top",
+    "name": "Tank tops",
+    "title": "Men’s tank tops",
+    "image": {
+     "src": "/media/asaro-1-0-black-1.webp",
+     "width": 749,
+     "height": 962,
+     "alt": ""
+    }
+   }
+  },
+  "status": {
+   "in_stock": "In stock",
+   "preorder": "Pre-order",
+   "made_to_order": "Made to order",
+   "out": "Out of stock"
+  },
+  "cartStatus": {
+   "in_stock": "In stock",
+   "preorder": "Pre-order, ships within 30 days",
+   "made_to_order": "Made to order, ready in 14–30 working days"
+  },
+  "rules": {
+   "title": "Made to order",
+   "lead": "We sew this piece just for you, so the terms differ from a regular purchase.",
+   "items": [
+    "It takes 14 to 30 working days from payment.",
+    "You cannot cancel after payment.",
+    "You cannot return or exchange a piece that has no defect.",
+    "If it is defective or not what you ordered, we refund or replace it."
+   ],
+   "link": {
+    "label": "Full terms",
+    "href": "/en/service/codex/order/#made-to-order"
+   }
+  },
+  "sizeChart": {
+   "label": "Find your size",
+   "href": "/en/sizes/"
+  },
+  "empty": {
+   "text": "Nothing matches yet",
+   "action": "Show everything"
+  },
+  "seo": {
+   "section": "{x}: shop at InSystemOut",
+   "sectionText": "{x} by InSystemOut: futuristic clothing for the city. Sizes, stock and prices from the brand.",
+   "product": "{name}: {type}, {version}",
+   "productText": "{type} {name}, {version}. Level: {level}. Method: {method}. Sizes and stock at InSystemOut."
+  }
+ },
+ "details": {
+  "ogiwara-1-0-hayashi-grey": {
+   "hero": "stage",
+   "lead": "A straight-cut trench for spring and autumn in crinkled ramie with faux-leather trim. High stand collar, hidden pockets, graphene lining and an adjustable hem.",
+   "note": "Custom builds are not open yet",
+   "stage": {
+    "background": {
+     "src": "/media/city-concrete.webp",
+     "width": 2400,
+     "height": 1400,
+     "alt": ""
+    },
+    "figure": {
+     "src": "/media/ogiwara-figure.webp",
+     "width": 656,
+     "height": 1654,
+     "alt": "Ogiwara 1.0 coat, three-quarter view: crinkled grey fabric, black stand collar and faux-leather placket"
+    },
+    "swatch": {
+     "src": "/media/ogiwara-sleeve.webp",
+     "width": 450,
+     "height": 550,
+     "alt": ""
+    }
+   },
+   "blocks": [
+    {
+     "type": "layers",
+     "title": "Take the coat apart, layer by layer",
+     "items": [
+      {
+       "name": "Crinkled ramie",
+       "text": "85% ramie, 15% cotton. Tie-dyed twill with a black spray finish.",
+       "value": "300 g/m²",
+       "image": {
+        "src": "/media/ogiwara-layer-1.webp",
+        "width": 1000,
+        "height": 1500,
+        "alt": "Coat diagram, highlighted: Crinkled ramie"
+       }
+      },
+      {
+       "name": "Faux leather",
+       "text": "55% viscose, 45% PU. Trim on the fronts and collar.",
+       "value": "280 g/m²",
+       "image": {
+        "src": "/media/ogiwara-layer-2.webp",
+        "width": 1000,
+        "height": 1500,
+        "alt": "Coat diagram, highlighted: Faux leather"
+       }
+      },
+      {
+       "name": "Graphene lining",
+       "text": "100% polyester with a graphene coating. Spreads heat evenly and stays static-free.",
+       "value": "84 g/m²",
+       "image": {
+        "src": "/media/ogiwara-layer-3.webp",
+        "width": 1000,
+        "height": 1500,
+        "alt": "Coat diagram, highlighted: Graphene lining"
+       }
+      },
+      {
+       "name": "Hardware",
+       "text": "Water-resistant two-way zip and Sternum System buckles in acetal.",
+       "value": "No. 5",
+       "image": {
+        "src": "/media/ogiwara-layer-4.webp",
+        "width": 1000,
+        "height": 1500,
+        "alt": "Coat diagram, highlighted: Hardware"
+       }
+      }
+     ]
+    },
+    {
+     "type": "temperature",
+     "text": "City wear for dry, cool spring and autumn days.",
+     "from": 10,
+     "to": 18
+    },
+    {
+     "type": "cut",
+     "title": "Cut for movement",
+     "text": "Two Sternum System buckles hold the side vents. Open them for a longer stride or close them for a sharper line.",
+     "states": [
+      {
+       "label": "Open",
+       "image": {
+        "src": "/media/ogiwara-slit-open.webp",
+        "width": 738,
+        "height": 1155,
+        "alt": "Side vent open"
+       }
+      },
+      {
+       "label": "Closed",
+       "image": {
+        "src": "/media/ogiwara-slit-shut.webp",
+        "width": 738,
+        "height": 1155,
+        "alt": "Side vent closed"
+       }
+      }
+     ],
+     "details": [
+      {
+       "title": "Stand collar",
+       "text": "Collar and front placket in two layers of faux leather.",
+       "image": {
+        "src": "/media/ogiwara-collar.webp",
+        "width": 480,
+        "height": 587,
+        "alt": "Stand collar and faux-leather placket"
+       }
+      },
+      {
+       "title": "No two alike",
+       "text": "Tie-dye with a black spray finish makes every coat unique.",
+       "image": {
+        "src": "/media/ogiwara-sleeve.webp",
+        "width": 450,
+        "height": 550,
+        "alt": "Shoulder and sleeve in crinkled fabric"
+       }
+      },
+      {
+       "title": "Room to stride",
+       "text": "The two-way zip opens from the bottom.",
+       "image": {
+        "src": "/media/ogiwara-hem.webp",
+        "width": 450,
+        "height": 550,
+        "alt": "Hem with the placket open"
+       }
+      }
+     ],
+     "notes": [
+      "A loose, straight silhouette that falls below the knee.",
+      "Dropped shoulders and wide sleeves that narrow at the cuff.",
+      "Chest pockets with concealed zips, hidden under the lapel."
+     ]
+    },
+    {
+     "type": "summary",
+     "care": [
+      {
+       "icon": "dry-clean",
+       "text": "Gentle dry cleaning only."
+      },
+      {
+       "icon": "no-wash",
+       "text": "Do not machine wash or tumble dry."
+      },
+      {
+       "icon": "iron",
+       "text": "Iron inside out through a cloth, up to 110 °C."
+      },
+      {
+       "icon": "warning",
+       "text": "Keep the iron off the faux leather."
+      }
+     ],
+     "print": [],
+     "facts": [
+      {
+       "name": "Line",
+       "value": "Neoriental"
+      },
+      {
+       "name": "Version",
+       "value": "Hayashi Grey"
+      },
+      {
+       "name": "Category",
+       "value": "Coat"
+      },
+      {
+       "name": "Fit",
+       "value": "Loose"
+      },
+      {
+       "name": "Rarity",
+       "value": "Epic"
+      },
+      {
+       "name": "Gender",
+       "value": "Men"
+      },
+      {
+       "name": "Season",
+       "value": "Spring / autumn"
+      },
+      {
+       "name": "Graphics",
+       "value": "No prints"
+      }
+     ]
+    }
+   ]
+  },
+  "nemeus-1-0": {
+   "hero": "gallery",
+   "lead": "A long, loose men’s coat in Carbon Hipora. High collar with a detachable patch, two-way zip, detachable belt and contrast side panels.",
+   "note": "Custom builds are not open yet",
+   "blocks": [
+    {
+     "type": "parts",
+     "title": "It’s all in the details",
+     "image": {
+      "src": "/media/nemeus-1-0-3.webp",
+      "width": 940,
+      "height": 1167,
+      "alt": "Black Nereus, three-quarter view: buckled belt, hand in the slanted pocket"
+     },
+     "items": [
+      {
+       "name": "Stand collar",
+       "text": "High and built from three panels, it shields the neck. A hook-and-loop strip holds the detachable patch.",
+       "x": 38,
+       "y": 11
+      },
+      {
+       "name": "Loose cut",
+       "text": "Just below the knee, with an extended shoulder line. Room to move and to layer.",
+       "x": 74,
+       "y": 17
+      },
+      {
+       "name": "Detachable belt",
+       "text": "Clips on with the Sternum System and pulls the coat in at the waist.",
+       "x": 66,
+       "y": 40
+      },
+      {
+       "name": "Pockets",
+       "text": "Two slanted with zips, two inside with snaps.",
+       "x": 60,
+       "y": 56
+      },
+      {
+       "name": "Contrast panels",
+       "text": "Side panels and a topstitched placket bring out the geometry of the cut.",
+       "x": 80,
+       "y": 76
+      },
+      {
+       "name": "Two-way zip",
+       "text": "Opens from the top and the bottom and repels water. A storm flap sits behind it.",
+       "x": 43,
+       "y": 93
+      }
+     ]
+    },
+    {
+     "type": "fabric",
+     "title": "Carbon Hipora",
+     "texts": [
+      "Main fabric and panels: 100% polyester.",
+      "Lining: 100% polyester, 84 g/m², black with silver dots."
+     ],
+     "facts": [
+      {
+       "name": "Water-repellent two-way zip",
+       "value": "No. 5"
+      },
+      {
+       "name": "Sternum System and quick-release belt buckle in acetal",
+       "value": "40 mm"
+      },
+      {
+       "name": "Hook-and-loop for the detachable patch",
+       "value": "25 mm"
+      },
+      {
+       "name": "Snaps",
+       "value": "18 mm"
+      }
+     ]
+    },
+    {
+     "type": "temperature",
+     "text": "Your outer layer for the city between seasons. The range is a guide.",
+     "from": 5,
+     "to": 18
+    },
+    {
+     "type": "summary",
+     "care": [
+      {
+       "text": "Spot clean with a soft damp cloth and a neutral cleaner."
+      },
+      {
+       "text": "Do not bleach or iron."
+      },
+      {
+       "text": "Do not store folded for long: it creases."
+      }
+     ],
+     "print": [
+      "InSystemOut logo centred on the back yoke, matte heat-transfer film.",
+      "Detachable INSYSTEMOUT patch on the collar, hook-and-loop."
+     ],
+     "facts": [
+      {
+       "name": "Line",
+       "value": "Cyberflex"
+      },
+      {
+       "name": "Version",
+       "value": "Black"
+      },
+      {
+       "name": "Category",
+       "value": "Coat"
+      },
+      {
+       "name": "Fit",
+       "value": "Loose"
+      },
+      {
+       "name": "Rarity",
+       "value": "Rare"
+      },
+      {
+       "name": "Gender",
+       "value": "Men"
+      },
+      {
+       "name": "Season",
+       "value": "Spring / autumn"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "pages": [
+  {
+   "code": "home",
+   "path": "/",
+   "meta": {
+    "title": "InSystemOut: futuristic clothing for the city",
+    "description": "A Russian label for technical, concept-driven clothing: modular jackets, coats, hoodies and accessories. Worldwide delivery.",
+    "image": "/media/nemeus-1-0-black-1.webp"
+   },
+   "blocks": [
+    {
+     "type": "hero",
+     "title": "Futuristic clothing for the city",
+     "text": "InSystemOut is a Russian label for technical, concept-driven clothing, built on futurism and game mechanics.",
+     "action": {
+      "label": "Shop now",
+      "href": "/en/catalog/"
+     },
+     "links": [
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/in.system.out"
+      },
+      {
+       "label": "About us",
+       "href": "/en/service/codex/system/"
+      }
+     ],
+     "background": {
+      "src": "/media/city-concrete.webp",
+      "width": 2400,
+      "height": 1400,
+      "alt": ""
+     },
+     "products": [
+      "apollo-1-0-bronze",
+      "nemeus-1-0-moon-dust",
+      "astrea-1-0-chernyy",
+      "aten-1-0-dp-edf"
+     ]
+    },
+    {
+     "type": "categories",
+     "title": "Categories",
+     "groups": [
+      {
+       "label": "Unisex",
+       "items": [
+        {
+         "label": "All unisex",
+         "href": "/en/catalog/odezhda-uniseks/"
+        },
+        {
+         "label": "T-shirts",
+         "href": "/en/catalog/futbolki-uniseks/",
+         "image": {
+          "src": "/media/nemiro-1-1-sunrise-black-1.webp",
+          "width": 941,
+          "height": 1210,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Trousers",
+         "href": "/en/catalog/bryuki-uniseks/",
+         "image": {
+          "src": "/media/sigyn-1-0-t400-black-1.webp",
+          "width": 749,
+          "height": 963,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Kimonos",
+         "href": "/en/catalog/kimono-uniseks/",
+         "image": {
+          "src": "/media/nakamura-1-0-t400-black-1.webp",
+          "width": 749,
+          "height": 962,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Hoodies",
+         "href": "/en/catalog/khudi-uniseks/",
+         "image": {
+          "src": "/media/killar-1-0-rust-1.webp",
+          "width": 941,
+          "height": 1210,
+          "alt": ""
+         }
+        }
+       ]
+      },
+      {
+       "label": "Women",
+       "items": [
+        {
+         "label": "All women’s",
+         "href": "/en/catalog/zhenskaya-odezhda/"
+        },
+        {
+         "label": "Crop tops",
+         "href": "/en/catalog/krop-topy/",
+         "image": {
+          "src": "/media/medea-1-0-space-azure-1.webp",
+          "width": 749,
+          "height": 962,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Hoodies",
+         "href": "/en/catalog/zhenskie-khudi/",
+         "image": {
+          "src": "/media/killar-1-0-lilac-rift-1.webp",
+          "width": 749,
+          "height": 963,
+          "alt": ""
+         }
+        }
+       ]
+      },
+      {
+       "label": "Men",
+       "items": [
+        {
+         "label": "All men’s",
+         "href": "/en/catalog/muzhskaya-odezhda/"
+        },
+        {
+         "label": "Jerseys",
+         "href": "/en/catalog/jersey-mujskie/",
+         "image": {
+          "src": "/media/aten-1-0-dp-edf-1.webp",
+          "width": 941,
+          "height": 1210,
+          "alt": ""
+         }
+        },
+        {
+         "label": "T-shirts",
+         "href": "/en/catalog/muzhskie-futbolki/",
+         "image": {
+          "src": "/media/midas-1-1-rust-1.webp",
+          "width": 941,
+          "height": 1210,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Trousers",
+         "href": "/en/catalog/muzhskie-bryuki/",
+         "image": {
+          "src": "/media/hunker-1-0-black-1.webp",
+          "width": 940,
+          "height": 1207,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Coats",
+         "href": "/en/catalog/muzhskie-palto/",
+         "image": {
+          "src": "/media/nemeus-1-0-1.webp",
+          "width": 940,
+          "height": 1207,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Sweatshirts",
+         "href": "/en/catalog/muzhskie-svitshoty/",
+         "image": {
+          "src": "/media/odas-beta-black-1.webp",
+          "width": 749,
+          "height": 963,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Tank tops",
+         "href": "/en/catalog/muzhskie-mayki/",
+         "image": {
+          "src": "/media/asaro-1-0-black-1.webp",
+          "width": 749,
+          "height": 962,
+          "alt": ""
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "orbit",
+     "title": "Orbit",
+     "text": "Spin the ring and pick a module.",
+     "filters": [
+      {
+       "label": "All modules"
+      },
+      {
+       "label": "Cyberflex",
+       "method": "Cyberflex"
+      },
+      {
+       "label": "Neoriental",
+       "method": "Neoriental"
+      }
+     ],
+     "products": [
+      "nemeus-1-0-black",
+      "apollo-1-0-bronze",
+      "ogiwara-1-0-hayashi-grey",
+      "aten-1-0-dp-edf",
+      "astrea-1-0-chernyy",
+      "nemiro-1-1-sunrise-black",
+      "nemeus-1-0-moon-dust",
+      "kali-1-0-black",
+      "killar_1_0_rust",
+      "nakamura-1-0-hayashi-grey",
+      "hunker-1-0-black"
+     ]
+    },
+    {
+     "type": "methods",
+     "title": "Clothing lines",
+     "items": [
+      {
+       "name": "Cyberflex",
+       "text": "The Matrix and cyberpunk, with a dose of biker culture and Y2K, made for the street.",
+       "href": "/en/catalog/cyberflex/",
+       "image": {
+        "src": "/media/nemeus-1-0-black-1.webp",
+        "width": 941,
+        "height": 1210,
+        "alt": ""
+       }
+      },
+      {
+       "name": "Neoriental",
+       "text": "Eastern cultural codes and oriental futurism, tuned to the modern city.",
+       "href": "/en/catalog/neoriental/",
+       "image": {
+        "src": "/media/ogiwara-1-0-hayashi-grey-1.webp",
+        "width": 940,
+        "height": 1207,
+        "alt": ""
+       }
+      },
+      {
+       "name": "Equipment",
+       "text": "Accessories and gear that add function or sharpen the look.",
+       "href": "/en/catalog/equipment/",
+       "image": {
+        "src": "/media/kali-1-0-black-1.webp",
+        "width": 940,
+        "height": 1207,
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "type": "rarity",
+     "title": "Rarity levels",
+     "text": "It measures quality and complexity. It is not a price tag for the sake of hype.",
+     "link": {
+      "label": "How the levels work",
+      "href": "/en/service/codex/system/#rarity"
+     },
+     "levels": [
+      {
+       "level": "base",
+       "text": "The foundation. Proven materials and fit, larger runs, an accessible price.",
+       "products": [
+        "kali-1-0-black"
+       ]
+      },
+      {
+       "level": "rare",
+       "text": "Rare materials, construction and prints. Limited run, mid-range price.",
+       "products": [
+        "apollo-1-0-black",
+        "hunker-1-0-black",
+        "nemiro-1-1-sunrise-black"
+       ]
+      },
+      {
+       "level": "epic",
+       "text": "Premium tier. One-of-a-kind materials, cuts and prints, modularity and a small run.",
+       "products": [
+        "nemeus-1-0-black",
+        "ogiwara-1-0-hayashi-grey",
+        "nakamura-1-0-hayashi-grey",
+        "astrea-1-0-chernyy",
+        "killar_1_0_rust",
+        "midas_1_1_rust"
+       ]
+      },
+      {
+       "level": "collab",
+       "text": "One-off drops with artists and brands.",
+       "products": [
+        "aten-1-0-dp-edf"
+       ]
+      },
+      {
+       "level": "legend",
+       "text": "Luxury tier. Single pieces made to order, where clothing meets technology and art.",
+       "products": [
+        "apollo-1-0-bronze",
+        "nemeus-1-0-moon-dust"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "blog",
+     "title": "Blog",
+     "link": {
+      "label": "All articles",
+      "href": "/en/blog/"
+     },
+     "lead": {
+      "href": "/en/blog/kategoriya-2/kiberpank-estetika-i-populyarnost/",
+      "title": "Cyberpunk clothing: the look and why it stuck",
+      "text": "Why it is a practical philosophy, not a one-season trend.",
+      "category": "Style and trends",
+      "group": 2,
+      "image": {
+       "src": "/media/blog-cyberpunk-wide.webp",
+       "width": 1050,
+       "height": 1062,
+       "alt": "Woman with a silver bob against a city at night"
+      },
+      "focus": "50% 22%"
+     },
+     "items": [
+      {
+       "href": "/en/blog/kategoriya-2/techwear-odezhda-budushchego/",
+       "title": "Techwear: clothing of the future",
+       "text": "We live among neural networks and smartphones, yet we still get soaked in icy rain. Techwear sets out to fix that.",
+       "category": "Style and trends",
+       "group": 2,
+       "image": {
+        "src": "/media/blog-techwear-odezhda-budushchego.webp",
+        "width": 1054,
+        "height": 924,
+        "alt": ""
+       },
+       "focus": "50% 0"
+      },
+      {
+       "href": "/en/blog/kategoriya-1/packaging-protocol/",
+       "title": "Packaging protocol",
+       "text": "Why InSystemOut packaging is more than a bag: it’s a reusable shopper and a thermal bag.",
+       "category": "Materials",
+       "group": 1,
+       "image": {
+        "src": "/media/blog-packaging-protocol.webp",
+        "width": 894,
+        "height": 790,
+        "alt": ""
+       },
+       "focus": "50% 20%"
+      },
+      {
+       "href": "/en/blog/kategoriya-2/printsip-mnogosloynosti-v-odezhde-ecwcs/",
+       "title": "ECWCS: the logic of layering",
+       "text": "Why the military ECWCS concept breaks down in the city, and what proper layering looks like.",
+       "category": "Style and trends",
+       "group": 2,
+       "image": {
+        "src": "/media/blog-ecwcs-kit.webp",
+        "width": 768,
+        "height": 632,
+        "alt": ""
+       },
+       "focus": "50% 50%"
+      }
+     ]
+    },
+    {
+     "type": "about",
+     "title": "Alternative present",
+     "items": [
+      {
+       "title": "Clothing as a system",
+       "text": "A module is any InSystemOut piece. A plugin is a detachable part: a sleeve, a hood, a pocket. You put the set together yourself."
+      },
+      {
+       "title": "A lab in Krasnodar",
+       "text": "All design and development happens here. Some pieces we sew ourselves, others are made at partner factories under our supervision."
+      },
+      {
+       "title": "Worldwide delivery",
+       "text": "Order on this site, straight from the people who design the clothes.",
+       "link": {
+        "label": "Delivery terms",
+        "href": "/en/service/codex/order/#delivery"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "sizes",
+   "path": "/sizes/",
+   "meta": {
+    "title": "Size chart — InSystemOut",
+    "description": "InSystemOut size charts for men, women and unisex pieces: height, chest, waist and hips in centimetres. How to measure yourself.",
+    "index": true
+   },
+   "blocks": [
+    {
+     "type": "sizes",
+     "title": "Size chart",
+     "text": "Check your measurements against the chart. All body measurements are in centimetres.",
+     "tables": [
+      {
+       "label": "Men",
+       "columns": [
+        "Size",
+        "Height",
+        "Chest",
+        "Waist",
+        "Hips"
+       ],
+       "rows": [
+        [
+         "XS",
+         "180",
+         "87",
+         "73",
+         "88"
+        ],
+        [
+         "S",
+         "180",
+         "93",
+         "79",
+         "93"
+        ],
+        [
+         "M",
+         "180",
+         "99",
+         "85",
+         "98"
+        ],
+        [
+         "L",
+         "180",
+         "104",
+         "90",
+         "103"
+        ],
+        [
+         "XL",
+         "180",
+         "109",
+         "95",
+         "108"
+        ],
+        [
+         "2XL",
+         "180",
+         "115",
+         "101",
+         "113"
+        ],
+        [
+         "3XL",
+         "180",
+         "121",
+         "107",
+         "118"
+        ]
+       ],
+       "notes": []
+      },
+      {
+       "label": "Women",
+       "columns": [
+        "Size",
+        "Height",
+        "Chest",
+        "Waist",
+        "Hips"
+       ],
+       "rows": [
+        [
+         "2XS",
+         "168",
+         "79",
+         "59",
+         "85"
+        ],
+        [
+         "XS",
+         "168",
+         "83",
+         "63",
+         "89"
+        ],
+        [
+         "S",
+         "168",
+         "87",
+         "67",
+         "93"
+        ],
+        [
+         "M",
+         "168",
+         "92",
+         "72",
+         "98"
+        ],
+        [
+         "L",
+         "168",
+         "97",
+         "77",
+         "103"
+        ],
+        [
+         "XL",
+         "168",
+         "102",
+         "82",
+         "108"
+        ],
+        [
+         "2XL",
+         "168",
+         "108",
+         "88",
+         "114"
+        ]
+       ],
+       "notes": []
+      },
+      {
+       "label": "Unisex",
+       "columns": [
+        "Size",
+        "Height",
+        "Chest",
+        "Waist",
+        "Hips"
+       ],
+       "rows": [
+        [
+         "XS",
+         "180",
+         "87",
+         "73",
+         "88"
+        ],
+        [
+         "S",
+         "180",
+         "93",
+         "79",
+         "93"
+        ],
+        [
+         "M",
+         "180",
+         "99",
+         "85",
+         "98"
+        ],
+        [
+         "L",
+         "180",
+         "104",
+         "90",
+         "103"
+        ],
+        [
+         "XL",
+         "180",
+         "109",
+         "95",
+         "108"
+        ],
+        [
+         "2XL",
+         "180",
+         "115",
+         "101",
+         "113"
+        ],
+        [
+         "3XL",
+         "180",
+         "121",
+         "107",
+         "118"
+        ]
+       ],
+       "notes": []
+      }
+     ],
+     "how": {
+      "title": "How to measure",
+      "items": [
+       {
+        "title": "Height",
+        "text": "Stand against a wall without shoes and measure from the floor to the top of your head."
+       },
+       {
+        "title": "Chest",
+        "text": "Tape around the fullest part, arms relaxed."
+       },
+       {
+        "title": "Waist",
+        "text": "The narrowest part, do not pull the tape tight."
+       },
+       {
+        "title": "Hips",
+        "text": "The widest part, tape parallel to the floor."
+       }
+      ]
+     }
+    },
+    {
+     "type": "note",
+     "title": "Not sure?",
+     "text": "Write to us, we will help you choose",
+     "action": {
+      "label": "Write to us",
+      "href": "/en/personal/appeals/"
+     }
+    }
+   ]
+  },
+  {
+   "code": "system",
+   "path": "/service/codex/system/",
+   "meta": {
+    "title": "FAQ — InSystemOut",
+    "description": "About the brand, modules and plugins, rarity levels, ordering, sizes and your account.",
+    "index": true
+   },
+   "blocks": [
+    {
+     "type": "pageHead",
+     "title": "FAQ",
+     "nav": [
+      {
+       "label": "FAQ",
+       "href": "/en/service/codex/system/",
+       "current": true
+      },
+      {
+       "label": "Orders",
+       "href": "/en/service/codex/order/",
+       "current": false
+      },
+      {
+       "label": "Contact",
+       "href": "/en/service/codex/connection/",
+       "current": false
+      },
+      {
+       "label": "Company",
+       "href": "/en/service/codex/politics/",
+       "current": false
+      }
+     ]
+    },
+    {
+     "type": "questions",
+     "search": {
+      "label": "Search the FAQ",
+      "placeholder": "For example, delivery"
+     },
+     "all": "All questions",
+     "topics": [
+      {
+       "code": "brand",
+       "title": "Brand and concept",
+       "items": [
+        {
+         "question": "What is InSystemOut?",
+         "answer": [
+          {
+           "text": "InSystemOut is a Russian label for technical, concept-driven clothing, built on futurism and game mechanics.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Is this everyday clothing or cosplay?",
+         "answer": [
+          {
+           "text": "It is functional everyday clothing with a futuristic look.",
+           "marker": "none"
+          },
+          {
+           "text": "Our pieces are designed to slot into a normal wardrobe, not to look like a costume.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Who do you design for?",
+         "answer": [
+          {
+           "text": "For people who value original design, technology and practicality.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Where are your clothes made?",
+         "answer": [
+          {
+           "text": "All design and development takes place in our research lab in Krasnodar, Russia.",
+           "marker": "none"
+          },
+          {
+           "text": "Part of the range is made in the lab, part at partner factories under our supervision.",
+           "marker": "none"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "products",
+       "title": "Products and prices",
+       "items": [
+        {
+         "question": "What is the RPG rarity system?",
+         "answer": [
+          {
+           "text": "It ranks our products by complexity and uniqueness, the way video games do.",
+           "marker": "none"
+          },
+          {
+           "text": "Every piece has a class, from basic to exclusive. It sets the complexity of the cut, the materials and the size of the run. The higher the level, the more intricate and unusual the piece.",
+           "marker": "none"
+          },
+          {
+           "title": "Base",
+           "text": "The foundation. Proven materials and fit, larger runs, an accessible price.",
+           "marker": "dot"
+          },
+          {
+           "title": "Rare",
+           "text": "Rare materials, construction and prints. Limited run, mid-range price.",
+           "marker": "dot"
+          },
+          {
+           "title": "Epic",
+           "text": "Premium tier. One-of-a-kind materials, cuts and prints, modularity and a small run.",
+           "marker": "dot"
+          },
+          {
+           "title": "Collab",
+           "text": "One-off drops with artists and brands.",
+           "marker": "dot"
+          },
+          {
+           "title": "Legend",
+           "text": "Luxury tier. Single pieces made to order, where clothing meets technology and art.",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "How do you set your prices?",
+         "answer": [
+          {
+           "text": "The price reflects the real value and complexity of the product. Five things shape it.",
+           "marker": "none"
+          },
+          {
+           "title": "Technical materials",
+           "text": "We are obsessive about sourcing. At each rarity level we look for the best mix of function, comfort and design in its category.",
+           "marker": "dot"
+          },
+          {
+           "title": "Reliable hardware",
+           "text": "YKK zips, Fidlock magnetic buckles, Korean hardware by Woojin Plastic, TPU ziplocks for fabric and more.",
+           "marker": "dot"
+          },
+          {
+           "title": "Our own patterns",
+           "text": "Cuts worked out and tested in our research workshop.",
+           "marker": "dot"
+          },
+          {
+           "title": "Print design",
+           "text": "Our own visual language, with meaning behind the graphics.",
+           "marker": "dot"
+          },
+          {
+           "title": "Limited runs",
+           "text": "We do not mass-produce, which makes every piece more exclusive.",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "What does “modular clothing” mean?",
+         "answer": [
+          {
+           "text": "Our flagship idea, available at the Epic and Legend levels.",
+           "marker": "none"
+          },
+          {
+           "text": "Some of our pieces (modules) have detachable, swappable parts (plugins) that you can buy separately.",
+           "marker": "none"
+          },
+          {
+           "text": "These may only be open to accounts with a high access level.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "What are a “module”, a “plugin” and a “line”?",
+         "answer": [
+          {
+           "text": "They are terms from our universe.",
+           "marker": "none"
+          },
+          {
+           "title": "Module",
+           "text": "Any InSystemOut piece: a jacket, trousers, a T-shirt.",
+           "marker": "dot"
+          },
+          {
+           "title": "Plugin",
+           "text": "A detachable part for customising: a sleeve, a hood, a pocket.",
+           "marker": "dot"
+          },
+          {
+           "title": "Line",
+           "text": "A set of design rules that defines the style. The main lines are Cyberflex (urban cyberpunk) and Neoriental (Eastern futurism).",
+           "marker": "dot"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "ordering",
+       "title": "Orders and sizes",
+       "items": [
+        {
+         "question": "How do I find the right size?",
+         "answer": [
+          {
+           "text": "The surest way: take a similar piece that fits you well, measure it and compare it with the size chart on the product page.",
+           "marker": "none"
+          },
+          {
+           "text": "If you know your body measurements, go by your usual S/M/L in our size chart.",
+           "marker": "none"
+          },
+          {
+           "text": "Not sure? Write to us and we’ll help.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Which payment methods do you accept?",
+         "answer": [
+          {
+           "text": "We accept Visa, Mastercard, American Express, Apple Pay, Google Pay and Link. Payments are handled by Stripe.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "What is the difference between a pre-order and a made-to-order piece?",
+         "answer": [
+          {
+           "text": "A pre-order secures a piece from an upcoming limited drop before its official release.",
+           "marker": "none"
+          },
+          {
+           "text": "Made to order means a unique piece sewn just for you.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Can I cancel or change my order?",
+         "answer": [
+          {
+           "text": "Yes, until it is handed to the courier. Contact support with your order number.",
+           "marker": "none"
+          },
+          {
+           "text": "This does not apply to made-to-order pieces.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Where do you deliver?",
+         "answer": [
+          {
+           "text": "All over Russia and worldwide.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "How much is delivery and how long does it take?",
+         "answer": [
+          {
+           "text": "Delivery within Russia is calculated automatically at checkout.",
+           "marker": "none"
+          },
+          {
+           "text": "For international orders you see the cost at checkout, before you pay.",
+           "marker": "none"
+          },
+          {
+           "text": "Once it ships, you get a tracking number with detailed timing.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Can I return or exchange an item?",
+         "answer": [
+          {
+           "text": "Yes, within 14 days of receiving it. The item must be unworn, in saleable condition and with its tags on.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Who pays for return shipping?",
+         "answer": [
+          {
+           "text": "If the item is faulty, we do. In all other cases, the buyer does.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "How soon will I get my money back?",
+         "answer": [
+          {
+           "text": "Within 10 working days after we receive and check the returned item.",
+           "marker": "none"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "account",
+       "title": "Account and feedback",
+       "items": [
+        {
+         "question": "Why create an account?",
+         "answer": [
+          {
+           "text": "Registered users can:",
+           "marker": "none"
+          },
+          {
+           "text": "Earn experience and raise your access level",
+           "marker": "dot"
+          },
+          {
+           "text": "Buy pieces that are not open to everyone",
+           "marker": "dot"
+          },
+          {
+           "text": "Get a permanent discount and cheat codes",
+           "marker": "dot"
+          },
+          {
+           "text": "See their order history",
+           "marker": "dot"
+          },
+          {
+           "text": "Send feedback on modules straight to the lab through their account",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "Who is a “User”?",
+         "answer": [
+          {
+           "text": "There are no NPC “customers” at InSystemOut. There are Users.",
+           "marker": "none"
+          },
+          {
+           "text": "Each with a handle, a shell and a personality of their own. They do not just wear the clothes. They adapt modules to their own reality and shape our community.",
+           "marker": "none"
+          },
+          {
+           "text": "Welcome, User.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "What are “access level”, “XP” and “cheat codes”?",
+         "answer": [
+          {
+           "text": "We brought video game mechanics into real life and built a loyalty system around them.",
+           "marker": "none"
+          },
+          {
+           "title": "Access level",
+           "text": "Your rank in the InSystemOut ecosystem. A high rank lets you buy rare pieces closed to others, hear about new drops first and get a permanent personal discount.",
+           "marker": "dot"
+          },
+          {
+           "title": "Experience (XP)",
+           "text": "Points for purchases and activity. XP raises your access level.",
+           "marker": "dot"
+          },
+          {
+           "title": "Cheat code",
+           "text": "Secret promo codes we hide in our content and social media or give out for special achievements. They unlock hidden bonuses: a discount, free delivery or a gift with your order.",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "Where can I ask something that isn’t here?",
+         "answer": [
+          {
+           "text": "Send a support request from your account or message us on VK or Telegram. The links are at the bottom of this page.",
+           "marker": "none"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Mission",
+     "text": "Log in to read this section.",
+     "action": {
+      "label": "Log in",
+      "href": "/en/personal/"
+     }
+    },
+    {
+     "type": "ask",
+     "title": "Still have a question?",
+     "items": [
+      {
+       "name": "Support requests",
+       "text": "In your account",
+       "href": "/en/personal/appeals/"
+      },
+      {
+       "name": "Instagram",
+       "text": "in.system.out",
+       "href": "https://www.instagram.com/in.system.out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "order",
+   "path": "/service/codex/order/",
+   "meta": {
+    "title": "Orders, delivery and returns — InSystemOut",
+    "description": "How to order and pay, delivery times and cost, exchanges and returns, pre-orders and made-to-order pieces.",
+    "index": true
+   },
+   "blocks": [
+    {
+     "type": "pageHead",
+     "title": "Orders",
+     "text": "From cart to parcel: how to order, pay, receive and return.",
+     "nav": [
+      {
+       "label": "FAQ",
+       "href": "/en/service/codex/system/",
+       "current": false
+      },
+      {
+       "label": "Orders",
+       "href": "/en/service/codex/order/",
+       "current": true
+      },
+      {
+       "label": "Contact",
+       "href": "/en/service/codex/connection/",
+       "current": false
+      },
+      {
+       "label": "Company",
+       "href": "/en/service/codex/politics/",
+       "current": false
+      }
+     ]
+    },
+    {
+     "type": "facts",
+     "label": "Orders at a glance",
+     "items": [
+      {
+       "name": "Worldwide delivery",
+       "value": "7–30 days",
+       "text": "CDEK Global, cost shown at checkout"
+      },
+      {
+       "name": "Returns",
+       "value": "14 days",
+       "text": "from the day you receive the parcel"
+      },
+      {
+       "name": "Pre-order",
+       "value": "30 days max",
+       "text": "calendar days from payment"
+      },
+      {
+       "name": "Made to order",
+       "value": "14–30 days",
+       "text": "working days from payment"
+      }
+     ]
+    },
+    {
+     "type": "topics",
+     "topics": [
+      {
+       "code": "payment",
+       "title": "Ordering and payment",
+       "lead": "You need an account. It is where you pay and find your orders.",
+       "action": {
+        "label": "Go to checkout",
+        "href": "/en/cart/"
+       },
+       "rows": [
+        {
+         "title": "How to order",
+         "items": [
+          {
+           "text": "Add items to your cart, log in and fill in your details at checkout.",
+           "marker": "number"
+          },
+          {
+           "text": "Choose delivery and payment. Tick the box if you’d like a call from us.",
+           "marker": "number"
+          },
+          {
+           "text": "Wait for a confirmation by email or text. Nothing yet? Check your spam folder.",
+           "marker": "number"
+          },
+          {
+           "text": "Pay at checkout through Stripe, or later in your account under “Orders”.",
+           "marker": "number"
+          }
+         ],
+         "scale": [],
+         "note": "If we need to check something, we’ll contact you. Without a reply within 48 hours, the order may be changed or cancelled."
+        },
+        {
+         "title": "Ways to pay",
+         "items": [
+          {
+           "text": "Visa, Mastercard and American Express cards.",
+           "marker": "dot"
+          },
+          {
+           "text": "Apple Pay, Google Pay and Link.",
+           "marker": "dot"
+          },
+          {
+           "text": "Company invoice: ask for it in the order comments.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Payment failed",
+         "text": "Try again from your account. Still stuck? Send a support request with your order number and a short description. We’ll send a new link or instructions.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "Talk to us",
+         "text": "We reply by email and on social media Mon–Fri, 11:00–20:00 (Moscow time). Orders paid on weekends and holidays are processed on working days. Urgent? Call +7 918 367-71-03.",
+         "items": [],
+         "scale": []
+        }
+       ]
+      },
+      {
+       "code": "delivery",
+       "title": "Delivery",
+       "lead": "We deliver across Russia and worldwide.",
+       "action": {
+        "label": "Find your piece",
+        "href": "/en/catalog/"
+       },
+       "rows": [
+        {
+         "title": "Delivery options",
+         "text": "You choose the method at checkout.",
+         "items": [
+          {
+           "text": "Russia: CDEK courier to your door or a CDEK pickup point.",
+           "marker": "dot"
+          },
+          {
+           "text": "CIS and worldwide: CDEK Global.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Delivery times",
+         "items": [],
+         "scale": [
+          {
+           "name": "Russia, CDEK",
+           "value": "3–15 days",
+           "from": 10,
+           "to": 50
+          },
+          {
+           "name": "CIS, CDEK Global",
+           "value": "5–20 days",
+           "from": 16.666666666666664,
+           "to": 66.66666666666666
+          },
+          {
+           "name": "Worldwide, CDEK Global",
+           "value": "7–30 days",
+           "from": 23.333333333333332,
+           "to": 100
+          }
+         ],
+         "note": "These are estimates and depend on your address and delivery method. The courier confirms the details."
+        },
+        {
+         "title": "Cost",
+         "items": [
+          {
+           "text": "Within Russia: from 300 ₽. The exact amount is calculated at checkout.",
+           "marker": "dot"
+          },
+          {
+           "text": "Abroad: the CDEK Global rate for your country is shown at checkout, before you pay.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Tracking",
+         "text": "Once your order ships, the courier’s tracking number arrives by email.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "When it arrives",
+         "text": "Check the quantity, the contents and the packaging. Goods accepted without remarks on delivery count as properly handed over.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "Outside Russia",
+         "text": "Customs duties and taxes may apply. They follow your country’s rules and are paid by the recipient.",
+         "items": [],
+         "scale": []
+        }
+       ]
+      },
+      {
+       "code": "returns",
+       "title": "Exchanges and returns",
+       "lead": "You have 14 days from receiving the parcel to return an item.",
+       "action": {
+        "label": "Start a return",
+        "href": "/en/personal/appeals/"
+       },
+       "rows": [
+        {
+         "title": "How to return",
+         "items": [
+          {
+           "text": "Send a request from your account: Support requests, New, Exchange/Return. Give an email for the reply and describe the situation.",
+           "marker": "number"
+          },
+          {
+           "text": "We’ll send you the address, shipping options and a list of what to enclose.",
+           "marker": "number"
+          },
+          {
+           "text": "Pack the item in its original packaging with all tags and labels.",
+           "marker": "number"
+          },
+          {
+           "text": "Ship it without cash on delivery and tell us the tracking number.",
+           "marker": "number"
+          },
+          {
+           "text": "Wait for the check: 1–3 working days after it reaches our warehouse. We’ll then tell you about the refund or the exchange order.",
+           "marker": "number"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "What we accept",
+         "text": "Items with no signs of wear, washing or odours, with tags, seals and labels, in the original packaging.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "What we can’t accept",
+         "items": [
+          {
+           "text": "items that were worn or washed, stained or snagged;",
+           "marker": "dot"
+          },
+          {
+           "text": "items with tags or labels cut off;",
+           "marker": "dot"
+          },
+          {
+           "text": "items that smell of cosmetics or perfume;",
+           "marker": "dot"
+          },
+          {
+           "text": "made-to-order pieces and gift cards, unless a manufacturing defect is confirmed.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Who pays for shipping",
+         "items": [
+          {
+           "text": "Exchange or return of an item without defects: the buyer.",
+           "marker": "dot"
+          },
+          {
+           "text": "Confirmed defect or wrong item: InSystemOut. We’ll send instructions.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Exchanges",
+         "text": "We handle it as a return plus a new purchase in the size or version you need. It is quicker and the timing is clearer. If the item is in stock, we can help reserve it while your return is on its way.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "Refunds",
+         "text": "We refund the way you paid, within 10 working days of accepting the item at our warehouse. Your bank may take longer to credit it.",
+         "items": [],
+         "scale": [],
+         "note": "If we find signs of wear or something is missing, the refund may be reduced in line with the loss in value. In disputed cases the item goes back to the sender."
+        },
+        {
+         "title": "Faulty or wrong item",
+         "items": [
+          {
+           "text": "Take photos or a video of the problem.",
+           "marker": "number"
+          },
+          {
+           "text": "Send a request from your account or reply to the confirmation email with your order number.",
+           "marker": "number"
+          },
+          {
+           "text": "Wait for instructions. We’ll send a label or an address.",
+           "marker": "number"
+          }
+         ],
+         "scale": [],
+         "note": "Once the defect is confirmed, we refund the item and shipping both ways or replace it. You choose."
+        },
+        {
+         "title": "From another country",
+         "text": "We accept returns from abroad. Mark the parcel “Returned goods” to avoid extra customs charges.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "Pre-orders and made to order",
+         "items": [
+          {
+           "text": "Pre-orders follow the usual rules: 14 days from receipt.",
+           "marker": "dot"
+          },
+          {
+           "text": "Made-to-order pieces have limited terms, described in their own section.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        }
+       ]
+      },
+      {
+       "code": "pre-order",
+       "title": "Pre-order",
+       "lead": "You pay for a piece from an upcoming drop in advance, and we ship it as soon as it reaches the warehouse.",
+       "action": {
+        "label": "Open the catalog",
+        "href": "/en/catalog/"
+       },
+       "rows": [
+        {
+         "title": "How it works",
+         "items": [
+          {
+           "text": "Pre-orders are open to every account.",
+           "marker": "dot"
+          },
+          {
+           "text": "Mostly these are Base, Rare and Collab pieces.",
+           "marker": "dot"
+          },
+          {
+           "text": "You pay in full when you order.",
+           "marker": "dot"
+          },
+          {
+           "text": "We ship as soon as it reaches the warehouse.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Timing",
+         "text": "Roughly up to 30 calendar days from order and payment. The exact date depends on the drop schedule and logistics.",
+         "items": [],
+         "scale": [],
+         "note": "If there is a serious delay on our side, we’ll tell you and you can choose: wait or get your money back."
+        },
+        {
+         "title": "If your order includes items in stock",
+         "items": [
+          {
+           "text": "Items in the warehouse ship right away, on the usual schedule.",
+           "marker": "dot"
+          },
+          {
+           "text": "The pre-order ships separately once it arrives.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "Delivery terms and cost for a split order are shown at checkout."
+        },
+        {
+         "title": "Returning a pre-order",
+         "text": "The usual rules apply: 14 days from receipt, no signs of wear, washing or odours, with tags, labels and packaging.",
+         "items": [],
+         "scale": []
+        }
+       ]
+      },
+      {
+       "code": "made-to-order",
+       "title": "Made to order",
+       "lead": "We sew the piece just for you, at your request and to your choices. Without your order it would not exist.",
+       "action": {
+        "label": "Ask us",
+        "href": "/en/personal/appeals/"
+       },
+       "rows": [
+        {
+         "title": "When it’s available",
+         "items": [
+          {
+           "text": "for the Epic and Legend levels;",
+           "marker": "dot"
+          },
+          {
+           "text": "for modular configurations and plugins;",
+           "marker": "dot"
+          },
+          {
+           "text": "once your account reaches a certain access level.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "You can choose modules, plugins and configuration where the model allows it."
+        },
+        {
+         "title": "How to spot it",
+         "items": [
+          {
+           "text": "the product button says “Made to order”;",
+           "marker": "dot"
+          },
+          {
+           "text": "a window with the rules opens when you add it to the cart;",
+           "marker": "dot"
+          },
+          {
+           "text": "the item is marked separately at checkout.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "By agreeing to the rules you accept the special production and no-return terms."
+        },
+        {
+         "title": "Production time",
+         "text": "Roughly 14 to 30 working days from payment, depending on our workload.",
+         "items": [],
+         "scale": [],
+         "note": "If we’re late, we’ll tell you and you can choose: wait or get your money back."
+        },
+        {
+         "title": "Cancelling",
+         "text": "Once paid, a made-to-order piece can’t be cancelled by the buyer. It is made for you and can’t be sold to someone else without a loss.",
+         "items": [],
+         "scale": [],
+         "note": "Exceptions: cases expressly provided for by Russian law, and a serious delay on our side when we offer a refund ourselves. Once production starts, “I changed my mind” or “my plans changed” is no longer grounds to cancel."
+        },
+        {
+         "title": "Returns and exchanges",
+         "text": "A piece without defects can’t be returned or exchanged. A return is possible if we confirm:",
+         "items": [
+          {
+           "text": "a manufacturing defect in the materials or hardware;",
+           "marker": "dot"
+          },
+          {
+           "text": "damage that happened before you received it;",
+           "marker": "dot"
+          },
+          {
+           "text": "another significant fault;",
+           "marker": "dot"
+          },
+          {
+           "text": "a mismatch with your order: model, size, contents, agreed elements and plugins.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "Defects are covered by the same rules and warranty as all InSystemOut pieces."
+        },
+        {
+         "title": "What is not a defect",
+         "items": [
+          {
+           "text": "you don’t like the colour, style, silhouette or fit;",
+           "marker": "dot"
+          },
+          {
+           "text": "it fits looser or tighter than you expected;",
+           "marker": "dot"
+          },
+          {
+           "text": "you pictured it differently.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Size and fit",
+         "text": "Before ordering, check the size chart, the description and the fit: oversize, regular or slim. Choosing the size is the buyer’s responsibility. If the piece matches the stated measurements, a fit you didn’t expect is not grounds for a return.",
+         "items": [],
+         "scale": [],
+         "note": "Not sure? Write to us before you order and we’ll help you choose."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "connection",
+   "path": "/service/codex/connection/",
+   "meta": {
+    "title": "Contact — InSystemOut",
+    "description": "InSystemOut email, phone and social media. For stockists, partners and applicants.",
+    "index": true
+   },
+   "blocks": [
+    {
+     "type": "pageHead",
+     "title": "Contact",
+     "text": "Write any time. Outside working hours we reply on the next working day.",
+     "nav": [
+      {
+       "label": "FAQ",
+       "href": "/en/service/codex/system/",
+       "current": false
+      },
+      {
+       "label": "Orders",
+       "href": "/en/service/codex/order/",
+       "current": false
+      },
+      {
+       "label": "Contact",
+       "href": "/en/service/codex/connection/",
+       "current": true
+      },
+      {
+       "label": "Company",
+       "href": "/en/service/codex/politics/",
+       "current": false
+      }
+     ]
+    },
+    {
+     "type": "facts",
+     "label": "Get in touch",
+     "items": [
+      {
+       "name": "Customer support",
+       "value": "insystemout@yandex.ru",
+       "text": "Mon–Fri, 11:00–20:00 (Moscow time)",
+       "href": "mailto:insystemout@yandex.ru"
+      },
+      {
+       "name": "Phone",
+       "value": "+7 918 367-71-03",
+       "text": "Urgent order and delivery questions, during working hours",
+       "href": "tel:+79183677103"
+      },
+      {
+       "name": "Your account",
+       "value": "Support requests",
+       "text": "Your conversation stays in your account",
+       "href": "/en/personal/appeals/"
+      },
+      {
+       "name": "Follow us",
+       "value": "Instagram",
+       "text": "in.system.out",
+       "href": "https://www.instagram.com/in.system.out"
+      }
+     ]
+    },
+    {
+     "type": "topics",
+     "topics": [
+      {
+       "code": "distributors",
+       "title": "Stockists",
+       "lead": "We are looking for stores that understand drops and present clothes with care.",
+       "action": {
+        "label": "Send an email",
+        "href": "mailto:insystemout@yandex.ru"
+       },
+       "rows": [
+        {
+         "title": "Who we’re looking for",
+         "items": [
+          {
+           "text": "Concept stores, select boutiques, strong online retailers.",
+           "marker": "dot"
+          },
+          {
+           "text": "Teams used to working with drops and limited runs.",
+           "marker": "dot"
+          },
+          {
+           "text": "Partners who share and respect our approach and take care with presentation.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "What to include",
+         "text": "If you’d like to work with us, send us an email with:",
+         "items": [
+          {
+           "text": "your region or regions;",
+           "marker": "dot"
+          },
+          {
+           "text": "the type of store;",
+           "marker": "dot"
+          },
+          {
+           "text": "links to your storefront, site and social media;",
+           "marker": "dot"
+          },
+          {
+           "text": "rough volume and launch date.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        }
+       ]
+      },
+      {
+       "code": "partnership",
+       "title": "Partnerships",
+       "lead": "We’re open to joint projects, collaborations and one-offs. If your idea makes Homo sapiens smarter and better looking, we’re on the same wavelength.",
+       "action": {
+        "label": "Fill in the form",
+        "href": "https://insystemout.com/auth/"
+       },
+       "rows": [
+        {
+         "title": "Formats",
+         "items": [
+          {
+           "text": "Collaborations (Collab rarity): co-branded modules, capsules, accessories and plugins in limited drops.",
+           "marker": "dot"
+          },
+          {
+           "text": "Content and media: campaigns, lookbooks, video and music, immersive stories with cheat codes and ideas from the Codex.",
+           "marker": "dot"
+          },
+          {
+           "text": "Events and spaces: pop-ups, installations, art shows, performances, talks and workshops.",
+           "marker": "dot"
+          },
+          {
+           "text": "Technology and materials: sustainable fabrics, engineered details, experiments with fit and ventilation. No “magic”, only solutions that can be tested.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Who we’re looking for",
+         "items": [
+          {
+           "text": "Brands, artists and spaces close to a sci-fi look and to sustainable values.",
+           "marker": "dot"
+          },
+          {
+           "text": "Partners who can work with drops and limited runs.",
+           "marker": "dot"
+          },
+          {
+           "text": "Teams with a strong visual culture and production ethics.",
+           "marker": "dot"
+          },
+          {
+           "text": "Venues our audience will recognise as their own.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "What to put in your request",
+         "items": [
+          {
+           "text": "the idea and the goal;",
+           "marker": "dot"
+          },
+          {
+           "text": "format: capsule, plugin, event, content;",
+           "marker": "dot"
+          },
+          {
+           "text": "line (Cyberflex or Neoriental) and the modules you have in mind;",
+           "marker": "dot"
+          },
+          {
+           "text": "run size and timing;",
+           "marker": "dot"
+          },
+          {
+           "text": "budget and payment model;",
+           "marker": "dot"
+          },
+          {
+           "text": "market and region;",
+           "marker": "dot"
+          },
+          {
+           "text": "work samples and links.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "The form opens once you log in. You can also just write to insystemout@yandex.ru."
+        }
+       ]
+      },
+      {
+       "code": "career",
+       "title": "Careers",
+       "lead": "We’re building InSystemOut as a living system: a brand, a lab and a tool that helps people be smarter, more adaptable and better looking in the real world. For that we need people, not “resources”.",
+       "action": {
+        "label": "Apply",
+        "href": "/en/personal/appeals/"
+       },
+       "rows": [
+        {
+         "title": "Product and clothing",
+         "items": [
+          {
+           "text": "fashion designers (modular systems, techwear, cyberpunk and futuristic aesthetics).",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Visuals and media",
+         "items": [
+          {
+           "text": "graphic designers;",
+           "marker": "dot"
+          },
+          {
+           "text": "photographers, videographers, directors and editors;",
+           "marker": "dot"
+          },
+          {
+           "text": "motion designers;",
+           "marker": "dot"
+          },
+          {
+           "text": "copywriters and storytellers who can work with AI, ideas and brand mythology.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Digital",
+         "items": [
+          {
+           "text": "product designers (UX/UI) and web developers;",
+           "marker": "dot"
+          },
+          {
+           "text": "e-commerce and analytics specialists;",
+           "marker": "dot"
+          },
+          {
+           "text": "developers of internal tools, integrations and automation.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Operations and production",
+         "items": [
+          {
+           "text": "product managers (production, quality control, timing).",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Manufacturing partners",
+         "items": [
+          {
+           "text": "sewing workshops ready for small runs and complex construction;",
+           "marker": "dot"
+          },
+          {
+           "text": "experimental labs for materials and hardware.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "Don’t see your role but feel you could make the system stronger? Write anyway. We think in modules, not job titles."
+        },
+        {
+         "title": "What matters to us",
+         "items": [
+          {
+           "text": "an interest in futurism, systems design and modular thinking;",
+           "marker": "dot"
+          },
+          {
+           "text": "ethical production and respect for the person who will wear the piece;",
+           "marker": "dot"
+          },
+          {
+           "text": "care and responsibility in your work;",
+           "marker": "dot"
+          },
+          {
+           "text": "willingness to work in drops and iterations, for the long haul.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "The format is up for discussion: project work, partnership, part time or full time. Location is not critical. Quality and communication are."
+        },
+        {
+         "title": "How to apply",
+         "text": "Write to us from your account and tell us:",
+         "items": [
+          {
+           "text": "who you are and what you do now;",
+           "marker": "dot"
+          },
+          {
+           "text": "how you see your role at InSystemOut;",
+           "marker": "dot"
+          },
+          {
+           "text": "your country and city;",
+           "marker": "dot"
+          },
+          {
+           "text": "how you’d like to work with us;",
+           "marker": "dot"
+          },
+          {
+           "text": "links to your portfolio, cases and projects;",
+           "marker": "dot"
+          },
+          {
+           "text": "in short, which part of the system you want to take on.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "We read every application. If your profile fits what the current or next drop needs, we’ll get back to you and pick up the conversation."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "politics",
+   "path": "/service/codex/politics/",
+   "meta": {
+    "title": "Company — InSystemOut",
+    "description": "The seller behind InSystemOut and its documents.",
+    "index": false
+   },
+   "blocks": [
+    {
+     "type": "pageHead",
+     "title": "Company",
+     "nav": [
+      {
+       "label": "FAQ",
+       "href": "/en/service/codex/system/",
+       "current": false
+      },
+      {
+       "label": "Orders",
+       "href": "/en/service/codex/order/",
+       "current": false
+      },
+      {
+       "label": "Contact",
+       "href": "/en/service/codex/connection/",
+       "current": false
+      },
+      {
+       "label": "Company",
+       "href": "/en/service/codex/politics/",
+       "current": true
+      }
+     ]
+    },
+    {
+     "type": "facts",
+     "label": "Seller",
+     "items": [
+      {
+       "name": "Company details",
+       "value": "Aleksandr Kolbasov, sole trader (Russia)",
+       "text": ""
+      },
+      {
+       "name": "Tax ID (INN)",
+       "value": "236502893561",
+       "text": ""
+      },
+      {
+       "name": "Registration no. (OGRNIP)",
+       "value": "324237500011861",
+       "text": ""
+      },
+      {
+       "name": "E-mail",
+       "value": "insystemout@yandex.ru",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Terms and privacy policy",
+     "text": "The English versions are being prepared by our lawyer. Until then the Russian originals apply.",
+     "action": {
+      "label": "Open the Russian documents",
+      "href": "/service/codex/politics/"
+     }
+    },
+    {
+     "type": "ask",
+     "title": "Still have a question?",
+     "items": [
+      {
+       "name": "Support requests",
+       "text": "In your account",
+       "href": "/en/personal/appeals/"
+      },
+      {
+       "name": "Instagram",
+       "text": "in.system.out",
+       "href": "https://www.instagram.com/in.system.out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "withdraw",
+   "path": "/withdraw/",
+   "meta": {
+    "title": "Withdraw from contract — InSystemOut",
+    "description": "For buyers in the EU. You can withdraw from an order within 14 days of delivery without giving a reason.",
+    "index": true
+   },
+   "blocks": [
+    {
+     "type": "withdrawal",
+     "title": "Withdraw from contract",
+     "text": "For buyers in the EU. You can withdraw from an order within 14 days of delivery without giving a reason.",
+     "next": {
+      "title": "What happens next",
+      "items": [
+       "We will email a confirmation with the date and time.",
+       "Send the items back within 14 days. The address is in the email.",
+       "We refund you the same way you paid."
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "blog": {
+  "title": "Blog",
+  "lead": "Fabrics, cut and style: how clothing for the city works.",
+  "all": "All posts",
+  "groups": {
+   "1": [
+    "kategoriya-1",
+    "Materials"
+   ],
+   "2": [
+    "kategoriya-2",
+    "Style and trends"
+   ]
+  },
+  "meta": {
+   "title": "Blog — InSystemOut",
+   "description": "Fabrics, cut and style: how clothing for the city works.",
+   "index": true
+  },
+  "action": {
+   "label": "Build your own set",
+   "href": "/en/catalog/"
+  },
+  "items": [
+   {
+    "href": "/en/blog/kategoriya-2/printsip-mnogosloynosti-v-odezhde-ecwcs/",
+    "title": "ECWCS: the logic of layering",
+    "text": "Why the military ECWCS concept breaks down in the city, and what proper layering looks like.",
+    "category": "Style and trends",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-printsip-mnogosloynosti-v-odezhde-ecwcs.webp",
+     "width": 1128,
+     "height": 966,
+     "alt": "A man in the subway pulls a jacket on over a green fleece"
+    },
+    "focus": "50% 45%",
+    "path": "/blog/kategoriya-2/printsip-mnogosloynosti-v-odezhde-ecwcs/",
+    "code": "printsip-mnogosloynosti-v-odezhde-ecwcs",
+    "sections": [
+     {
+      "id": "s0",
+      "body": [
+       {
+        "type": "text",
+        "text": "Year after year, popular articles on layering repeat the same formula: “base layer wicks, fleece warms, membrane protects”. Yet anyone in a big city who has gone down into the subway in that kit after a run at –15 °C knows how it ends: your back is soaked at once, and back outside the wet insulation turns into an ice pack."
+       },
+       {
+        "type": "text",
+        "text": "Here is how layering actually works, why the army’s ECWCS concept breaks down in the city, and how to build a functional modular wardrobe guided by the physics of heat transfer and by air permeability, measured in CFM."
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "title": "Anatomy of a mistake: why the US Army gave up the always-on membrane",
+      "short": "Anatomy of a mistake",
+      "body": [
+       {
+        "type": "text",
+        "text": "Work on the first-generation army system, ECWCS Gen I, began at Natick Labs in the early 1980s. On paper it looked flawless: thick polypropylene underwear, heavy fleece and an outer jacket of three-layer Gore-Tex laminate that soldiers wore all the time."
+       },
+       {
+        "type": "text",
+        "text": "Field exercises in Alaska and Norway proved otherwise. On a hard march with a heavy load a soldier sweats 800 to 1,500 ml an hour. No membrane in the world can pass that much vapour in so little time: moisture condensed on the cold inside of the jacket and ran down into the insulation, and at the first halt the soaked soldiers developed hypothermia."
+       },
+       {
+        "type": "text",
+        "text": "The reform came with the PCU (Protective Combat Uniform) project, led by professional alpinist Marc Twight. Its conclusion became the basis of the ECWCS Gen III standard."
+       },
+       {
+        "type": "quote",
+        "text": "A membrane hardshell is strictly emergency storm protection against rain and wet snow. For everyday wear, the outer layer should be a breathable windproof fabric."
+       }
+      ]
+     },
+     {
+      "id": "s2",
+      "title": "The physics of heat transfer: why the membrane “goes quiet” in the subway",
+      "short": "The physics of heat transfer",
+      "body": [
+       {
+        "type": "text",
+        "text": "Moisture passes through a membrane only because of the difference in vapour pressure (ΔP) and temperature (ΔT) between the inside of the jacket and the street. At –15 °C that difference is huge, and vapour molecules are pushed out."
+       },
+       {
+        "type": "text",
+        "text": "Step into a subway car or a mall at +22 °C and ΔT collapses at once. The force behind diffusion is gone while your warmed-up body keeps sweating. The membrane shuts down, vapour settles as condensation on the inside, and pit zips cool only the shoulder joint, leaving your chest and back in a greenhouse."
+       }
+      ]
+     },
+     {
+      "id": "s3",
+      "title": "Air permeability, CFM: the hidden side of comfort",
+      "short": "Air permeability, CFM",
+      "body": [
+       {
+        "type": "text",
+        "text": "What matters most for comfort on the move is the fabric’s air permeability in CFM (cubic feet of air through a square foot of fabric per minute):"
+       },
+       {
+        "type": "scale",
+        "items": [
+         {
+          "name": "Hardshell (membrane)",
+          "value": "0–0.5 CFM",
+          "from": 0,
+          "to": 5,
+          "text": "The fabric blocks air convection completely and lets moisture out only by slow molecular diffusion."
+         },
+         {
+          "name": "Wind layer (windshirt / softshell)",
+          "value": "3–10 CFM",
+          "from": 30,
+          "to": 100,
+          "text": "Densely woven fabrics with no film coating (Cordura, ripstop with DWR). They stop 90% of the wind but let through just enough air to carry excess vapour away by convection, which is dozens of times faster than diffusion."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s4",
+      "title": "The official ECWCS Gen III layers",
+      "short": "Seven layers of Gen III",
+      "body": [
+       {
+        "type": "text",
+        "text": "In the ECWCS Gen III standard each level solves exactly one physical task:"
+       },
+       {
+        "type": "layers",
+        "labels": {
+         "job": "What it does",
+         "city": "In the city"
+        },
+        "items": [
+         {
+          "no": "I",
+          "name": "Light-Weight",
+          "material": "Polartec Power Dry Silkweight (100% polyester)",
+          "job": "Draws sweat off the skin and spreads it over the surface",
+          "city": "An everyday synthetic T-shirt with no spandex"
+         },
+         {
+          "no": "II",
+          "name": "Mid-Weight",
+          "material": "Polartec Power Grid waffle fleece",
+          "job": "Air channels in the grid: insulation at minimum weight",
+          "city": "A technical long sleeve for cool weather"
+         },
+         {
+          "no": "III",
+          "name": "High-Loft",
+          "material": "Polartec Thermal Pro high-loft fleece",
+          "job": "Holds as much still air as possible",
+          "city": "A warm fleece for hard frost"
+         },
+         {
+          "no": "IV",
+          "name": "Wind Jacket",
+          "material": "Calendered nylon with no membrane (CFM ~5–8)",
+          "job": "Slows the wind while vapour still escapes by convection",
+          "city": "An ultralight windbreaker over a base layer or fleece"
+         },
+         {
+          "no": "V",
+          "name": "Soft Shell",
+          "material": "Stretch polyamide twill with a DWR finish",
+          "job": "Resists rain, snow and abrasion while staying highly breathable",
+          "city": "Your main jacket and trousers for 80% of the season"
+         },
+         {
+          "no": "VI",
+          "name": "Wet Weather",
+          "material": "2-layer Gore-Tex Paclite with taped seams",
+          "job": "A complete barrier to liquid water (hydrostatic head >20,000 mm)",
+          "city": "A packable emergency raincoat to keep in your backpack"
+         },
+         {
+          "no": "VII",
+          "name": "Extreme Cold",
+          "material": "Parka with water-repellent PrimaLoft fill",
+          "job": "The outer cocoon: goes over the whole set and pushes the dew point out",
+          "city": "A straight-cut winter parka for standing still in the cold"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s5",
+      "title": "The outer cocoon: why insulation goes on top",
+      "short": "The outer cocoon",
+      "body": [
+       {
+        "type": "text",
+        "text": "The classic city mistake is hiding bulky insulation under a slim membrane raincoat. In ECWCS, Level VII goes on over the whole set."
+       },
+       {
+        "type": "text",
+        "text": "The reason is the dew point, the temperature at which vapour condenses into water. By throwing water-repellent PrimaLoft over a softshell you push the condensation front outwards. Siliconised microfibres don’t absorb water, so they keep you warm while the base layers dry underneath."
+       }
+      ]
+     },
+     {
+      "id": "s6",
+      "title": "Adapting it to the city: InSystemOut’s rules of modular layering",
+      "short": "Rules for the city",
+      "body": [
+       {
+        "type": "text",
+        "text": "In the city, seven army layers are too many. For comfort between street, subway and office, InSystemOut builds a modular wardrobe on four rules:"
+       },
+       {
+        "type": "steps",
+        "items": [
+         {
+          "name": "A dry synthetic foundation",
+          "text": "No cotton in the base layer: it holds up to 25% moisture and conducts heat 20 times faster. Avoid more than 5% elastane too, as polyurethane threads hold water. The first layer is built on water-repellent fibres."
+         },
+         {
+          "name": "Fleece plus softshell instead of a sealed membrane",
+          "text": "In dry frost, Cyberflex style rests on a breathable mid layer and a windproof softshell. Outside the fabric cuts the wind; in the subway it releases vapour with no clammy condensation."
+         },
+         {
+          "name": "The chimney effect",
+          "text": "InSystemOut’s functional jackets and coats always have a two-way zip. Open it 20 cm from the bottom and air streams up along your back, cooling you at once without taking anything off."
+         },
+         {
+          "name": "Jacket sling straps",
+          "text": "Inner shoulder straps let you drop the jacket onto your back in a mall or on transport, so your hands stay free and you don’t overheat."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s7",
+      "title": "Frequently asked questions",
+      "short": "Questions and answers",
+      "body": [
+       {
+        "type": "questions",
+        "items": [
+         {
+          "name": "How do I layer so I neither freeze nor sweat?",
+          "text": "The main rule is to split the functions: the layer on your skin only wicks sweat (synthetic, no cotton), the middle one creates an air cushion (fleece), and the outer one stops the wind (softshell, CFM 3–8). Put on a membrane only in wet weather."
+         },
+         {
+          "name": "Why shouldn’t I wear a cotton T-shirt under a base layer or fleece?",
+          "text": "Cotton soaks up moisture and holds it in the fibres. Once wet it stops insulating and cools on your body, quickly leading to hypothermia even under the warmest jacket."
+         },
+         {
+          "name": "How is ECWCS different from ordinary layering?",
+          "text": "ECWCS isn’t just putting several things on top of each other; it is a strict calculation of how permeable each material is. Duplicate windproof and waterproof films are ruled out, and vapour leaves freely by convection."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "date": "2026-04-02"
+   },
+   {
+    "href": "/en/blog/kategoriya-2/kiberpank-estetika-i-populyarnost/",
+    "title": "Cyberpunk clothing: the look and why it stuck",
+    "text": "Cyberpunk is a precise, uncompromising language for describing the present. Not a one-season trend but a utilitarian philosophy.",
+    "category": "Style and trends",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-kiberpank-estetika-i-populyarnost.webp",
+     "width": 1018,
+     "height": 566,
+     "alt": ""
+    },
+    "focus": "50% 0",
+    "path": "/blog/kategoriya-2/kiberpank-estetika-i-populyarnost/",
+    "code": "kiberpank-estetika-i-populyarnost"
+   },
+   {
+    "href": "/en/blog/kategoriya-2/techwear-odezhda-budushchego/",
+    "title": "Techwear: clothing of the future",
+    "text": "We live among neural networks and smartphones, yet we still get soaked in icy rain. Techwear sets out to fix that.",
+    "category": "Style and trends",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-techwear-odezhda-budushchego.webp",
+     "width": 1054,
+     "height": 924,
+     "alt": ""
+    },
+    "focus": "50% 0",
+    "path": "/blog/kategoriya-2/techwear-odezhda-budushchego/",
+    "code": "techwear-odezhda-budushchego"
+   },
+   {
+    "href": "/en/blog/kategoriya-1/packaging-protocol/",
+    "title": "Packaging protocol",
+    "text": "Why InSystemOut packaging is more than a bag: it’s a reusable shopper and a thermal bag.",
+    "category": "Materials",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-packaging-protocol.webp",
+     "width": 894,
+     "height": 790,
+     "alt": ""
+    },
+    "focus": "50% 20%",
+    "path": "/blog/kategoriya-1/packaging-protocol/",
+    "code": "packaging-protocol"
+   },
+   {
+    "href": "/en/blog/kategoriya-2/Review-Sigyn/",
+    "title": "Why don’t ordinary trousers work in the city? A look at Sigyn 1.0",
+    "text": "Where ordinary clothing loses out in the city, and how Sigyn 1.0 solves it.",
+    "category": "Style and trends",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-review-sigyn.webp",
+     "width": 1018,
+     "height": 564,
+     "alt": ""
+    },
+    "focus": "50% 50%",
+    "path": "/blog/kategoriya-2/Review-Sigyn/",
+    "code": "review-sigyn"
+   },
+   {
+    "href": "/en/blog/kategoriya-1/tkan-cordura/",
+    "title": "CORDURA fabric",
+    "text": "How a fabric for army parachutes became the backbone of techwear, and how to care for it so it lasts for decades.",
+    "category": "Materials",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-tkan-cordura.webp",
+     "width": 1359,
+     "height": 651,
+     "alt": ""
+    },
+    "focus": "50% 50%",
+    "path": "/blog/kategoriya-1/tkan-cordura/",
+    "code": "tkan-cordura"
+   },
+   {
+    "href": "/en/blog/kategoriya-1/tkan-rip-stop/",
+    "title": "Ripstop fabric",
+    "text": "The full manual: how to care for it, what to wear it with and how to tell real reinforced fabric from a fake by touch.",
+    "category": "Materials",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-tkan-rip-stop.webp",
+     "width": 1018,
+     "height": 564,
+     "alt": ""
+    },
+    "focus": "50% 50%",
+    "path": "/blog/kategoriya-1/tkan-rip-stop/",
+    "code": "tkan-rip-stop"
+   },
+   {
+    "href": "/en/blog/kategoriya-1/membrannaya-tkan/",
+    "title": "Membrane fabric",
+    "text": "A leaden sky merges with the concrete. Sleet drives in sideways and turns the streets into a wind tunnel.",
+    "category": "Materials",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-membrannaya-tkan.webp",
+     "width": 1085,
+     "height": 519,
+     "alt": ""
+    },
+    "focus": "50% 0",
+    "path": "/blog/kategoriya-1/membrannaya-tkan/",
+    "code": "membrannaya-tkan"
+   },
+   {
+    "href": "/en/blog/kategoriya-2/futuristicheskiy-stil-odezhdy/",
+    "title": "Futuristic style in clothing",
+    "text": "A style that builds an image of the future through silhouette, materials, colour and detail.",
+    "category": "Style and trends",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-futuristicheskiy-stil-odezhdy.webp",
+     "width": 1018,
+     "height": 564,
+     "alt": ""
+    },
+    "focus": "50% 40%",
+    "path": "/blog/kategoriya-2/futuristicheskiy-stil-odezhdy/",
+    "code": "futuristicheskiy-stil-odezhdy"
+   }
+  ]
+ },
+ "shop": {
+  "contacts": [
+   {
+    "name": "name",
+    "label": "Full name",
+    "autocomplete": "name",
+    "type": "text",
+    "width": "full",
+    "required": true
+   },
+   {
+    "name": "email",
+    "label": "Email",
+    "autocomplete": "email",
+    "type": "email",
+    "width": "half",
+    "required": true
+   },
+   {
+    "name": "phone",
+    "label": "Phone",
+    "autocomplete": "tel",
+    "type": "tel",
+    "width": "half",
+    "required": true,
+    "hint": "Needed by the courier"
+   }
+  ],
+  "countries": [
+   {
+    "code": "us",
+    "label": "United States",
+    "deliveries": [
+     {
+      "code": "cdek-global",
+      "title": "CDEK Global",
+      "text": "7–30 days, tracking number by email",
+      "amount": 29,
+      "fields": [
+       {
+        "name": "street",
+        "label": "Street, house, apartment",
+        "autocomplete": "street-address",
+        "type": "text",
+        "width": "full",
+        "required": true
+       },
+       {
+        "name": "zip",
+        "label": "Postal code",
+        "autocomplete": "postal-code",
+        "type": "text",
+        "width": "third",
+        "required": true
+       },
+       {
+        "name": "city",
+        "label": "City",
+        "autocomplete": "address-level2",
+        "type": "text",
+        "width": "third",
+        "required": true
+       },
+       {
+        "name": "state",
+        "label": "State or region",
+        "autocomplete": "address-level1",
+        "type": "text",
+        "width": "third",
+        "required": false
+       }
+      ],
+      "demo": true
+     }
+    ],
+    "express": [
+     "Apple Pay",
+     "Google Pay",
+     "Link"
+    ],
+    "payments": [
+     {
+      "code": "card",
+      "title": "Bank card",
+      "text": "Visa, Mastercard, American Express"
+     }
+    ],
+    "deliveryNote": "Customs duties and taxes in your country are not included. The recipient pays them."
+   },
+   {
+    "code": "gb",
+    "label": "United Kingdom",
+    "deliveries": [
+     {
+      "code": "cdek-global",
+      "title": "CDEK Global",
+      "text": "7–30 days, tracking number by email",
+      "amount": 29,
+      "fields": [
+       {
+        "name": "street",
+        "label": "Street, house, apartment",
+        "autocomplete": "street-address",
+        "type": "text",
+        "width": "full",
+        "required": true
+       },
+       {
+        "name": "zip",
+        "label": "Postal code",
+        "autocomplete": "postal-code",
+        "type": "text",
+        "width": "third",
+        "required": true
+       },
+       {
+        "name": "city",
+        "label": "City",
+        "autocomplete": "address-level2",
+        "type": "text",
+        "width": "third",
+        "required": true
+       },
+       {
+        "name": "state",
+        "label": "State or region",
+        "autocomplete": "address-level1",
+        "type": "text",
+        "width": "third",
+        "required": false
+       }
+      ],
+      "demo": true
+     }
+    ],
+    "express": [
+     "Apple Pay",
+     "Google Pay",
+     "Link"
+    ],
+    "payments": [
+     {
+      "code": "card",
+      "title": "Bank card",
+      "text": "Visa, Mastercard, American Express"
+     }
+    ],
+    "deliveryNote": "Customs duties and taxes in your country are not included. The recipient pays them."
+   },
+   {
+    "code": "at",
+    "label": "Austria",
+    "withdrawal": true,
+    "deliveries": [
+     {
+      "code": "cdek-global",
+      "title": "CDEK Global",
+      "text": "7–30 days, tracking number by email",
+      "amount": 29,
+      "fields": [
+       {
+        "name": "street",
+        "label": "Street, house, apartment",
+        "autocomplete": "street-address",
+        "type": "text",
+        "width": "full",
+        "required": true
+       },
+       {
+        "name": "zip",
+        "label": "Postal code",
+        "autocomplete": "postal-code",
+        "type": "text",
+        "width": "third",
+        "required": true
+       },
+       {
+        "name": "city",
+        "label": "City",
+        "autocomplete": "address-level2",
+        "type": "text",
+        "width": "third",
+        "required": true
+       },
+       {
+        "name": "state",
+        "label": "State or region",
+        "autocomplete": "address-level1",
+        "type": "text",
+        "width": "third",
+        "required": false
+       }
+      ],
+      "demo": true
+     }
+    ],
+    "express": [
+     "Apple Pay",
+     "Google Pay"
+    ],
+    "payments": [
+     {
+      "code": "card",
+      "title": "Bank card",
+      "text": "Visa, Mastercard, American Express"
+     },
+     {
+      "code": "sepa",
+      "title": "SEPA Direct Debit",
+      "text": "From a bank account in euros",
+      "demo": true
+     }
+    ],
+    "deliveryNote": "Customs duties and taxes in your country are not included. The recipient pays them."
+   }
+  ],
+  "consents": [
+   {
+    "code": "terms",
+    "parts": [
+     "I accept the ",
+     {
+      "label": "terms of sale",
+      "href": "/en/service/codex/politics/#offer"
+     },
+     " and the ",
+     {
+      "label": "privacy policy",
+      "href": "/en/service/codex/politics/#privacy"
+     }
+    ],
+    "error": "Please accept the terms to place the order"
+   }
+  ],
+  "submit": "Order and pay",
+  "cart": {
+   "mixed": "Items in stock ship right away. The pre-order follows separately as soon as it arrives.",
+   "returns": "You can return an item within 14 days of delivery."
+  },
+  "order": {
+   "steps": [
+    "Received",
+    "Paid",
+    "Packing",
+    "Shipped",
+    "Delivered"
+   ],
+   "pay": "Payment",
+   "status": {
+    "unpaid": "Awaiting payment",
+    "paid": "Paid",
+    "pending": "Payment pending",
+    "failed": "Awaiting payment",
+    "sent": "Shipped",
+    "done": "Delivered"
+   },
+   "tips": {
+    "paid": [
+     "We will email the tracking number once it ships."
+    ],
+    "stock": "{x} is in stock and ships right away.",
+    "preorder": "{x} is a pre-order and ships separately, within 30 days.",
+    "made": "We’ll make {x} in 14–30 working days.",
+    "pending": [
+     "The status will update here and in your account."
+    ],
+    "failed": [
+     "You can also pay later in your account, under “Orders”.",
+     "If it fails again, write to us with the order number."
+    ]
+   },
+   "withdraw": "Withdraw from contract"
+  },
+  "appeals": {
+   "topics": [
+    {
+     "code": "back",
+     "label": "Exchange or return"
+    },
+    {
+     "code": "order",
+     "label": "Question about an order"
+    },
+    {
+     "code": "pay",
+     "label": "Payment"
+    },
+    {
+     "code": "made",
+     "label": "Made to order"
+    },
+    {
+     "code": "else",
+     "label": "Something else"
+    }
+   ],
+   "history": [
+    {
+     "id": "a2",
+     "topic": "order",
+     "orderId": "1048",
+     "message": "When will my order ship?",
+     "date": "2026-12-29",
+     "status": "Answered",
+     "tone": "now"
+    },
+    {
+     "id": "a1",
+     "topic": "back",
+     "orderId": "1017",
+     "message": "I’d like a different size.",
+     "date": "2026-11-10",
+     "status": "Closed",
+     "tone": "plain"
+    }
+   ],
+   "sent": "Shipped"
+  },
+  "account": {
+   "level": "2",
+   "exp": 660,
+   "next": 1000,
+   "text": "You earn EXP with every purchase. It raises your access level.",
+   "demo": true
+  },
+  "errors": {
+   "required": "Please fill in this field",
+   "email": "Check the email address",
+   "password": "At least 8 characters",
+   "login": "Wrong email or password",
+   "code": "No such cheat code. Check the letters and the expiry date.",
+   "size": "This size is sold out",
+   "out": "This item is sold out",
+   "rules": "Please accept the made-to-order rules first",
+   "order": "We can’t find this order. Check the number.",
+   "auth": "Please log in",
+   "cart": "Your cart is empty",
+   "consent": "We need your consent",
+   "down": "The service is temporarily unavailable. Please try again later.",
+   "notFound": "Nothing found"
+  }
+ }
+}

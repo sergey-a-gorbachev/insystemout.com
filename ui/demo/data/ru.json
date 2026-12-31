@@ -1,0 +1,5058 @@
+{
+ "site": {
+  "code": "ru",
+  "brand": {
+   "name": "InSystemOut",
+   "description": "InSystemOut — российский бренд технологичной и концептуальной одежды, в основе которого лежат футуризм и геймификация.",
+   "sameAs": [
+    "https://t.me/insystemoutnews",
+    "https://vk.com/isowear"
+   ]
+  },
+  "menu": [
+   {
+    "label": "Каталог",
+    "href": "/catalog/"
+   },
+   {
+    "label": "Частые вопросы",
+    "href": "/service/codex/system/"
+   },
+   {
+    "label": "Блог",
+    "href": "/blog/"
+   },
+   {
+    "label": "Размерная сетка",
+    "href": "/sizes/"
+   }
+  ],
+  "account": [
+   {
+    "label": "Личный кабинет",
+    "href": "/personal/orders/"
+   },
+   {
+    "label": "Написать нам",
+    "href": "/personal/appeals/"
+   }
+  ],
+  "footer": {
+   "columns": [
+    {
+     "title": "Частые вопросы",
+     "links": [
+      {
+       "label": "О бренде и концепции",
+       "href": "/service/codex/system/#brand"
+      },
+      {
+       "label": "О продуктах и ценах",
+       "href": "/service/codex/system/#products"
+      },
+      {
+       "label": "Заказ и размеры",
+       "href": "/service/codex/system/#ordering"
+      },
+      {
+       "label": "Аккаунт и обратная связь",
+       "href": "/service/codex/system/#account"
+      }
+     ]
+    },
+    {
+     "title": "Заказ",
+     "links": [
+      {
+       "label": "Оформление и оплата заказа",
+       "href": "/service/codex/order/#payment"
+      },
+      {
+       "label": "Доставка",
+       "href": "/service/codex/order/#delivery"
+      },
+      {
+       "label": "Обмен и возврат",
+       "href": "/service/codex/order/#returns"
+      },
+      {
+       "label": "Предзаказ",
+       "href": "/service/codex/order/#pre-order"
+      },
+      {
+       "label": "Персональный заказ",
+       "href": "/service/codex/order/#made-to-order"
+      }
+     ]
+    },
+    {
+     "title": "Связь",
+     "links": [
+      {
+       "label": "Контакты",
+       "href": "/service/codex/connection/"
+      },
+      {
+       "label": "Дистрибьюторы",
+       "href": "/service/codex/connection/#distributors"
+      },
+      {
+       "label": "Партнёрство",
+       "href": "/service/codex/connection/#partnership"
+      },
+      {
+       "label": "Карьера",
+       "href": "/service/codex/connection/#career"
+      }
+     ]
+    },
+    {
+     "title": "Компания",
+     "links": [
+      {
+       "label": "Публичная оферта",
+       "href": "/service/codex/politics/#offer"
+      },
+      {
+       "label": "Политика конфиденциальности",
+       "href": "/service/codex/politics/#privacy"
+      }
+     ]
+    }
+   ],
+   "social": [
+    {
+     "label": "Телеграм",
+     "href": "https://t.me/insystemoutnews"
+    },
+    {
+     "label": "ВКонтакте",
+     "href": "https://vk.com/isowear"
+    }
+   ],
+   "extra": [
+    {
+     "label": "Написать нам",
+     "href": "/personal/appeals/"
+    }
+   ]
+  },
+  "consent": {
+   "text": "Для работы корзины нужны обязательные cookie. Статистику включаем, только если вы согласны.",
+   "link": {
+    "label": "О cookie",
+    "href": "/service/codex/politics/#privacy"
+   }
+  }
+ },
+ "catalog": {
+  "title": "Каталог",
+  "home": "Главная",
+  "methods": {
+   "cyberflex": [
+    "Киберфлекс",
+    "Идеи Матрицы и киберпанка с элементами мотокультуры и Y2K для уличной среды."
+   ],
+   "neoriental": [
+    "Неориентал",
+    "Культурные коды Востока и восточный футуризм под современный город."
+   ],
+   "equipment": [
+    "Экипировка",
+    "Аксессуары и девайсы, усиливающие функциональность или стиль образа."
+   ]
+  },
+  "genders": {
+   "men": "Мужской",
+   "women": "Женский",
+   "unisex": "Унисекс"
+  },
+  "tabs": [
+   [
+    "unisex",
+    "Унисекс"
+   ],
+   [
+    "women",
+    "Женские"
+   ],
+   [
+    "men",
+    "Мужские"
+   ]
+  ],
+  "levels": {
+   "base": "Базовый",
+   "rare": "Редкий",
+   "epic": "Эпический",
+   "collab": "Коллаб",
+   "legend": "Легендарный"
+  },
+  "types": {
+   "jacket": "Куртка",
+   "coat": "Пальто",
+   "kimono": "Кимоно",
+   "dress": "Платье",
+   "t-shirt": "Футболка",
+   "jersey": "Джерси",
+   "crop-top": "Кроп-топ",
+   "hoodie": "Худи",
+   "sweatshirt": "Свитшот",
+   "tank-top": "Майка",
+   "trousers": "Брюки",
+   "choker": "Чокер",
+   "balaclava": "Балаклава",
+   "apron": "Фартук",
+   "retractor": "Ретрактор"
+  },
+  "facets": [
+   [
+    "size",
+    "Размер",
+    [
+     "2XS",
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL",
+     "2XL"
+    ]
+   ],
+   [
+    "gender",
+    "Пол",
+    [
+     "men",
+     "women",
+     "unisex"
+    ]
+   ],
+   [
+    "type",
+    "Верхняя одежда",
+    [
+     "jacket",
+     "coat",
+     "kimono"
+    ]
+   ],
+   [
+    "type",
+    "Верх",
+    [
+     "dress",
+     "t-shirt",
+     "jersey",
+     "crop-top",
+     "hoodie",
+     "sweatshirt",
+     "tank-top"
+    ]
+   ],
+   [
+    "type",
+    "Низ",
+    [
+     "trousers"
+    ]
+   ],
+   [
+    "type",
+    "Аксессуары",
+    [
+     "choker",
+     "balaclava",
+     "apron",
+     "retractor"
+    ]
+   ],
+   [
+    "method",
+    "Метод",
+    [
+     "cyberflex",
+     "neoriental",
+     "equipment"
+    ]
+   ],
+   [
+    "level",
+    "Редкость",
+    [
+     "base",
+     "rare",
+     "epic",
+     "collab",
+     "legend"
+    ]
+   ]
+  ],
+  "categories": {
+   "odezhda-uniseks": {
+    "gender": "unisex",
+    "type": null,
+    "name": "Все унисекс",
+    "title": "Одежда унисекс",
+    "image": {
+     "src": "/media/nakamura-1-0-hayashi-grey-1.webp",
+     "width": 943,
+     "height": 1212,
+     "alt": ""
+    }
+   },
+   "futbolki-uniseks": {
+    "gender": "unisex",
+    "type": "t-shirt",
+    "name": "Футболки",
+    "title": "Футболки унисекс",
+    "image": {
+     "src": "/media/nemiro-1-1-sunrise-black-1.webp",
+     "width": 941,
+     "height": 1210,
+     "alt": ""
+    }
+   },
+   "bryuki-uniseks": {
+    "gender": "unisex",
+    "type": "trousers",
+    "name": "Брюки",
+    "title": "Брюки унисекс",
+    "image": {
+     "src": "/media/sigyn-1-0-t400-black-1.webp",
+     "width": 749,
+     "height": 963,
+     "alt": ""
+    }
+   },
+   "kimono-uniseks": {
+    "gender": "unisex",
+    "type": "kimono",
+    "name": "Кимоно",
+    "title": "Кимоно унисекс",
+    "image": {
+     "src": "/media/nakamura-1-0-t400-black-1.webp",
+     "width": 749,
+     "height": 962,
+     "alt": ""
+    }
+   },
+   "khudi-uniseks": {
+    "gender": "unisex",
+    "type": "hoodie",
+    "name": "Худи",
+    "title": "Худи унисекс",
+    "image": {
+     "src": "/media/killar-1-0-rust-1.webp",
+     "width": 941,
+     "height": 1210,
+     "alt": ""
+    }
+   },
+   "zhenskaya-odezhda": {
+    "gender": "women",
+    "type": null,
+    "name": "Все женское",
+    "title": "Женская одежда",
+    "image": {
+     "src": "/media/astrea-1-0-chernyy-1.webp",
+     "width": 941,
+     "height": 1210,
+     "alt": ""
+    }
+   },
+   "krop-topy": {
+    "gender": "women",
+    "type": "crop-top",
+    "name": "Кроп-топы",
+    "title": "Женские кроп-топы",
+    "image": {
+     "src": "/media/medea-1-0-space-azure-1.webp",
+     "width": 749,
+     "height": 962,
+     "alt": ""
+    }
+   },
+   "zhenskie-khudi": {
+    "gender": "women",
+    "type": "hoodie",
+    "name": "Худи",
+    "title": "Женские худи",
+    "image": {
+     "src": "/media/killar-1-0-lilac-rift-1.webp",
+     "width": 749,
+     "height": 963,
+     "alt": ""
+    }
+   },
+   "muzhskaya-odezhda": {
+    "gender": "men",
+    "type": null,
+    "name": "Все мужское",
+    "title": "Мужская одежда",
+    "image": {
+     "src": "/media/apollo-1-0-black-1.webp",
+     "width": 940,
+     "height": 1207,
+     "alt": ""
+    }
+   },
+   "jersey-mujskie": {
+    "gender": "men",
+    "type": "jersey",
+    "name": "Джерси",
+    "title": "Мужские джерси",
+    "image": {
+     "src": "/media/aten-1-0-dp-edf-1.webp",
+     "width": 941,
+     "height": 1210,
+     "alt": ""
+    }
+   },
+   "muzhskie-futbolki": {
+    "gender": "men",
+    "type": "t-shirt",
+    "name": "Футболки",
+    "title": "Мужские футболки",
+    "image": {
+     "src": "/media/midas-1-1-rust-1.webp",
+     "width": 941,
+     "height": 1210,
+     "alt": ""
+    }
+   },
+   "muzhskie-bryuki": {
+    "gender": "men",
+    "type": "trousers",
+    "name": "Брюки",
+    "title": "Мужские брюки",
+    "image": {
+     "src": "/media/hunker-1-0-black-1.webp",
+     "width": 940,
+     "height": 1207,
+     "alt": ""
+    }
+   },
+   "muzhskie-palto": {
+    "gender": "men",
+    "type": "coat",
+    "name": "Пальто",
+    "title": "Мужские пальто",
+    "image": {
+     "src": "/media/nemeus-1-0-1.webp",
+     "width": 940,
+     "height": 1207,
+     "alt": ""
+    }
+   },
+   "muzhskie-svitshoty": {
+    "gender": "men",
+    "type": "sweatshirt",
+    "name": "Свитшоты",
+    "title": "Мужские свитшоты",
+    "image": {
+     "src": "/media/odas-beta-black-1.webp",
+     "width": 749,
+     "height": 963,
+     "alt": ""
+    }
+   },
+   "muzhskie-mayki": {
+    "gender": "men",
+    "type": "tank-top",
+    "name": "Майки",
+    "title": "Мужские майки",
+    "image": {
+     "src": "/media/asaro-1-0-black-1.webp",
+     "width": 749,
+     "height": 962,
+     "alt": ""
+    }
+   }
+  },
+  "status": {
+   "in_stock": "В наличии",
+   "preorder": "Предзаказ",
+   "made_to_order": "Под заказ",
+   "out": "Нет в наличии"
+  },
+  "cartStatus": {
+   "in_stock": "В наличии",
+   "preorder": "Предзаказ, отправим до 30 дней",
+   "made_to_order": "Под заказ, сошьём за 14–30 рабочих дней"
+  },
+  "rules": {
+   "title": "Персональный заказ",
+   "lead": "Мы сошьём вещь специально для вас. Поэтому условия отличаются от обычной покупки.",
+   "items": [
+    "Срок изготовления от 14 до 30 рабочих дней с момента оплаты.",
+    "После оплаты отменить заказ нельзя.",
+    "Вещь без дефекта вернуть или обменять нельзя.",
+    "При браке или несоответствии заказу вернём деньги или заменим вещь."
+   ],
+   "link": {
+    "label": "Все условия",
+    "href": "/service/codex/order/#made-to-order"
+   }
+  },
+  "sizeChart": {
+   "label": "Как выбрать размер",
+   "href": "/sizes/"
+  },
+  "empty": {
+   "text": "Таких вещей пока нет",
+   "action": "Показать все вещи"
+  },
+  "seo": {
+   "section": "{x}: купить в InSystemOut",
+   "sectionText": "{x} InSystemOut: футуристичная одежда для города. Размеры, наличие и цены на сайте бренда.",
+   "product": "{name}: {type}, {version}",
+   "productText": "{type} {name}, {version}. Уровень «{level}», метод «{method}». Размеры и наличие на сайте InSystemOut."
+  }
+ },
+ "details": {
+  "ogiwara-1-0-hayashi-grey": {
+   "hero": "stage",
+   "lead": "Демисезонный тренч прямого кроя из жатой крапивы с отделкой искусственной кожей. Высокий воротник-стойка, скрытые карманы, графеновая подкладка и регулировка низа на застёжках.",
+   "note": "Кастом пока закрыт",
+   "stage": {
+    "background": {
+     "src": "/media/city-concrete.webp",
+     "width": 2400,
+     "height": 1400,
+     "alt": ""
+    },
+    "figure": {
+     "src": "/media/ogiwara-figure.webp",
+     "width": 656,
+     "height": 1654,
+     "alt": "Пальто Огивара 1.0, фото вполоборота: жатая серая ткань, чёрный воротник-стойка и планка из экокожи"
+    },
+    "swatch": {
+     "src": "/media/ogiwara-sleeve.webp",
+     "width": 450,
+     "height": 550,
+     "alt": ""
+    }
+   },
+   "blocks": [
+    {
+     "type": "layers",
+     "title": "Разберите пальто на слои",
+     "items": [
+      {
+       "name": "Жатая крапива",
+       "text": "85% рами, 15% хлопок. Твил тай-дай с чёрным напылением.",
+       "value": "300 г/м²",
+       "image": {
+        "src": "/media/ogiwara-layer-1.webp",
+        "width": 1000,
+        "height": 1500,
+        "alt": "Схема пальто, выделено: Жатая крапива"
+       }
+      },
+      {
+       "name": "Искусственная кожа",
+       "text": "55% вискоза, 45% ПУ. Отделка бортов и ворота.",
+       "value": "280 г/м²",
+       "image": {
+        "src": "/media/ogiwara-layer-2.webp",
+        "width": 1000,
+        "height": 1500,
+        "alt": "Схема пальто, выделено: Искусственная кожа"
+       }
+      },
+      {
+       "name": "Графеновая подкладка",
+       "text": "100% полиэстер с графеновым напылением. Равномерно распределяет тепло и не электризуется.",
+       "value": "84 г/м²",
+       "image": {
+        "src": "/media/ogiwara-layer-3.webp",
+        "width": 1000,
+        "height": 1500,
+        "alt": "Схема пальто, выделено: Графеновая подкладка"
+       }
+      },
+      {
+       "name": "Фурнитура",
+       "text": "Влагозащитная молния с двумя замками и застёжки Sternum System из ацеталя.",
+       "value": "№5",
+       "image": {
+        "src": "/media/ogiwara-layer-4.webp",
+        "width": 1000,
+        "height": 1500,
+        "alt": "Схема пальто, выделено: Фурнитура"
+       }
+      }
+     ]
+    },
+    {
+     "type": "temperature",
+     "text": "Городской демисезон: сухая и прохладная погода.",
+     "from": 10,
+     "to": 18
+    },
+    {
+     "type": "cut",
+     "title": "Крой под движение",
+     "text": "Боковые разрезы держат две застёжки Sternum System. Раскройте их для широкого шага или застегните, чтобы собрать силуэт.",
+     "states": [
+      {
+       "label": "Раскрыт",
+       "image": {
+        "src": "/media/ogiwara-slit-open.webp",
+        "width": 738,
+        "height": 1155,
+        "alt": "Боковой разрез раскрыт"
+       }
+      },
+      {
+       "label": "Застёгнут",
+       "image": {
+        "src": "/media/ogiwara-slit-shut.webp",
+        "width": 738,
+        "height": 1155,
+        "alt": "Боковой разрез застёгнут"
+       }
+      }
+     ],
+     "details": [
+      {
+       "title": "Воротник-стойка",
+       "text": "Ворот и центральная планка борта из двух слоёв экокожи.",
+       "image": {
+        "src": "/media/ogiwara-collar.webp",
+        "width": 480,
+        "height": 587,
+        "alt": "Воротник-стойка и планка из экокожи"
+       }
+      },
+      {
+       "title": "Свой рисунок",
+       "text": "Тай-дай с чёрным напылением делает каждое изделие неповторимым.",
+       "image": {
+        "src": "/media/ogiwara-sleeve.webp",
+        "width": 450,
+        "height": 550,
+        "alt": "Плечо и рукав из жатой ткани"
+       }
+      },
+      {
+       "title": "Свобода шага",
+       "text": "Двухзамковая молния расстёгивается снизу.",
+       "image": {
+        "src": "/media/ogiwara-hem.webp",
+        "width": 450,
+        "height": 550,
+        "alt": "Низ пальто с расстёгнутой планкой"
+       }
+      }
+     ],
+     "notes": [
+      "Свободный прямой силуэт длиной ниже колен.",
+      "Спущенная линия плеча, широкий рукав с заужением книзу.",
+      "Нагрудные карманы на потайных молниях, скрытые под лацканом."
+     ]
+    },
+    {
+     "type": "summary",
+     "care": [
+      {
+       "icon": "dry-clean",
+       "text": "Только деликатная сухая чистка."
+      },
+      {
+       "icon": "no-wash",
+       "text": "Без машинной стирки и сушки."
+      },
+      {
+       "icon": "iron",
+       "text": "Гладить с изнанки через ткань, до 110 °C."
+      },
+      {
+       "icon": "warning",
+       "text": "Не касаться утюгом искусственной кожи."
+      }
+     ],
+     "print": [],
+     "facts": [
+      {
+       "name": "Метод",
+       "value": "Неориентал"
+      },
+      {
+       "name": "Версия",
+       "value": "Хаяши серый"
+      },
+      {
+       "name": "Категория",
+       "value": "Пальто"
+      },
+      {
+       "name": "Силуэт",
+       "value": "Свободный"
+      },
+      {
+       "name": "Уровень",
+       "value": "Эпический"
+      },
+      {
+       "name": "Пол",
+       "value": "Мужской"
+      },
+      {
+       "name": "Биом",
+       "value": "Демисезонный"
+      },
+      {
+       "name": "Графика",
+       "value": "Без принтов"
+      }
+     ]
+    }
+   ]
+  },
+  "nemeus-1-0": {
+   "hero": "gallery",
+   "lead": "Мужское длинное пальто свободного кроя из ткани Карбон Хайпора. Высокий воротник со съёмным патчем, двухзамковая молния, съёмный пояс и контрастные боковины.",
+   "note": "Кастом пока закрыт",
+   "blocks": [
+    {
+     "type": "parts",
+     "title": "Собрано по деталям",
+     "image": {
+      "src": "/media/nemeus-1-0-3.webp",
+      "width": 940,
+      "height": 1167,
+      "alt": "Чёрный Нереус вполоборота: пояс на пряжке, рука в наклонном кармане"
+     },
+     "items": [
+      {
+       "name": "Воротник-стойка",
+       "text": "Высокий, из трёх деталей, прикрывает шею. На контактной ленте держится съёмный патч.",
+       "x": 38,
+       "y": 11
+      },
+      {
+       "name": "Свободный крой",
+       "text": "Длина чуть ниже колен, расширенная линия плеча. Хватает места для движений и нижних слоёв.",
+       "x": 74,
+       "y": 17
+      },
+      {
+       "name": "Съёмный пояс",
+       "text": "Пристёгивается на Sternum System и затягивает пальто по талии.",
+       "x": 66,
+       "y": 40
+      },
+      {
+       "name": "Карманы",
+       "text": "Два наклонных на молниях и два внутренних на кнопках.",
+       "x": 60,
+       "y": 56
+      },
+      {
+       "name": "Контрастные вставки",
+       "text": "Боковины и настрочная планка борта подчёркивают геометрию кроя.",
+       "x": 80,
+       "y": 76
+      },
+      {
+       "name": "Двухзамковая молния",
+       "text": "Расстёгивается сверху и снизу, отталкивает воду. Внутри ветрозащитная планка.",
+       "x": 43,
+       "y": 93
+      }
+     ]
+    },
+    {
+     "type": "fabric",
+     "title": "Карбон Хайпора",
+     "texts": [
+      "Основная ткань и вставки: 100% полиэстер.",
+      "Подкладка: 100% полиэстер, 84 г/м², чёрная с серебристыми точками."
+     ],
+     "facts": [
+      {
+       "name": "Водооттал­кивающая двухзамковая молния",
+       "value": "№5"
+      },
+      {
+       "name": "Sternum System и быстросъёмный фиксатор ремня из ацеталя",
+       "value": "40 мм"
+      },
+      {
+       "name": "Контактная лента под съёмный патч",
+       "value": "25 мм"
+      },
+      {
+       "name": "Кнопки",
+       "value": "18 мм"
+      }
+     ]
+    },
+    {
+     "type": "temperature",
+     "text": "Верхний слой для города в межсезонье. Диапазон ориентировочный.",
+     "from": 5,
+     "to": 18
+    },
+    {
+     "type": "summary",
+     "care": [
+      {
+       "text": "Локальные загрязнения удалять мягкой влажной тканью с нейтральным средством."
+      },
+      {
+       "text": "Не отбеливать и не гладить."
+      },
+      {
+       "text": "Не хранить долго в сложенном виде: появляются заломы."
+      }
+     ],
+     "print": [
+      "Логотип InSystemOut по центру кокетки спинки, матовая термотрансферная плёнка.",
+      "Съёмный патч «INSYSTEMOUT» на воротнике, на контактной ленте."
+     ],
+     "facts": [
+      {
+       "name": "Метод",
+       "value": "Киберфлекс"
+      },
+      {
+       "name": "Версия",
+       "value": "Чёрный"
+      },
+      {
+       "name": "Категория",
+       "value": "Пальто"
+      },
+      {
+       "name": "Силуэт",
+       "value": "Свободный"
+      },
+      {
+       "name": "Уровень",
+       "value": "Редкий"
+      },
+      {
+       "name": "Пол",
+       "value": "Мужской"
+      },
+      {
+       "name": "Биом",
+       "value": "Демисезонный"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "pages": [
+  {
+   "code": "home",
+   "path": "/",
+   "meta": {
+    "title": "InSystemOut: футуристичная одежда для города",
+    "description": "Российский бренд технологичной и концептуальной одежды: модульные куртки, пальто, худи и аксессуары. Каталог, размеры, доставка по России и миру.",
+    "image": "/media/nemeus-1-0-black-1.webp"
+   },
+   "blocks": [
+    {
+     "type": "hero",
+     "title": "Футуристичная одежда для города",
+     "text": "InSystemOut — российский бренд технологичной и концептуальной одежды, в основе которого лежат футуризм и геймификация.",
+     "action": {
+      "label": "В каталог",
+      "href": "/catalog/"
+     },
+     "links": [
+      {
+       "label": "Телеграм",
+       "href": "https://t.me/insystemoutnews"
+      },
+      {
+       "label": "О бренде",
+       "href": "/service/codex/system/"
+      }
+     ],
+     "background": {
+      "src": "/media/city-concrete.webp",
+      "width": 2400,
+      "height": 1400,
+      "alt": ""
+     },
+     "products": [
+      "apollo-1-0-bronze",
+      "nemeus-1-0-moon-dust",
+      "astrea-1-0-chernyy",
+      "aten-1-0-dp-edf"
+     ]
+    },
+    {
+     "type": "categories",
+     "title": "Категории",
+     "groups": [
+      {
+       "label": "Унисекс",
+       "items": [
+        {
+         "label": "Все унисекс",
+         "href": "/catalog/odezhda-uniseks/"
+        },
+        {
+         "label": "Футболки",
+         "href": "/catalog/futbolki-uniseks/",
+         "image": {
+          "src": "/media/nemiro-1-1-sunrise-black-1.webp",
+          "width": 941,
+          "height": 1210,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Брюки",
+         "href": "/catalog/bryuki-uniseks/",
+         "image": {
+          "src": "/media/sigyn-1-0-t400-black-1.webp",
+          "width": 749,
+          "height": 963,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Кимоно",
+         "href": "/catalog/kimono-uniseks/",
+         "image": {
+          "src": "/media/nakamura-1-0-t400-black-1.webp",
+          "width": 749,
+          "height": 962,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Худи",
+         "href": "/catalog/khudi-uniseks/",
+         "image": {
+          "src": "/media/killar-1-0-rust-1.webp",
+          "width": 941,
+          "height": 1210,
+          "alt": ""
+         }
+        }
+       ]
+      },
+      {
+       "label": "Женские",
+       "items": [
+        {
+         "label": "Все женское",
+         "href": "/catalog/zhenskaya-odezhda/"
+        },
+        {
+         "label": "Кроп-топы",
+         "href": "/catalog/krop-topy/",
+         "image": {
+          "src": "/media/medea-1-0-space-azure-1.webp",
+          "width": 749,
+          "height": 962,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Худи",
+         "href": "/catalog/zhenskie-khudi/",
+         "image": {
+          "src": "/media/killar-1-0-lilac-rift-1.webp",
+          "width": 749,
+          "height": 963,
+          "alt": ""
+         }
+        }
+       ]
+      },
+      {
+       "label": "Мужские",
+       "items": [
+        {
+         "label": "Все мужское",
+         "href": "/catalog/muzhskaya-odezhda/"
+        },
+        {
+         "label": "Джерси",
+         "href": "/catalog/jersey-mujskie/",
+         "image": {
+          "src": "/media/aten-1-0-dp-edf-1.webp",
+          "width": 941,
+          "height": 1210,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Футболки",
+         "href": "/catalog/muzhskie-futbolki/",
+         "image": {
+          "src": "/media/midas-1-1-rust-1.webp",
+          "width": 941,
+          "height": 1210,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Брюки",
+         "href": "/catalog/muzhskie-bryuki/",
+         "image": {
+          "src": "/media/hunker-1-0-black-1.webp",
+          "width": 940,
+          "height": 1207,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Пальто",
+         "href": "/catalog/muzhskie-palto/",
+         "image": {
+          "src": "/media/nemeus-1-0-1.webp",
+          "width": 940,
+          "height": 1207,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Свитшоты",
+         "href": "/catalog/muzhskie-svitshoty/",
+         "image": {
+          "src": "/media/odas-beta-black-1.webp",
+          "width": 749,
+          "height": 963,
+          "alt": ""
+         }
+        },
+        {
+         "label": "Майки",
+         "href": "/catalog/muzhskie-mayki/",
+         "image": {
+          "src": "/media/asaro-1-0-black-1.webp",
+          "width": 749,
+          "height": 962,
+          "alt": ""
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "orbit",
+     "title": "Орбита",
+     "text": "Крутите кольцо и выбирайте модуль.",
+     "filters": [
+      {
+       "label": "Все модули"
+      },
+      {
+       "label": "Киберфлекс",
+       "method": "Киберфлекс"
+      },
+      {
+       "label": "Неориентал",
+       "method": "Неориентал"
+      }
+     ],
+     "products": [
+      "nemeus-1-0-black",
+      "apollo-1-0-bronze",
+      "ogiwara-1-0-hayashi-grey",
+      "aten-1-0-dp-edf",
+      "astrea-1-0-chernyy",
+      "nemiro-1-1-sunrise-black",
+      "nemeus-1-0-moon-dust",
+      "kali-1-0-black",
+      "killar_1_0_rust",
+      "nakamura-1-0-hayashi-grey",
+      "hunker-1-0-black"
+     ]
+    },
+    {
+     "type": "methods",
+     "title": "Методы одежды",
+     "items": [
+      {
+       "name": "Киберфлекс",
+       "text": "Идеи Матрицы и киберпанка с элементами мотокультуры и Y2K для уличной среды.",
+       "href": "/catalog/cyberflex/",
+       "image": {
+        "src": "/media/nemeus-1-0-black-1.webp",
+        "width": 941,
+        "height": 1210,
+        "alt": ""
+       }
+      },
+      {
+       "name": "Неориентал",
+       "text": "Культурные коды Востока и восточный футуризм под современный город.",
+       "href": "/catalog/neoriental/",
+       "image": {
+        "src": "/media/ogiwara-1-0-hayashi-grey-1.webp",
+        "width": 940,
+        "height": 1207,
+        "alt": ""
+       }
+      },
+      {
+       "name": "Экипировка",
+       "text": "Аксессуары и девайсы, усиливающие функциональность или стиль образа.",
+       "href": "/catalog/equipment/",
+       "image": {
+        "src": "/media/kali-1-0-black-1.webp",
+        "width": 940,
+        "height": 1207,
+        "alt": ""
+       }
+      }
+     ]
+    },
+    {
+     "type": "rarity",
+     "title": "Уровни редкости",
+     "text": "Это система качества и сложности, а не «ценник ради хайпа».",
+     "link": {
+      "label": "Подробнее об уровнях",
+      "href": "/service/codex/system/#rarity"
+     },
+     "levels": [
+      {
+       "level": "base",
+       "text": "Базовый фундамент. Проверенные материалы и посадка, высокий тираж, доступная цена.",
+       "products": [
+        "kali-1-0-black"
+       ]
+      },
+      {
+       "level": "rare",
+       "text": "Редкие материалы, конструкция и принты. Ограниченный тираж и средняя цена.",
+       "products": [
+        "apollo-1-0-black",
+        "hunker-1-0-black",
+        "nemiro-1-1-sunrise-black"
+       ]
+      },
+      {
+       "level": "epic",
+       "text": "Премиальная редкость. Уникальные материалы, дизайн кроя и принтов, модульность и малый тираж.",
+       "products": [
+        "nemeus-1-0-black",
+        "ogiwara-1-0-hayashi-grey",
+        "nakamura-1-0-hayashi-grey",
+        "astrea-1-0-chernyy",
+        "killar_1_0_rust",
+        "midas_1_1_rust"
+       ]
+      },
+      {
+       "level": "collab",
+       "text": "Разовые совместные дропы с художниками и брендами.",
+       "products": [
+        "aten-1-0-dp-edf"
+       ]
+      },
+      {
+       "level": "legend",
+       "text": "Люксовая редкость. Единичные экземпляры под заказ на грани между одеждой, технологией и искусством.",
+       "products": [
+        "apollo-1-0-bronze",
+        "nemeus-1-0-moon-dust"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "blog",
+     "title": "Блог",
+     "link": {
+      "label": "Все статьи",
+      "href": "/blog/"
+     },
+     "lead": {
+      "href": "/blog/kategoriya-2/kiberpank-estetika-i-populyarnost/",
+      "title": "Киберпанк одежда: эстетика и популярность",
+      "text": "Почему это не тренд на один сезон, а утилитарная философия.",
+      "category": "Стиль и тренды",
+      "group": 2,
+      "image": {
+       "src": "/media/blog-cyberpunk-wide.webp",
+       "width": 1050,
+       "height": 1062,
+       "alt": "Девушка с серебристым каре на фоне ночного города"
+      },
+      "focus": "50% 22%"
+     },
+     "items": [
+      {
+       "href": "/blog/kategoriya-2/techwear-odezhda-budushchego/",
+       "title": "Techwear: одежда будущего",
+       "text": "Мы окружены нейросетями и смартфонами, но по-прежнему мокнем под ледяным дождём. Techwear предлагает решить этот диссонанс.",
+       "category": "Стиль и тренды",
+       "group": 2,
+       "image": {
+        "src": "/media/blog-techwear-odezhda-budushchego.webp",
+        "width": 1054,
+        "height": 924,
+        "alt": ""
+       },
+       "focus": "50% 0"
+      },
+      {
+       "href": "/blog/kategoriya-1/packaging-protocol/",
+       "title": "Протокол упаковки",
+       "text": "Почему упаковка InSystemOut — это не просто пакет, а многоразовый шоппер и термосумка.",
+       "category": "Материалы",
+       "group": 1,
+       "image": {
+        "src": "/media/blog-packaging-protocol.webp",
+        "width": 894,
+        "height": 790,
+        "alt": ""
+       },
+       "focus": "50% 20%"
+      },
+      {
+       "href": "/blog/kategoriya-2/printsip-mnogosloynosti-v-odezhde-ecwcs/",
+       "title": "Принцип многослойности в одежде ECWCS",
+       "text": "Почему военная концепция ECWCS ломается в городе и как работает правильная многослойность.",
+       "category": "Стиль и тренды",
+       "group": 2,
+       "image": {
+        "src": "/media/blog-ecwcs-kit.webp",
+        "width": 768,
+        "height": 632,
+        "alt": ""
+       },
+       "focus": "50% 50%"
+      }
+     ]
+    },
+    {
+     "type": "about",
+     "title": "Альтернативное настоящее",
+     "items": [
+      {
+       "title": "Одежда как система",
+       "text": "Модуль — любая вещь InSystemOut. Плагин — съёмная деталь: рукав, капюшон, карман. Комплект вы собираете сами."
+      },
+      {
+       "title": "Лаборатория в Краснодаре",
+       "text": "Здесь проходит весь цикл дизайна и проектирования. Часть вещей шьём сами, часть — на партнёрских фабриках под нашим контролем."
+      },
+      {
+       "title": "Доставка по РФ и СНГ",
+       "text": "Заказ оформляется на сайте, напрямую у разработчиков.",
+       "link": {
+        "label": "Условия доставки",
+        "href": "/service/codex/order/#delivery"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "sizes",
+   "path": "/sizes/",
+   "meta": {
+    "title": "Размерная сетка — InSystemOut",
+    "description": "Мужская, женская и унисекс сетка InSystemOut: рост, грудь, талия и бёдра в сантиметрах. Как снять мерки.",
+    "index": true
+   },
+   "blocks": [
+    {
+     "type": "sizes",
+     "title": "Размерная сетка",
+     "text": "Сравните свои мерки с таблицей. Все мерки тела в сантиметрах.",
+     "tables": [
+      {
+       "label": "Мужская",
+       "columns": [
+        "Размер",
+        "RU",
+        "Рост",
+        "Грудь",
+        "Талия",
+        "Бёдра"
+       ],
+       "rows": [
+        [
+         "XS",
+         "44",
+         "180",
+         "87",
+         "73",
+         "88"
+        ],
+        [
+         "S",
+         "46–48",
+         "180",
+         "93",
+         "79",
+         "93"
+        ],
+        [
+         "M",
+         "50",
+         "180",
+         "99",
+         "85",
+         "98"
+        ],
+        [
+         "L",
+         "52",
+         "180",
+         "104",
+         "90",
+         "103"
+        ],
+        [
+         "XL",
+         "54–56",
+         "180",
+         "109",
+         "95",
+         "108"
+        ],
+        [
+         "2XL",
+         "58",
+         "180",
+         "115",
+         "101",
+         "113"
+        ],
+        [
+         "3XL",
+         "60",
+         "180",
+         "121",
+         "107",
+         "118"
+        ]
+       ],
+       "notes": []
+      },
+      {
+       "label": "Женская",
+       "columns": [
+        "Размер",
+        "RU",
+        "Рост",
+        "Грудь",
+        "Талия",
+        "Бёдра"
+       ],
+       "rows": [
+        [
+         "2XS",
+         "40",
+         "168",
+         "79",
+         "59",
+         "85"
+        ],
+        [
+         "XS",
+         "42",
+         "168",
+         "83",
+         "63",
+         "89"
+        ],
+        [
+         "S",
+         "44",
+         "168",
+         "87",
+         "67",
+         "93"
+        ],
+        [
+         "M",
+         "46",
+         "168",
+         "92",
+         "72",
+         "98"
+        ],
+        [
+         "L",
+         "48",
+         "168",
+         "97",
+         "77",
+         "103"
+        ],
+        [
+         "XL",
+         "50–52",
+         "168",
+         "102",
+         "82",
+         "108"
+        ],
+        [
+         "2XL",
+         "54",
+         "168",
+         "108",
+         "88",
+         "114"
+        ]
+       ],
+       "notes": []
+      },
+      {
+       "label": "Унисекс",
+       "columns": [
+        "Размер",
+        "RU муж.",
+        "RU жен.",
+        "Рост",
+        "Грудь",
+        "Талия",
+        "Бёдра"
+       ],
+       "rows": [
+        [
+         "XS",
+         "44",
+         "44",
+         "180",
+         "87",
+         "73",
+         "88"
+        ],
+        [
+         "S",
+         "46–48",
+         "46",
+         "180",
+         "93",
+         "79",
+         "93"
+        ],
+        [
+         "M",
+         "50",
+         "48–50",
+         "180",
+         "99",
+         "85",
+         "98"
+        ],
+        [
+         "L",
+         "52",
+         "50–52",
+         "180",
+         "104",
+         "90",
+         "103"
+        ],
+        [
+         "XL",
+         "54–56",
+         "54–56",
+         "180",
+         "109",
+         "95",
+         "108"
+        ],
+        [
+         "2XL",
+         "58",
+         "58",
+         "180",
+         "115",
+         "101",
+         "113"
+        ],
+        [
+         "3XL",
+         "60",
+         "60",
+         "180",
+         "121",
+         "107",
+         "118"
+        ]
+       ],
+       "notes": []
+      }
+     ],
+     "how": {
+      "title": "Как снять мерки",
+      "items": [
+       {
+        "title": "Рост",
+        "text": "Встаньте к стене без обуви, измерьте от пола до макушки."
+       },
+       {
+        "title": "Грудь",
+        "text": "Лента идёт по самым выступающим точкам, руки опущены."
+       },
+       {
+        "title": "Талия",
+        "text": "Самое узкое место, ленту не затягивайте."
+       },
+       {
+        "title": "Бёдра",
+        "text": "Самая широкая часть, лента параллельно полу."
+       }
+      ]
+     }
+    },
+    {
+     "type": "note",
+     "title": "Сомневаетесь?",
+     "text": "Напишите нам, поможем подобрать размер.",
+     "action": {
+      "label": "Написать нам",
+      "href": "/personal/appeals/"
+     }
+    }
+   ]
+  },
+  {
+   "code": "system",
+   "path": "/service/codex/system/",
+   "meta": {
+    "title": "Частые вопросы — InSystemOut",
+    "description": "О бренде, модулях и плагинах, уровнях редкости, заказе, размерах и аккаунте.",
+    "index": true
+   },
+   "blocks": [
+    {
+     "type": "pageHead",
+     "title": "Частые вопросы",
+     "nav": [
+      {
+       "label": "Частые вопросы",
+       "href": "/service/codex/system/",
+       "current": true
+      },
+      {
+       "label": "Заказ",
+       "href": "/service/codex/order/",
+       "current": false
+      },
+      {
+       "label": "Связь",
+       "href": "/service/codex/connection/",
+       "current": false
+      },
+      {
+       "label": "Компания",
+       "href": "/service/codex/politics/",
+       "current": false
+      }
+     ]
+    },
+    {
+     "type": "questions",
+     "search": {
+      "label": "Поиск по вопросам",
+      "placeholder": "Например, возврат"
+     },
+     "all": "Все вопросы",
+     "topics": [
+      {
+       "code": "brand",
+       "title": "О бренде и концепции",
+       "items": [
+        {
+         "question": "Что такое InSystemOut?",
+         "answer": [
+          {
+           "text": "InSystemOut — это российский бренд технологичной и концептуальной одежды, в основе которого лежит футуризм и геймификация.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Это одежда для повседневной жизни или косплей?",
+         "answer": [
+          {
+           "text": "Это функциональная одежда для повседневной жизни в футуристичной эстетике.",
+           "marker": "none"
+          },
+          {
+           "text": "Наши вещи спроектированы так, чтобы их можно было легко интегрировать в обычный гардероб, а не выглядеть как костюм.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Для кого создана ваша одежда?",
+         "answer": [
+          {
+           "text": "Для людей, которые ценят уникальный дизайн, технологии и практичность.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Где находится ваше производство?",
+         "answer": [
+          {
+           "text": "Весь цикл дизайна и проектирования проходит в нашей исследовательской лаборатории в Краснодаре, Россия.",
+           "marker": "none"
+          },
+          {
+           "text": "Часть ассортимента мы делаем внутри лаборатории, часть на партнёрских фабриках под нашим контролем.",
+           "marker": "none"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "products",
+       "title": "О продуктах и ценах",
+       "items": [
+        {
+         "question": "Что означает RPG-система редкости?",
+         "answer": [
+          {
+           "text": "Это система разделения наших продуктов по сложности и уникальности, вдохновлённая компьютерными играми.",
+           "marker": "none"
+          },
+          {
+           "text": "Вещи имеют свой класс, от базового до эксклюзивного. Он определяет сложность кроя, тип материалов и лимит тиража. Чем выше уровень редкости, тем сложнее и уникальнее изделие.",
+           "marker": "none"
+          },
+          {
+           "title": "Базовый",
+           "text": "Базовый фундамент. Проверенные материалы и посадка, высокий тираж, оптимизированный ценовой доступ.",
+           "marker": "dot"
+          },
+          {
+           "title": "Редкий",
+           "text": "Редкие материалы, конструкция и принты, с ограниченным тиражом и средним ценовым доступом.",
+           "marker": "dot"
+          },
+          {
+           "title": "Эпический",
+           "text": "Премиальная редкость. Уникальные материалы, дизайн кроя и принтов, модульность и малый тираж.",
+           "marker": "dot"
+          },
+          {
+           "title": "Коллаб",
+           "text": "Разовые совместные дропы с художниками и брендами.",
+           "marker": "dot"
+          },
+          {
+           "title": "Легендарный",
+           "text": "Люксовая редкость. Единичные экземпляры под заказ на грани между одеждой, технологией и искусством.",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "Как формируется стоимость изделий?",
+         "answer": [
+          {
+           "text": "Цена отражает реальную ценность и сложность продукта. Она складывается из пяти факторов.",
+           "marker": "none"
+          },
+          {
+           "title": "Технологичные материалы",
+           "text": "Мы фанатичны к подбору и поиску материалов. В зависимости от уровня редкости подбираем эталонное решение в своей категории по сочетанию функции, комфорта и дизайна.",
+           "marker": "dot"
+          },
+          {
+           "title": "Надёжная фурнитура",
+           "text": "Молнии YKK, магнитные замки Fidlock, корейская фурнитура Woojin Plastic, ТПУ зиплоки для тканей и далее.",
+           "marker": "dot"
+          },
+          {
+           "title": "Кастомный крой",
+           "text": "Продуманный и протестированный дизайн кроя в исследовательском цехе.",
+           "marker": "dot"
+          },
+          {
+           "title": "Дизайн принтов",
+           "text": "Собственный визуальный язык и смыслы графики на изделиях.",
+           "marker": "dot"
+          },
+          {
+           "title": "Ограниченный тираж",
+           "text": "Мы не занимаемся массовым серийным производством, что повышает эксклюзивность каждой вещи.",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "Что означает «модульная одежда»?",
+         "answer": [
+          {
+           "text": "Наша флагманская разработка, доступная в редкостях «Эпический» и «Легендарный».",
+           "marker": "none"
+          },
+          {
+           "text": "Некоторые наши изделия (модули) имеют съёмные заменяемые детали (плагины), которые можно приобрести отдельно.",
+           "marker": "none"
+          },
+          {
+           "text": "Эти решения могут быть доступны только для высокого уровня аккаунта.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Что такое «модуль», «плагин» и «метод»?",
+         "answer": [
+          {
+           "text": "Это термины нашей вселенной.",
+           "marker": "none"
+          },
+          {
+           "title": "Модуль",
+           "text": "Любая вещь InSystemOut: куртка, брюки, футболка.",
+           "marker": "dot"
+          },
+          {
+           "title": "Плагин",
+           "text": "Съёмный элемент для кастомизации: рукав, капюшон, карман.",
+           "marker": "dot"
+          },
+          {
+           "title": "Метод",
+           "text": "Набор правил дизайна, определяющий стилистику. Основные методы: Киберфлекс (городской киберпанк) и Неориентал (восточный футуризм).",
+           "marker": "dot"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "ordering",
+       "title": "Заказ и размеры",
+       "items": [
+        {
+         "question": "Как подобрать правильный размер?",
+         "answer": [
+          {
+           "text": "Самый надёжный способ: взять похожую вещь из вашего гардероба, которая хорошо сидит, измерить её и сравнить с замерами в нашей размерной сетке на странице товара.",
+           "marker": "none"
+          },
+          {
+           "text": "Либо, если знаете размеры своего тела, сориентируйтесь на привычные S/M/L по нашей размерной сетке.",
+           "marker": "none"
+          },
+          {
+           "text": "Если сомневаетесь, напишите нам, мы поможем.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Какие способы оплаты вы принимаете?",
+         "answer": [
+          {
+           "text": "Мы принимаем к оплате банковские карты Мир, Visa, MasterCard, Яндекс Pay и оплату Долями.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "В чём разница между предзаказом и индивидуальным заказом?",
+         "answer": [
+          {
+           "text": "Предзаказ позволяет гарантированно зарезервировать вещь из будущего лимитированного дропа до её официального релиза.",
+           "marker": "none"
+          },
+          {
+           "text": "Персональный заказ — это индивидуальный отшив уникальных изделий под вас.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Могу ли я отменить или изменить заказ?",
+         "answer": [
+          {
+           "text": "Да, до момента его передачи в службу доставки. Для этого свяжитесь с нашей службой поддержки, указав номер заказа.",
+           "marker": "none"
+          },
+          {
+           "text": "Это не распространяется на вещи по персональному заказу.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Куда вы доставляете?",
+         "answer": [
+          {
+           "text": "По всей России и миру.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Сколько стоит и как долго ждать доставку?",
+         "answer": [
+          {
+           "text": "Стоимость доставки по России рассчитывается автоматически при оформлении заказа.",
+           "marker": "none"
+          },
+          {
+           "text": "Стоимость доставки по миру мы узнаем и передаём вам после оформления заказа.",
+           "marker": "none"
+          },
+          {
+           "text": "После отправки вы получите трек-номер для отслеживания с детализацией сроков.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Можно ли вернуть или обменять вещь?",
+         "answer": [
+          {
+           "text": "Да, в течение 14 дней с момента получения. Вещь не должна быть в употреблении, товарный вид и бирки должны быть сохранены.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Кто оплачивает доставку при возврате?",
+         "answer": [
+          {
+           "text": "Если причина — производственный брак, доставку оплачиваем мы. В остальных случаях — покупатель.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Как быстро вернутся деньги?",
+         "answer": [
+          {
+           "text": "В течение 10 рабочих дней после того, как мы получим и проверим возвращённую вещь.",
+           "marker": "none"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "account",
+       "title": "Аккаунт и обратная связь",
+       "items": [
+        {
+         "question": "Зачем регистрироваться на сайте?",
+         "answer": [
+          {
+           "text": "Зарегистрированные в системе пользователи могут:",
+           "marker": "none"
+          },
+          {
+           "text": "Получать опыт и повышать уровень доступа аккаунта",
+           "marker": "dot"
+          },
+          {
+           "text": "Приобретать закрытые позиции ассортимента",
+           "marker": "dot"
+          },
+          {
+           "text": "Получать постоянную скидку и чит-коды на покупки",
+           "marker": "dot"
+          },
+          {
+           "text": "Отслеживать историю заказов",
+           "marker": "dot"
+          },
+          {
+           "text": "Давать обратную связь об использовании модулей напрямую в экспериментальную лабораторию через личный кабинет",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "Кто такой «пользователь»?",
+         "answer": [
+          {
+           "text": "Внутри InSystemOut нет NPC «клиентов». Есть Пользователи.",
+           "marker": "none"
+          },
+          {
+           "text": "Со своим уникальным ником, оболочкой и личностью. Они не просто носят одежду, а адаптируют модули в свою реальность и влияют на развитие нашего комьюнити.",
+           "marker": "none"
+          },
+          {
+           "text": "Добро пожаловать, Пользователь.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Что такое «уровень доступа», «опыт», «чит-код»?",
+         "answer": [
+          {
+           "text": "Мы перенесли механики видеоигр в реальную жизнь, создав систему лояльности и взаимодействия с брендом.",
+           "marker": "none"
+          },
+          {
+           "title": "Уровень доступа",
+           "text": "Ваш статус (ранг) в экосистеме InSystemOut. Высокий ранг позволяет приобретать редкие вещи, недоступные остальным, первыми получать информацию о новых дропах и персональную постоянную скидку.",
+           "marker": "dot"
+          },
+          {
+           "title": "Опыт (EXP)",
+           "text": "Очки за покупки и активность. Накопленный опыт повышает ваш уровень доступа.",
+           "marker": "dot"
+          },
+          {
+           "title": "Чит-код",
+           "text": "Секретные промокоды, которые мы прячем в нашем контенте, соцсетях или выдаём за особые достижения. Они активируют скрытые бонусы: скидку, бесплатную доставку или подарок к заказу.",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "Куда задать вопрос, которого здесь нет?",
+         "answer": [
+          {
+           "text": "Напишите нам через личный кабинет в разделе «Обращения» или в наши официальные соцсети: ВКонтакте и Телеграм. Ссылки есть внизу этой страницы.",
+           "marker": "none"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Миссия",
+     "text": "Этот раздел читают после входа в аккаунт.",
+     "action": {
+      "label": "Войти",
+      "href": "/personal/"
+     }
+    },
+    {
+     "type": "ask",
+     "title": "Не нашли ответ?",
+     "items": [
+      {
+       "name": "Обращения",
+       "text": "В личном кабинете",
+       "href": "/personal/appeals/"
+      },
+      {
+       "name": "Телеграм",
+       "text": "insystemoutnews",
+       "href": "https://t.me/insystemoutnews"
+      },
+      {
+       "name": "ВКонтакте",
+       "text": "isowear",
+       "href": "https://vk.com/isowear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "order",
+   "path": "/service/codex/order/",
+   "meta": {
+    "title": "Заказ, доставка и возврат — InSystemOut",
+    "description": "Как оформить и оплатить заказ, сроки и стоимость доставки, обмен и возврат, предзаказ и персональный заказ.",
+    "index": true
+   },
+   "blocks": [
+    {
+     "type": "pageHead",
+     "title": "Заказ",
+     "text": "От корзины до посылки: как оформить, оплатить, получить и вернуть.",
+     "nav": [
+      {
+       "label": "Частые вопросы",
+       "href": "/service/codex/system/",
+       "current": false
+      },
+      {
+       "label": "Заказ",
+       "href": "/service/codex/order/",
+       "current": true
+      },
+      {
+       "label": "Связь",
+       "href": "/service/codex/connection/",
+       "current": false
+      },
+      {
+       "label": "Компания",
+       "href": "/service/codex/politics/",
+       "current": false
+      }
+     ]
+    },
+    {
+     "type": "facts",
+     "label": "Коротко о заказе",
+     "items": [
+      {
+       "name": "Доставка по России",
+       "value": "от 300 ₽",
+       "text": "СДЭК до двери или в пункт выдачи"
+      },
+      {
+       "name": "Возврат",
+       "value": "14 дней",
+       "text": "с момента получения посылки"
+      },
+      {
+       "name": "Предзаказ",
+       "value": "до 30 дней",
+       "text": "календарных, с момента оплаты"
+      },
+      {
+       "name": "Персональный заказ",
+       "value": "14–30 дней",
+       "text": "рабочих, с момента оплаты"
+      }
+     ]
+    },
+    {
+     "type": "topics",
+     "topics": [
+      {
+       "code": "payment",
+       "title": "Оформление и оплата заказа",
+       "lead": "Нужен аккаунт: в нём вы оплачиваете счёт и видите свои заказы.",
+       "action": {
+        "label": "Перейти к оформлению",
+        "href": "/cart/"
+       },
+       "rows": [
+        {
+         "title": "Как оформить",
+         "items": [
+          {
+           "text": "Добавьте вещи в корзину, войдите в аккаунт и заполните данные на странице оформления.",
+           "marker": "number"
+          },
+          {
+           "text": "Выберите способ получения и оплату. Если хотите, чтобы менеджер перезвонил, отметьте это.",
+           "marker": "number"
+          },
+          {
+           "text": "Дождитесь подтверждения по e-mail или SMS. Если его нет, проверьте папку «Спам».",
+           "marker": "number"
+          },
+          {
+           "text": "Оплатите счёт в личном кабинете, в разделе «Список заказов».",
+           "marker": "number"
+          }
+         ],
+         "scale": [],
+         "note": "Если понадобится что-то уточнить, мы свяжемся с вами. Без ответа в течение 48 часов заказ может быть изменён или отменён."
+        },
+        {
+         "title": "Способы оплаты",
+         "items": [
+          {
+           "text": "Банковские карты МИР, Visa и Mastercard.",
+           "marker": "dot"
+          },
+          {
+           "text": "Кошельки WebMoney, YooMoney и QIWI.",
+           "marker": "dot"
+          },
+          {
+           "text": "Счёт для юридического лица: напишите об этом в комментарии к заказу.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Оплата не прошла",
+         "text": "Попробуйте ещё раз из личного кабинета. Не получается? Напишите нам в «Обращения», укажите номер заказа и коротко опишите проблему. Пришлём новую ссылку или инструкцию.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "Связь с менеджером",
+         "text": "Отвечаем по почте и в соцсетях: Пн–Пт, 11:00–20:00 (МСК). Заказы, оплаченные в выходные и праздники, обрабатываем в рабочие дни. Срочный вопрос: +7 918 367-71-03.",
+         "items": [],
+         "scale": []
+        }
+       ]
+      },
+      {
+       "code": "delivery",
+       "title": "Доставка",
+       "lead": "Доставляем по всей России и по всему миру.",
+       "action": {
+        "label": "Выбрать вещь",
+        "href": "/catalog/"
+       },
+       "rows": [
+        {
+         "title": "Как получить",
+         "text": "Способ доставки выбирается при оформлении.",
+         "items": [
+          {
+           "text": "Россия: курьер СДЭК до двери или пункт выдачи СДЭК.",
+           "marker": "dot"
+          },
+          {
+           "text": "СНГ и весь мир: CDEK Global.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Сроки",
+         "items": [],
+         "scale": [
+          {
+           "name": "Россия, СДЭК",
+           "value": "3–15 дней",
+           "from": 10,
+           "to": 50
+          },
+          {
+           "name": "СНГ, CDEK Global",
+           "value": "5–20 дней",
+           "from": 16.666666666666664,
+           "to": 66.66666666666666
+          },
+          {
+           "name": "Весь мир, CDEK Global",
+           "value": "7–30 дней",
+           "from": 23.333333333333332,
+           "to": 100
+          }
+         ],
+         "note": "Сроки ориентировочные, зависят от адреса и способа. Точные параметры подтверждает служба доставки."
+        },
+        {
+         "title": "Стоимость",
+         "items": [
+          {
+           "text": "По России: от 300 ₽. Точная сумма рассчитывается при оформлении.",
+           "marker": "dot"
+          },
+          {
+           "text": "За границу: тариф CDEK Global рассчитает менеджер после оформления и подтвердит в письме.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Отслеживание",
+         "text": "После отправки на ваш e-mail придёт трек-номер от курьерской службы.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "При получении",
+         "text": "Проверьте количество, комплектность и целостность упаковки. Товар, принятый без замечаний при вручении, считается переданным надлежащим образом.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "За пределами РФ",
+         "text": "Возможны таможенные сборы и налоги. Они взимаются по правилам вашей страны, их оплачивает получатель.",
+         "items": [],
+         "scale": []
+        }
+       ]
+      },
+      {
+       "code": "returns",
+       "title": "Обмен и возврат",
+       "lead": "На возврат есть 14 дней с момента получения посылки.",
+       "action": {
+        "label": "Оформить возврат",
+        "href": "/personal/appeals/"
+       },
+       "rows": [
+        {
+         "title": "Как вернуть",
+         "items": [
+          {
+           "text": "Оставьте запрос: личный кабинет, «Обращения», «Написать новое», «Обмен/Возврат». Укажите почту для ответа и опишите ситуацию.",
+           "marker": "number"
+          },
+          {
+           "text": "Получите от менеджера адрес, варианты доставки и список того, что вложить в посылку.",
+           "marker": "number"
+          },
+          {
+           "text": "Упакуйте вещь: оригинальная упаковка, бирки и ярлыки.",
+           "marker": "number"
+          },
+          {
+           "text": "Отправьте посылку без наложенного платежа и сообщите трек-номер.",
+           "marker": "number"
+          },
+          {
+           "text": "Дождитесь проверки: 1–3 рабочих дня после поступления на склад. Затем придёт уведомление о возврате денег или обменном заказе.",
+           "marker": "number"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Примем",
+         "text": "Вещи без следов носки, стирки и запахов, с бирками, пломбами и ярлыками, в оригинальной упаковке.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "Не сможем принять",
+         "items": [
+          {
+           "text": "вещи со следами носки или стирки, с пятнами и зацепками;",
+           "marker": "dot"
+          },
+          {
+           "text": "вещи со срезанными бирками и ярлыками;",
+           "marker": "dot"
+          },
+          {
+           "text": "вещи с запахом косметики или парфюма;",
+           "marker": "dot"
+          },
+          {
+           "text": "персональные заказы и подарочные карты, кроме случаев подтверждённого производственного дефекта.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Кто платит за доставку",
+         "items": [
+          {
+           "text": "Обмен или возврат вещи без дефекта: покупатель.",
+           "marker": "dot"
+          },
+          {
+           "text": "Подтверждённый брак или ошибка комплектации: InSystemOut, мы пришлём инструкции.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Обмен",
+         "text": "Оформляется как возврат и новая покупка нужного размера или версии: так быстрее и понятнее по срокам. Если вещь есть в запасе, менеджер поможет зарезервировать её на время доставки возврата.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "Возврат денег",
+         "text": "Вернём тем же способом, каким вы платили, до 10 рабочих дней после приёмки вещи на складе. Зачисление зависит от банка и может занять дольше.",
+         "items": [],
+         "scale": [],
+         "note": "Если при приёмке найдены следы носки или чего-то не хватает, сумма может быть уменьшена соразмерно потере стоимости. В спорных случаях вещь возвращается отправителю."
+        },
+        {
+         "title": "Брак или ошибка в заказе",
+         "items": [
+          {
+           "text": "Снимите проблему на фото или видео.",
+           "marker": "number"
+          },
+          {
+           "text": "Оставьте заявку в личном кабинете или ответьте на письмо-подтверждение с номером заказа.",
+           "marker": "number"
+          },
+          {
+           "text": "Дождитесь инструкции: пришлём ярлык или адрес.",
+           "marker": "number"
+          }
+         ],
+         "scale": [],
+         "note": "После подтверждения брака вернём стоимость вещи и доставки в обе стороны или заменим вещь, на ваш выбор."
+        },
+        {
+         "title": "Из другой страны",
+         "text": "Принимаем возвраты из-за рубежа. Пометьте отправление как “Returned goods”, чтобы избежать лишних таможенных сборов.",
+         "items": [],
+         "scale": []
+        },
+        {
+         "title": "Предзаказ и персональный заказ",
+         "items": [
+          {
+           "text": "Предзаказ возвращается на общих основаниях, в течение 14 дней после получения.",
+           "marker": "dot"
+          },
+          {
+           "text": "Для персонального заказа условия ограничены, они описаны в его разделе.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        }
+       ]
+      },
+      {
+       "code": "pre-order",
+       "title": "Предзаказ",
+       "lead": "Вы оплачиваете вещь из будущего дропа заранее, а мы отправляем её, как только она появится на складе.",
+       "action": {
+        "label": "Открыть каталог",
+        "href": "/catalog/"
+       },
+       "rows": [
+        {
+         "title": "Как это работает",
+         "items": [
+          {
+           "text": "Предзаказ открыт для всех аккаунтов.",
+           "marker": "dot"
+          },
+          {
+           "text": "Чаще всего это вещи уровней «Базовый», «Редкий» и «Коллаб».",
+           "marker": "dot"
+          },
+          {
+           "text": "Модель оплачивается сразу при оформлении.",
+           "marker": "dot"
+          },
+          {
+           "text": "Отправляем в момент поступления на склад.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Срок",
+         "text": "Ориентировочно до 30 календарных дней с момента оформления и оплаты. Точная дата зависит от графика дропа и логистики.",
+         "items": [],
+         "scale": [],
+         "note": "Если сильно задержимся по своей вине, сообщим и предложим выбор: дождаться вещи или вернуть деньги."
+        },
+        {
+         "title": "Если в заказе есть вещи в наличии",
+         "items": [
+          {
+           "text": "То, что уже на складе, отправим сразу, в обычные сроки.",
+           "marker": "dot"
+          },
+          {
+           "text": "Предзаказ отправим отдельно, как только он поступит.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "Условия и стоимость доставки такого заказа будут указаны при оформлении."
+        },
+        {
+         "title": "Возврат предзаказа",
+         "text": "Действуют общие правила: 14 дней после получения, вещь без следов носки, стирки и запахов, с бирками, ярлыками и упаковкой.",
+         "items": [],
+         "scale": []
+        }
+       ]
+      },
+      {
+       "code": "made-to-order",
+       "title": "Персональный заказ",
+       "lead": "Мы шьём вещь специально для вас, по вашей инициативе и с выбранными параметрами. Без вашего заказа её бы не было.",
+       "action": {
+        "label": "Написать менеджеру",
+        "href": "/personal/appeals/"
+       },
+       "rows": [
+        {
+         "title": "Когда доступен",
+         "items": [
+          {
+           "text": "для уровней «Эпический» и «Легендарный»;",
+           "marker": "dot"
+          },
+          {
+           "text": "для модульных конфигураций и плагинов;",
+           "marker": "dot"
+          },
+          {
+           "text": "при определённом уровне доступа аккаунта.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "Можно выбрать отдельные модули, плагины и конфигурацию, если они предусмотрены для этой модели."
+        },
+        {
+         "title": "Как его узнать",
+         "items": [
+          {
+           "text": "на кнопке товара написано «Под заказ»;",
+           "marker": "dot"
+          },
+          {
+           "text": "при добавлении в корзину появляется окно с правилами;",
+           "marker": "dot"
+          },
+          {
+           "text": "при оформлении такая вещь отмечена отдельно.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "Подтверждая согласие с правилами, вы принимаете особые условия изготовления и невозвратности."
+        },
+        {
+         "title": "Срок изготовления",
+         "text": "Ориентировочно от 14 до 30 рабочих дней с момента оплаты, в зависимости от загрузки производства.",
+         "items": [],
+         "scale": [],
+         "note": "Если задержимся по своей вине, сообщим и предложим выбор: дождаться вещи или вернуть деньги."
+        },
+        {
+         "title": "Отмена",
+         "text": "После оплаты отменить персональный заказ по инициативе покупателя нельзя: вещь сделана под вас, и продать её другому без потери стоимости не получится.",
+         "items": [],
+         "scale": [],
+         "note": "Исключения: случаи, прямо предусмотренные законом РФ, и существенная задержка по нашей вине, когда мы сами предлагаем вернуть оплату. После запуска в производство отмена по мотивам «передумал» или «изменились планы» невозможна."
+        },
+        {
+         "title": "Возврат и обмен",
+         "text": "Вещь без дефекта вернуть или обменять нельзя. Возврат возможен, если подтверждён:",
+         "items": [
+          {
+           "text": "производственный дефект материалов или фурнитуры;",
+           "marker": "dot"
+          },
+          {
+           "text": "повреждение, возникшее до передачи вам вещи;",
+           "marker": "dot"
+          },
+          {
+           "text": "другой существенный недостаток;",
+           "marker": "dot"
+          },
+          {
+           "text": "несоответствие заказу: модель, размер, комплектация, согласованные элементы и плагины.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "По браку действуют те же правила и гарантия, что и для остальных вещей InSystemOut."
+        },
+        {
+         "title": "Что не считается браком",
+         "items": [
+          {
+           "text": "не понравились цвет, фасон, силуэт или посадка;",
+           "marker": "dot"
+          },
+          {
+           "text": "вещь сидит свободнее или уже, чем вы ожидали;",
+           "marker": "dot"
+          },
+          {
+           "text": "вы представляли её по-другому.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Размер и посадка",
+         "text": "Перед заказом изучите таблицу размеров, описание и тип посадки: oversize, regular, slim. За выбор размера отвечает покупатель. Если вещь соответствует заявленным меркам, несовпадение с ожиданиями не даёт права на возврат.",
+         "items": [],
+         "scale": [],
+         "note": "Сомневаетесь? Напишите менеджеру до оформления, поможем подобрать размер."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "connection",
+   "path": "/service/codex/connection/",
+   "meta": {
+    "title": "Связь — InSystemOut",
+    "description": "Почта, телефон и соцсети InSystemOut. Дистрибьюторам, партнёрам и соискателям.",
+    "index": true
+   },
+   "blocks": [
+    {
+     "type": "pageHead",
+     "title": "Связь",
+     "text": "Пишите в любое время. В нерабочие часы ответим в ближайший рабочий день.",
+     "nav": [
+      {
+       "label": "Частые вопросы",
+       "href": "/service/codex/system/",
+       "current": false
+      },
+      {
+       "label": "Заказ",
+       "href": "/service/codex/order/",
+       "current": false
+      },
+      {
+       "label": "Связь",
+       "href": "/service/codex/connection/",
+       "current": true
+      },
+      {
+       "label": "Компания",
+       "href": "/service/codex/politics/",
+       "current": false
+      }
+     ]
+    },
+    {
+     "type": "facts",
+     "label": "Контакты",
+     "items": [
+      {
+       "name": "Служба поддержки",
+       "value": "insystemout@yandex.ru",
+       "text": "Пн–Пт, 11:00–20:00 (МСК)",
+       "href": "mailto:insystemout@yandex.ru"
+      },
+      {
+       "name": "Телефон",
+       "value": "+7 918 367-71-03",
+       "text": "Срочные вопросы заказа и доставки в рабочее время",
+       "href": "tel:+79183677103"
+      },
+      {
+       "name": "Личный кабинет",
+       "value": "Обращения",
+       "text": "История переписки остаётся в аккаунте",
+       "href": "/personal/appeals/"
+      },
+      {
+       "name": "Мы в социальных сетях",
+       "value": "Телеграм",
+       "text": "insystemoutnews",
+       "href": "https://t.me/insystemoutnews"
+      }
+     ]
+    },
+    {
+     "type": "topics",
+     "topics": [
+      {
+       "code": "distributors",
+       "title": "Дистрибьюторы",
+       "lead": "Ищем площадки, которые понимают дропы и бережно показывают вещи.",
+       "action": {
+        "label": "Написать на почту",
+        "href": "mailto:insystemout@yandex.ru"
+       },
+       "rows": [
+        {
+         "title": "Кого мы ищем",
+         "items": [
+          {
+           "text": "Концепт-сторы, селективные бутики, сильные e-com площадки.",
+           "marker": "dot"
+          },
+          {
+           "text": "Команды с опытом работы дропами и ограниченными тиражами.",
+           "marker": "dot"
+          },
+          {
+           "text": "Партнёров, разделяющих и уважающих наш подход, готовых к бережной визуальной подаче.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Что написать",
+         "text": "Если вы заинтересованы в сотрудничестве, напишите нам на почту и уточните:",
+         "items": [
+          {
+           "text": "регион или регионы;",
+           "marker": "dot"
+          },
+          {
+           "text": "формат магазина;",
+           "marker": "dot"
+          },
+          {
+           "text": "ссылки на витрины, сайты, соцсети;",
+           "marker": "dot"
+          },
+          {
+           "text": "ориентировочный объём и сроки запуска.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        }
+       ]
+      },
+      {
+       "code": "partnership",
+       "title": "Партнёрство",
+       "lead": "Мы открыты к совместным работам, коллаборациям и спецпроектам. Если ваша идея делает хомо сапиенс умнее и красивее, мы на одной частоте.",
+       "action": {
+        "label": "Заполнить заявку",
+        "href": "https://insystemout.com/auth/"
+       },
+       "rows": [
+        {
+         "title": "Форматы",
+         "items": [
+          {
+           "text": "Коллаборация (уровень редкости «Коллаб»): совместные брендированные модули, капсулы, аксессуары и плагины в лимитированных дропах.",
+           "marker": "dot"
+          },
+          {
+           "text": "Контент и медиа: кампании, лукбуки, видео и музыка, иммерсивные истории с чит-кодами и идеями из Codex.",
+           "marker": "dot"
+          },
+          {
+           "text": "События и пространства: поп-апы, инсталляции, арт-показы, перформансы, лекции и воркшопы.",
+           "marker": "dot"
+          },
+          {
+           "text": "Технологии и материалы: устойчивые ткани, инженерные узлы, эксперименты с посадкой и вентиляцией. Без «магии», только проверяемые решения.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Кого мы ищем",
+         "items": [
+          {
+           "text": "Бренды, художников и пространства, близкие к эстетике sci-fi и ценностям устойчивости.",
+           "marker": "dot"
+          },
+          {
+           "text": "Партнёров, умеющих работать с дроп-логикой и ограниченными тиражами.",
+           "marker": "dot"
+          },
+          {
+           "text": "Команды с сильной визуальной культурой и этикой производства.",
+           "marker": "dot"
+          },
+          {
+           "text": "Площадки, понятные нашей аудитории.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Что указать в заявке",
+         "items": [
+          {
+           "text": "идея и цель;",
+           "marker": "dot"
+          },
+          {
+           "text": "формат: капсула, плагин, ивент, контент;",
+           "marker": "dot"
+          },
+          {
+           "text": "метод (Киберфлекс или Неориентал) и предполагаемые модули;",
+           "marker": "dot"
+          },
+          {
+           "text": "тираж и сроки;",
+           "marker": "dot"
+          },
+          {
+           "text": "бюджет и модель расчётов;",
+           "marker": "dot"
+          },
+          {
+           "text": "рынок и регион;",
+           "marker": "dot"
+          },
+          {
+           "text": "примеры работ и ссылки.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "Форма откроется после входа в аккаунт. Можно и просто написать на insystemout@yandex.ru."
+        }
+       ]
+      },
+      {
+       "code": "career",
+       "title": "Карьера",
+       "lead": "Мы строим InSystemOut как живую систему: бренд, лабораторию и инструмент, который помогает человеку быть умнее, гибче и красивее в реальном мире. Для этого нам нужны люди, а не «ресурсы».",
+       "action": {
+        "label": "Откликнуться",
+        "href": "/personal/appeals/"
+       },
+       "rows": [
+        {
+         "title": "Продукт и одежда",
+         "items": [
+          {
+           "text": "дизайнеры одежды (модульные системы, техвещи, киберпанк и футуристичная эстетика).",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Визуал и медиа",
+         "items": [
+          {
+           "text": "графические дизайнеры;",
+           "marker": "dot"
+          },
+          {
+           "text": "фотографы, видеографы, режиссёры и монтажёры;",
+           "marker": "dot"
+          },
+          {
+           "text": "motion-дизайнеры;",
+           "marker": "dot"
+          },
+          {
+           "text": "копирайтеры и сторителлеры, умеющие работать с нейросетями, идеями и мифологией бренда.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Цифра и продукт",
+         "items": [
+          {
+           "text": "продуктовые дизайнеры (UX/UI) и веб-разработчики;",
+           "marker": "dot"
+          },
+          {
+           "text": "специалисты по e-commerce и аналитике;",
+           "marker": "dot"
+          },
+          {
+           "text": "разработчики внутренних инструментов, интеграций и автоматизаций.",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Операции и производство",
+         "items": [
+          {
+           "text": "продакт-менеджеры (производство, контроль качества, сроки).",
+           "marker": "dot"
+          }
+         ],
+         "scale": []
+        },
+        {
+         "title": "Партнёры-производства",
+         "items": [
+          {
+           "text": "швейные цеха и мастерские, готовые работать с небольшими сериями и сложными конструкциями;",
+           "marker": "dot"
+          },
+          {
+           "text": "экспериментальные лаборатории по материалам и фурнитуре.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "Не увидели свою роль, но чувствуете, что можете усилить систему? Всё равно напишите. Мы думаем категориями модулей, а не должностей."
+        },
+        {
+         "title": "Что для нас важно",
+         "items": [
+          {
+           "text": "интерес к футуризму, системному дизайну и модульной логике;",
+           "marker": "dot"
+          },
+          {
+           "text": "этика производства и уважение к человеку, который будет носить вещь;",
+           "marker": "dot"
+          },
+          {
+           "text": "аккуратность и ответственность в работе;",
+           "marker": "dot"
+          },
+          {
+           "text": "готовность работать дропами, итерациями и на длинную дистанцию.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "Формат обсуждаем: проектная занятость, партнёрство, частичная или полная вовлечённость. География не критична, важны качество и коммуникация."
+        },
+        {
+         "title": "Как откликнуться",
+         "text": "Напишите через личный кабинет и укажите:",
+         "items": [
+          {
+           "text": "кто вы и чем занимаетесь сейчас;",
+           "marker": "dot"
+          },
+          {
+           "text": "в чём видите свою роль в InSystemOut;",
+           "marker": "dot"
+          },
+          {
+           "text": "страну и город;",
+           "marker": "dot"
+          },
+          {
+           "text": "желаемый формат сотрудничества;",
+           "marker": "dot"
+          },
+          {
+           "text": "ссылки на портфолио, кейсы, проекты;",
+           "marker": "dot"
+          },
+          {
+           "text": "коротко: какую часть системы хотите взять на себя.",
+           "marker": "dot"
+          }
+         ],
+         "scale": [],
+         "note": "Мы читаем все отклики. Если ваш профиль резонирует с задачами текущего или следующего дропа, вернёмся к вам и продолжим диалог."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "politics",
+   "path": "/service/codex/politics/",
+   "meta": {
+    "title": "Компания — InSystemOut",
+    "description": "Публичная оферта, политика конфиденциальности и реквизиты InSystemOut.",
+    "index": true
+   },
+   "blocks": [
+    {
+     "type": "pageHead",
+     "title": "Компания",
+     "nav": [
+      {
+       "label": "Частые вопросы",
+       "href": "/service/codex/system/",
+       "current": false
+      },
+      {
+       "label": "Заказ",
+       "href": "/service/codex/order/",
+       "current": false
+      },
+      {
+       "label": "Связь",
+       "href": "/service/codex/connection/",
+       "current": false
+      },
+      {
+       "label": "Компания",
+       "href": "/service/codex/politics/",
+       "current": true
+      }
+     ]
+    },
+    {
+     "type": "questions",
+     "search": {
+      "label": "Поиск по документам",
+      "placeholder": "Например, возврат"
+     },
+     "topics": [
+      {
+       "code": "offer",
+       "title": "Публичная оферта",
+       "items": [
+        {
+         "question": "Общие положения",
+         "answer": [
+          {
+           "text": "Публичная оферта о заключении договора розничной купли-продажи товаров дистанционным способом.",
+           "marker": "none"
+          },
+          {
+           "text": "Настоящий документ (далее — «Оферта») является официальным предложением Продавца заключить договор розничной купли-продажи товаров дистанционным способом с любым дееспособным лицом, принявшим условия Оферты (далее — «Покупатель»), в порядке статьи 437 Гражданского кодекса РФ.",
+           "marker": "none"
+          },
+          {
+           "text": "Акцептом признаются действия Покупателя по оформлению заказа на Сайте; в случаях, когда условиями предусмотрена предоплата, — также его оплата (полностью или частично), если иное прямо не указано на Сайте или в настоящей Оферте.",
+           "marker": "none"
+          },
+          {
+           "text": "В своей деятельности Продавец руководствуется положениями Гражданского кодекса Российской Федерации, Законом РФ от 07.02.1992 № 2300-1 «О защите прав потребителей», Постановлением Правительства РФ от 31.12.2020 № 2463 «Об утверждении Правил продажи товаров по договору розничной купли-продажи…», а также иными нормами действующего законодательства Российской Федерации.",
+           "marker": "none"
+          },
+          {
+           "title": "Неотъемлемые части Оферты",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Порядок доставки товара — раздел «Доставка» (расположен на Сайте).",
+           "marker": "dot"
+          },
+          {
+           "text": "Порядок возврата товара — раздел «Обмен и возврат» (расположен на Сайте).",
+           "marker": "dot"
+          },
+          {
+           "text": "Политика конфиденциальности — размещена на Сайте.",
+           "marker": "dot"
+          },
+          {
+           "text": "Перед заключением договора и оплатой, пожалуйста, внимательно ознакомьтесь с условиями ниже. Если вы не согласны с какими-либо условиями, откажитесь от заключения договора или направьте запрос за разъяснениями на e-mail: insystemout@yandex.ru.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "Термины и определения",
+         "answer": [
+          {
+           "text": "Продавец — Индивидуальный предприниматель Колбасов Александр Константинович",
+           "marker": "none"
+          },
+          {
+           "text": "ИНН: 236502893561",
+           "marker": "none"
+          },
+          {
+           "text": "ОГРН/ОГРНИП: 324237500011861",
+           "marker": "none"
+          },
+          {
+           "text": "Юридический адрес: Россия, Краснодарский край, г. Краснодар, ул. Восточно-кругликовская 76/4, кв. 94, 350900",
+           "marker": "none"
+          },
+          {
+           "text": "Электронная почта: insystemout@yandex.ru",
+           "marker": "none"
+          },
+          {
+           "text": "Тел.: +7 918 367-71-03",
+           "marker": "none"
+          },
+          {
+           "text": "Сайт (интернет-магазин): insystemout.com (далее — «Сайт»), содержащий каталог Товаров и функционал оформления Заказов.",
+           "marker": "none"
+          },
+          {
+           "text": "Пользователь — физическое лицо, посетившее Сайт и/или прошедшее Регистрацию.",
+           "marker": "none"
+          },
+          {
+           "text": "Акцепт — действие Пользователя, означающее полное и безоговорочное принятие условий Оферты. Акцептом признаётся оформление Заказа на Сайте; при установленной предоплате — также оплата (полностью или частично).",
+           "marker": "none"
+          },
+          {
+           "text": "Регистрация — заполнение Пользователем формы Сайта с созданием учётной записи.",
+           "marker": "none"
+          },
+          {
+           "text": "Личный кабинет — персонализированный раздел Сайта, доступный после Регистрации, предоставляющий инструменты для оформления и отслеживания Заказов и взаимодействия с Продавцом.",
+           "marker": "none"
+          },
+          {
+           "text": "Покупатель — Пользователь, оформивший Заказ в Интернет-магазине.",
+           "marker": "none"
+          },
+          {
+           "text": "Товар — продукция Продавца, представленная к продаже на Сайте.",
+           "marker": "none"
+          },
+          {
+           "text": "Заказ — оформленное по форме Продавца намерение Покупателя приобрести Товар, отправленное через Сайт и/или по телефону оператору Продавца, с возможностью доставки по указанному адресу.",
+           "marker": "none"
+          },
+          {
+           "text": "Продажа товаров дистанционным способом — продажа по договору розничной купли-продажи, заключаемому на основании ознакомления Покупателя с описанием Товара, размещённым в Интернет-магазине (без непосредственного контакта продавца и покупателя при заключении договора).",
+           "marker": "none"
+          },
+          {
+           "text": "Предзаказ — заказ Товара из ассортимента Продавца, который в момент оформления Заказа отсутствует на складе, но подлежит стандартному серийному производству и поставке (дроп). Предзаказанный Товар оплачивается Покупателем заранее и отгружается после его поступления на склад Продавца, при этом к такому Товару применяются общие правила возврата, указанные в настоящей Оферте и разделе «Обмен и возврат».",
+           "marker": "none"
+          },
+          {
+           "text": "Персональный заказ — заказ Товара из ассортимента Продавца (включая модули, плагины, модульные конфигурации и иные изделия бренда InSystemOut), изготавливаемого специально по поручению Покупателя, на основании его выбора модели, размера и/или иных параметров, не находящегося в свободном наличии на складе и не подлежащего производству без такого заказа. Такие Товары имеют индивидуально-определённые свойства и предназначены для использования конкретным Покупателем.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "1. Порядок заключения Договора, акцепт",
+         "answer": [
+          {
+           "title": "1.1. Способ заключения.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Договор розничной купли-продажи заключается путём акцепта настоящей оферты. Акцептом признаётся оформление Заказа Пользователем на Сайте; с момента акцепта Пользователь приобретает статус Покупателя.",
+           "marker": "none"
+          },
+          {
+           "title": "1.2. Заявления и согласия Покупателя при акцепте.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Оформляя Заказ (совершая акцепт оферты), Покупатель тем самым:",
+           "marker": "none"
+          },
+          {
+           "text": "подтверждает, что ознакомился и безусловно принимает условия Договора; ознакомлен с основными потребительскими свойствами Товара; проинформирован об адресе (месте нахождения) Продавца, месте изготовления Товара, полном фирменном наименовании Продавца, цене и условиях приобретения Товара, о его доставке, гарантийном сроке, порядке оплаты, а также о сроке действия предложения о заключении Договора;",
+           "marker": "dot"
+          },
+          {
+           "text": "даёт согласие на обработку своих персональных данных, указанных при оформлении Заказа, в целях заключения и исполнения Договора;",
+           "marker": "dot"
+          },
+          {
+           "text": "гарантирует достоверность и актуальность сведений, предоставленных о себе;",
+           "marker": "dot"
+          },
+          {
+           "text": "подтверждает наличие необходимой гражданской дееспособности.",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "2. Предмет Договора",
+         "answer": [
+          {
+           "title": "2.1. Предмет и обязанности.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец обязуется передать в собственность Покупателя Товар в соответствии с параметрами заказа, а Покупатель обязуется принять и оплатить Товар в порядке и на условиях, предусмотренных Договором.",
+           "marker": "none"
+          },
+          {
+           "title": "2.2. Информация о товарах и срок изготовления.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "На Сайте Продавца размещается информация о товарах:",
+           "marker": "none"
+          },
+          {
+           "text": "имеющихся в наличии;",
+           "marker": "dot"
+          },
+          {
+           "text": "подлежащих изготовлению после оформления заказа. Для Товаров, оформленных как Персональный заказ, на Сайте указываются особенности изготовления и ориентировочный срок производства. Стандартный срок изготовления Персонального заказа составляет от 14 (четырнадцати) до 30 (тридцати) рабочих дней с момента поступления оплаты, если иное прямо не указано в описании Товара на Сайте. Фактический срок может отличаться в зависимости от загрузки производства; в случае существенной задержки Продавец уведомляет Покупателя и предлагает дождаться исполнения либо оформить возврат оплаты за Персональный заказ.",
+           "marker": "dot"
+          },
+          {
+           "text": "Вся информация о Товаре доведена до сведения Покупателя на Сайте Продавца, на этикетках, путём нанесения маркировки или иным способом, принятым для соответствующих видов товаров, в том числе при обращении в службу поддержки Продавца.",
+           "marker": "none"
+          },
+          {
+           "text": "Информация о сроке индивидуального изготовления товара предоставляется Покупателю после оформления Заказа; указанный срок зависит от наличия заказанных товаров на складе Продавца и времени, необходимого на производство и доставку Заказа.",
+           "marker": "none"
+          },
+          {
+           "title": "2.3. Представление товара на Сайте.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Товар представлен на Сайте в виде фото-образцов, являющихся собственностью Продавца. Каждый фото-образец сопровождается текстовой информацией: наименованием, размерным рядом (при необходимости), ценой и описанием товара.",
+           "marker": "none"
+          },
+          {
+           "text": "Все информационные материалы носят справочный характер и не могут в полной мере передавать свойства и характеристики товара (включая цвета, размеры и формы). Качество, настройки и особенности экрана устройства Покупателя могут искажать цветовую гамму представленного товара.",
+           "marker": "none"
+          },
+          {
+           "title": "2.4. Запрос разъяснений.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "В случае возникновения у Покупателя вопросов, касающихся свойств и характеристик товара, Покупатель вправе до оформления заказа обратиться к Продавцу по контактам, указанным на Сайте.",
+           "marker": "none"
+          },
+          {
+           "title": "2.5. Поручение исполнения третьим лицам.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Осуществляя Заказ, Покупатель соглашается с тем, что Продавец может поручить исполнение Договора третьему лицу, при этом оставаясь ответственным за его исполнение перед Покупателем.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "3. Оформление заказа",
+         "answer": [
+          {
+           "title": "3.1. Способы оформления.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Заказ может быть оформлен Покупателем в период размещения Товара на Сайте следующими способами:",
+           "marker": "none"
+          },
+          {
+           "text": "через Интернет-магазин: путем самостоятельного помещения Товара в «Корзину» и заполнения обязательных полей формы заказа;",
+           "marker": "dot"
+          },
+          {
+           "text": "устно по телефону: в рабочее время, указанное на Сайте, сообщив сотруднику Продавца необходимые данные для оформления.",
+           "marker": "dot"
+          },
+          {
+           "title": "3.2. Подтверждение и принятие к исполнению.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "После обработки заказа Продавец направляет Покупателю уведомление о подтверждении заказа с его уникальным номером на e-mail и/или SMS.",
+           "marker": "none"
+          },
+          {
+           "text": "Заказ считается принятым к исполнению после направления Покупателю электронного сообщения о подтверждении и/или отображения на Сайте сообщения о создании заказа с указанием его номера.",
+           "marker": "none"
+          },
+          {
+           "title": "3.3. Уточнение данных.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец вправе обратиться к Покупателю для уточнения/согласования параметров заказа по телефону и/или e-mail, указанным при оформлении или в Личном кабинете.",
+           "marker": "none"
+          },
+          {
+           "text": "При отсутствии ответа Покупателя в течение 48 часов Продавец вправе исключить из заказа спорные позиции либо аннулировать заказ полностью.",
+           "marker": "none"
+          },
+          {
+           "title": "3.4. Невозможность исполнения.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец уведомляет Покупателя о невозможности исполнить заказ полностью или частично в случаях, включая, но не ограничиваясь:",
+           "marker": "none"
+          },
+          {
+           "text": "технической ошибки, по которой Товар отображается на Сайте;",
+           "marker": "dot"
+          },
+          {
+           "text": "отсутствие необходимых материалов/комплектующих для индивидуального изготовления товара, либо временное отсутствие товара на складе.",
+           "marker": "dot"
+          },
+          {
+           "text": "После уведомления Покупатель вправе:",
+           "marker": "none"
+          },
+          {
+           "text": "отменить заказ полностью;",
+           "marker": "dot"
+          },
+          {
+           "text": "согласиться на частичное исполнение;",
+           "marker": "dot"
+          },
+          {
+           "text": "оформить предзаказ на отсутствующие позиции.",
+           "marker": "dot"
+          },
+          {
+           "text": "Если ответ от Покупателя не получен в течение 48 часов с момента уведомления, Продавец вправе аннулировать заказ полностью либо частично с направлением соответствующего сообщения на e-mail Покупателя.",
+           "marker": "none"
+          },
+          {
+           "title": "3.5. Возврат при аннулировании.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "В случае полного или частичного аннулирования заказа, который был предварительно оплачен Покупателем, Покупателю возвращается стоимость Товара, исключенного из заказа, способом, которым был оплачен Товар.",
+           "marker": "none"
+          },
+          {
+           "title": "3.6. Особенности оформления Персонального заказа.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Товары, доступные в формате Персонального заказа, имеют специальную пометку на кнопке товара и при оформлении заказа («персональный заказ», «подзаказ» и т.п.).",
+           "marker": "dot"
+          },
+          {
+           "text": "При добавлении Персонального заказа в корзину и на этапе оформления Заказа Покупателю отображается текст условий Персонального заказа и/или ссылка на раздел «Персональный заказ» на Сайте. Оформляя Персональный заказ и проставляя отметку (чек-бокс) о согласии, Покупатель подтверждает, что ознакомлен и согласен с особыми условиями изготовления и невозвратности таких Товаров.",
+           "marker": "dot"
+          },
+          {
+           "text": "В случае, если в одном Заказе содержатся как Товары в наличии, так и Товары по Персональному заказу и/или предзаказу, Продавец вправе осуществить поставку таких Товаров отдельными отправлениями: Товары в наличии отгружаются в общие сроки, Товары по Персональному заказу и/или предзаказу — после их изготовления и/или поступления на склад.",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "4. Цена и порядок оплаты",
+         "answer": [
+          {
+           "title": "4.1. Цена и состав заказа.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Цена Товара указывается на Сайте рядом с карточкой Товара. Общая стоимость Заказа формируется из суммарной стоимости выбранных Товаров и стоимости доставки (если применяется).",
+           "marker": "none"
+          },
+          {
+           "title": "4.2. Изменение цен.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Указанная на сайте цена товара может быть изменена Продавцом в одностороннем порядке, при этом цена на заказанный и оплаченный Покупателем товар изменению не подлежит.",
+           "marker": "none"
+          },
+          {
+           "title": "4.3. Способы оплаты.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "На этапе оформления Заказа Покупателю предоставляется возможность выбрать доступный способ оплаты из перечня, предусмотренного на Сайте для соответствующего региона/валюты.",
+           "marker": "none"
+          },
+          {
+           "title": "4.4. Стоимость доставки.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Расходы по доставке не входят в цену Товара и оплачиваются отдельно. Информация о стоимости доставки по РФ рассчитывается автоматически при оформлении. Окончательная стоимость международной доставки (вне РФ) может рассчитываться индивидуально с учётом тарифов перевозчика и сообщается Покупателю на завершающем этапе оформления Заказа.",
+           "marker": "none"
+          },
+          {
+           "title": "4.5. Передача при безналичной оплате.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Товар, оплачиваемый безналичным способом (включая оплату через сервисы рассрочки/кредитования), передаётся в службу доставки после поступления денежных средств Продавцу либо уполномоченному им лицу/партнёру платёжного сервиса.",
+           "marker": "none"
+          },
+          {
+           "title": "4.6. Банковские карты: авторизация и безопасность.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Операции по банковским картам совершаются держателем карты либо уполномоченным им лицом; авторизация операций осуществляется банком-эмитентом/эквайером. Банк вправе отказать в операции при наличии признаков мошеннической активности. Мошеннические действия преследуются в соответствии с законодательством РФ, включая нормы об ответственности за мошенничество.",
+           "marker": "none"
+          },
+          {
+           "title": "4.7. Скидки и акции.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец вправе устанавливать скидки на Товары, проводить самостоятельные и/или партнёрские акции. Виды, условия и сроки действия скидок/акций публикуются на Сайте и могут изменяться Продавцом в одностороннем порядке. При наличии у Покупателя права на скидку итоговая стоимость Заказа уменьшается на сумму такой скидки и фиксируется в подтверждении Заказа.",
+           "marker": "none"
+          },
+          {
+           "title": "4.8. Рассрочка и кредитование.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец вправе привлекать третьих лиц (в т.ч. кредитные организации, сервисы рассрочки) для предоставления Покупателю возможности оплаты в рассрочку/за счёт заемных средств. Отношения между Покупателем и таким третьим лицом регулируются их отдельным договором. За продавцом сохраняются обязательства по настоящему договору в части поставки и качества товаров.",
+           "marker": "none"
+          },
+          {
+           "title": "4.9. Оплата третьим лицом.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Покупатель вправе возложить оплату на третье лицо. Платёж, содержащий реквизиты счета/Заказа, рассматривается как произведённый по поручению Покупателя. Продавец принимает такую оплату и исполняет Заказ в общем порядке. Рекомендуется использовать персональные платёжные средства Покупателя, поскольку возврат денежных средств осуществляется, как правило, тем же способом и по тем же реквизитам, с которых поступил платёж.",
+           "marker": "none"
+          },
+          {
+           "title": "4.10. Электронный чек.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Доказательством направления Продавцом электронного чека Покупателю являются данные оператора фискальных данных, указанного в чеке.",
+           "marker": "none"
+          },
+          {
+           "title": "4.11. Оплата Персонального заказа.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Персональные заказы подлежат 100% (сто-процентной) предоплате. Производство Товара по Персональному заказу начинается после поступления полной оплаты на расчётный счёт Продавца либо уполномоченного платёжного сервиса.",
+           "marker": "none"
+          },
+          {
+           "text": "Персональный заказ не изготавливается и не запускается в производство без предварительной оплаты.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "5. Доставка",
+         "answer": [
+          {
+           "title": "5.1. Способы, сроки и стоимость.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Способы и ориентировочные сроки доставки, а также стоимость услуг по доставке указаны на Сайте в разделе «Доставка». Указанные сроки и наличие Товаров являются ориентировочными и могут варьироваться в зависимости от адреса и выбранной службы доставки; окончательные параметры доставки согласуются Сторонами индивидуально на этапе подтверждения Заказа.",
+           "marker": "none"
+          },
+          {
+           "title": "5.2. Порядок вручения.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "При доставке по адресу Покупатель обязуется принять Заказ в согласованный интервал. Доставленный Товар передаётся Покупателю, а при его отсутствии — надлежащему Получателю.",
+           "marker": "none"
+          },
+          {
+           "text": "Получателем признаётся лицо, которое:",
+           "marker": "none"
+          },
+          {
+           "text": "указано Покупателем (Ф.И.О.) при оформлении Заказа, либо",
+           "marker": "dot"
+          },
+          {
+           "text": "находится по адресу доставки и может сообщить номер Заказа/иные идентификаторы.",
+           "marker": "dot"
+          },
+          {
+           "text": "Такое лицо считается уполномоченным Покупателем на получение Товара и совершение необходимых юридически значимых действий, связанных с приёмкой.",
+           "marker": "none"
+          },
+          {
+           "text": "Покупатель или Получатель подтверждает приёмку путём подписания акта приёма-передачи/курьерной накладной и предъявления документа, удостоверяющего личность, для визуальной проверки. При отказе от предъявления документа курьер вправе не передавать Товар; услуга по доставке в этом случае считается оказанной.",
+           "marker": "none"
+          },
+          {
+           "text": "Получатель обязан осмотреть Товар при вручении: проверить количество, ассортимент, комплектность и целостность упаковки. Товар, принятый без замечаний, считается переданным надлежащего качества, в согласованной комплектности и ассортименте. Время ожидания курьера составляет до 15 минут с момента уведомления о прибытии по адресу доставки.",
+           "marker": "none"
+          },
+          {
+           "text": "Если курьер прибыл в согласованный интервал, но Товар не был принят по причинам, зависящим от Покупателя, услуга доставки считается оказанной в полном объеме. Для повторной доставки Покупатель обращается к Продавцу и оплачивает её стоимость повторно.",
+           "marker": "none"
+          },
+          {
+           "text": "Обязанность Продавца передать Товар Покупателю считается исполненной в момент вручения Товара Получателю сотрудником службы доставки (отметка/подпись в документах перевозчика).",
+           "marker": "none"
+          },
+          {
+           "title": "5.3. Риск случайной утраты или повреждения.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Риск случайного повреждения или случайной утраты Товара переходит к Покупателю с момента передачи ему Заказа и (или) проставления Получателем Заказа подписи в документах, подтверждающих доставку Заказа. В случае недоставки Заказа по вине Продавца, он возмещает Покупателю стоимость предоплаченного Покупателем Заказа и доставки в полном объеме после получения от Службы доставки подтверждения утраты Заказа.",
+           "marker": "none"
+          },
+          {
+           "title": "5.4. Привлечение третьих лиц и персональные данные.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Доставка может осуществляться с привлечением третьих лиц (курьерские/логистические компании). Продавец остаётся ответственным перед Покупателем за надлежащее исполнение своих обязательств. Покупатель соглашается, что для целей доставки его персональная информация (в объёме, необходимом для оказания услуги) может быть передана соответствующей службе доставки. Передача и обработка персональных данных осуществляются в соответствии с Политикой конфиденциальности Продавца и применимым законодательством.",
+           "marker": "none"
+          },
+          {
+           "title": "5.5. Правила служб доставки.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "При доставке Товара третьими лицами (CDEK, Почта России и прочие.) сроки и порядок доставки регулируются правилами соответствующей организации. На Сайте и/или при оформлении Заказа Покупателю предлагаются доступные на текущий момент варианты доставки для его региона.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "6. Ответственность сторон",
+         "answer": [
+          {
+           "title": "6.1. Общие положения.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Стороны несут ответственность за неисполнение либо ненадлежащее исполнение обязательств по Договору в соответствии с законодательством Российской Федерации.",
+           "marker": "none"
+          },
+          {
+           "title": "6.2. Ограничение ответственности Продавца.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец не несёт ответственности (в пределах, допускаемых законодательством РФ) за:",
+           "marker": "none"
+          },
+          {
+           "text": "ненадлежащее исполнение Договора по продаже или доставке Товара в связи с предоставлением Покупателем недостоверных данных (контактов, адреса доставки и т.п.);",
+           "marker": "dot"
+          },
+          {
+           "text": "ущерб любого рода, понесенный Пользователем, из-за утери и/или разглашения своих данных, необходимых для доступа к Личному кабинету;",
+           "marker": "dot"
+          },
+          {
+           "text": "качество и бесперебойность работы сторонних сервисов связи/передачи данных, необходимых для оформления Заказа и оплаты;",
+           "marker": "dot"
+          },
+          {
+           "text": "любой вред оборудованию/ПО Пользователя, возникший при использовании внешних ресурсов, на которые ведут гиперссылки, размещённые Пользователями в отзывах или иных открытых разделах Сайта.",
+           "marker": "dot"
+          },
+          {
+           "text": "Ни одно из положений настоящего пункта не ограничивает гарантии и права потребителя, предоставленные законом.",
+           "marker": "none"
+          },
+          {
+           "title": "6.3. Ответственность Покупателя.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Покупатель отвечает за:",
+           "marker": "none"
+          },
+          {
+           "text": "достоверность сведений, указанных при оформлении Заказа (включая адрес и контактные данные для доставки/связи);",
+           "marker": "dot"
+          },
+          {
+           "text": "соблюдение инструкций по эксплуатации изделий и гарантийных условий;",
+           "marker": "dot"
+          },
+          {
+           "text": "действия, совершённые в Личном кабинете, а также действия лиц, которым Покупатель предоставил доступ к своей учётной записи;",
+           "marker": "dot"
+          },
+          {
+           "text": "выбор устойчивых средств аутентификации (пароля/кодов), их сохранность и конфиденциальность.",
+           "marker": "dot"
+          },
+          {
+           "text": "Все действия, совершённые с использованием учётной записи Покупателя, считаются действиями самого Покупателя до момента получения Продавцом уведомления о несанкционированном доступе.",
+           "marker": "none"
+          },
+          {
+           "title": "6.4. Форс-мажор.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Стороны освобождаются от ответственности за частичное/полное неисполнение обязательств при наступлении обстоятельств непреодолимой силы, не зависящих от воли Сторон и находящихся вне их контроля (в т.ч. чрезвычайные и неизбежные при данных условиях события: запретительные акты властей, стихийные бедствия, пожары, наводнения, землетрясения, военные действия, террористические акты, эпидемии, перебои в работе сетей связи/инфраструктуры, значительные технические сбои Сайта, вызванные внешними причинами). Сторона, для которой создалась невозможность исполнения, обязана уведомить другую Сторону в разумный срок. Если обстоятельства продолжаются более 3 (трёх) месяцев, каждая из Сторон вправе расторгнуть Договор в одностороннем порядке без возмещения убытков, произведя взаиморасчёты за фактически исполненные обязательства.",
+           "marker": "none"
+          },
+          {
+           "title": "6.5. Ограничения доступа и предотвращение злоупотреблений.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Покупатель соглашается, что в целях обеспечения безопасности Сайта, соблюдения требований законодательства РФ и защиты прав третьих лиц Продавец вправе применять к учётной записи Покупателя меры, включая ограничение либо блокировку доступа, в случаях:",
+           "marker": "none"
+          },
+          {
+           "text": "нарушения Покупателем условий настоящей оферты и/или Пользовательского соглашения;",
+           "marker": "dot"
+          },
+          {
+           "text": "выявления использования нескольких аккаунтов одним лицом, автоматизированных средств доступа, подозрительной активности (в т.ч. попыток обхода технических ограничений);",
+           "marker": "dot"
+          },
+          {
+           "text": "совершения Заказов, направленных на извлечение коммерческой выгоды путём перепродажи, скупки значительного количества Товаров/цифрового контента.",
+           "marker": "dot"
+          },
+          {
+           "text": "Указанные меры не распространяются на уже заключённые и подтверждённые к исполнению договоры розничной купли-продажи, если иное не обусловлено требованиями закона или мерами по предотвращению мошенничества.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "7. Гарантии",
+         "answer": [
+          {
+           "title": "7.1. Гарантийные сроки.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Гарантийный срок на продукцию бренда InSystemOut составляет 30 (тридцать) календарных дней с даты передачи Товара Покупателю. На иную продукцию (в т.ч. комплектующие, материалы, иные бренды) действует гарантийный срок, установленный её производителем. Гарантийный срок на фурнитуру соответствует гарантийному сроку на изделие в целом. Гарантийные обязательства Продавца не ограничивают права потребителя, предусмотренные законодательством РФ.",
+           "marker": "none"
+          },
+          {
+           "title": "7.2. Права Покупателя при обнаружении недостатков.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "В течение гарантийного срока Покупатель вправе предъявить Продавцу одно из требований, предусмотренных Законом РФ «О защите прав потребителей»:",
+           "marker": "none"
+          },
+          {
+           "text": "замену товара ненадлежащего качества на аналогичный товар надлежащего качества той же марки (модели, артикула);",
+           "marker": "dot"
+          },
+          {
+           "text": "замену товара ненадлежащего качества на товар другой марки из ассортимента сайта с соответствующим перерасчётом цены;",
+           "marker": "dot"
+          },
+          {
+           "text": "уменьшить стоимость приобретенного и оказавшегося некачественным товара соразмерно обнаруженным недостаткам;",
+           "marker": "dot"
+          },
+          {
+           "text": "безвозмездное устранение недостатков (ремонт) либо возмещение расходов на их исправление Покупателем;",
+           "marker": "dot"
+          },
+          {
+           "text": "возврат уплаченной суммы за товар (расторжение договора).",
+           "marker": "dot"
+          },
+          {
+           "title": "7.3. Начало течения гарантийного срока.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Гарантийный срок исчисляется с даты доставки товара Покупателю. Для сезонных товаров (например, пуховики, пальто, шапки и др.) гарантийный срок исчисляется с момента наступления соответствующего сезона и не ранее даты передачи Товара Покупателю; момент наступления сезона определяется уполномоченным органом субъекта РФ с учётом климатических условий по месту нахождения Покупателя.",
+           "marker": "none"
+          },
+          {
+           "title": "7.4. Соблюдение правил эксплуатации и ухода.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Покупатель обязан ознакомиться и соблюдать инструкции по уходу/эксплуатации, указанные на ярлыках/вложениях изделия и в карточке товара. В случае нарушения правил использования, ухода, хранения или транспортировки гарантийные обязательства Продавца по таким дефектам не применяются.",
+           "marker": "none"
+          },
+          {
+           "title": "7.5. Случаи, не являющиеся гарантийными.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Не относятся к гарантийным случаям (если они обусловлены эксплуатацией и не связаны с производственным недостатком):",
+           "marker": "none"
+          },
+          {
+           "text": "естественный износ в процессе ношения;",
+           "marker": "dot"
+          },
+          {
+           "text": "механические повреждения (разрывы, порезы, прожоги, потертости и т.п.);",
+           "marker": "dot"
+          },
+          {
+           "text": "изменение внешнего вида вследствие условий эксплуатации (выцветание/выгорание, загрязнения, пилинг/катышки и пр.);",
+           "marker": "dot"
+          },
+          {
+           "text": "повреждение/деформация фурнитуры, в т.ч. вызванная нарушением правил эксплуатации;",
+           "marker": "dot"
+          },
+          {
+           "text": "иные дефекты, возникшие вследствие нарушения правил использования, ухода, хранения или транспортировки, действий третьих лиц либо обстоятельств непреодолимой силы.",
+           "marker": "dot"
+          },
+          {
+           "title": "7.6. Проверка качества и экспертиза.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец вправе провести проверку качества (диагностику) изделия собственными силами и/или с привлечением независимой экспертизы для установления причин недостатков. Если будет установлено, что недостатки возникли из-за ненадлежащего использования, нарушения рекомендаций по уходу/эксплуатации либо иных обстоятельств, не связанных с производственным дефектом, в удовлетворении требований о гарантийном ремонте/замене/возврате может быть отказано; расходы на экспертизу в таком случае могут быть возложены на Покупателя в соответствии с законом.",
+           "marker": "none"
+          },
+          {
+           "text": "Процедура обращения по гарантии, адрес и форма заявления указаны в разделе «брак и гарантии» в Личном кабинете Покупателя.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "8. Программа лояльности, подарочные сертификаты",
+         "answer": [
+          {
+           "title": "8.1. Программа лояльности.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец вправе предоставлять Покупателям дополнительные привилегии (скидки, бонусы, промокоды, приоритет в предзаказах и т.п.) в соответствии с правилами программы лояльности, размещёнными на Сайте.",
+           "marker": "none"
+          },
+          {
+           "text": "Продавец вправе изменять условия программы лояльности путём публикации обновлённых правил на Сайте. Изменения применяются к операциям (начислениям/списаниям) после даты публикации и не имеют обратной силы, если иное прямо не предусмотрено правилами программы. Участие в программе и использование привилегий означает согласие с её правилами.",
+           "marker": "none"
+          },
+          {
+           "title": "8.2. Подарочные сертификаты.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец вправе выпускать и реализовывать подарочные сертификаты (бумажные и/или электронные) на свою продукцию в соответствии с правилами их использования, опубликованными на Сайте.",
+           "marker": "none"
+          },
+          {
+           "text": "Подарочный сертификат подтверждает право его держателя оплатить товары Продавца на сумму номинала (или остатка номинала) и не является платёжным средством, ценной бумагой или электронными деньгами.",
+           "marker": "none"
+          },
+          {
+           "text": "Срок действия сертификата указывается на самом сертификате/в электронном сообщении. Сертификаты, выданные до отмены/изменения правил, действуют до истечения указанного в них срока.",
+           "marker": "dot"
+          },
+          {
+           "text": "Сертификат может быть одноразовым или многоразовым (с частичным списанием) — вид указывается при выпуске. При частичной оплате остаток номинала сохраняется до окончания срока действия.",
+           "marker": "dot"
+          },
+          {
+           "text": "Сертификат нельзя обменять на денежные средства (полностью или частично), за исключением случаев, прямо предусмотренных законодательством РФ (в т.ч. при невозможности оказания услуг/поставки товара).",
+           "marker": "dot"
+          },
+          {
+           "text": "Сертификат не предназначен для покупки иных сертификатов. Возможность совмещения с акциями/скидками определяется действующими правилами.",
+           "marker": "dot"
+          },
+          {
+           "text": "В случае утраты/разглашения кода сертификата риски несёт его держатель. Перевыпуск возможен лишь при наличии регистрации сертификата в Личном кабинете Покупателя и сохранении неиспользованного остатка на момент обращения.",
+           "marker": "dot"
+          },
+          {
+           "text": "При возврате товара, оплаченного сертификатом, возврат стоимости производится сертификатом (восстановление остатка/выпуск нового сертификата); сумма, оплаченная банковской картой/иным способом, возвращается по исходному платёжному каналу.",
+           "marker": "dot"
+          },
+          {
+           "text": "Активируя/используя сертификат, Покупатель подтверждает ознакомление и согласие с правилами его использования.",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец оставляет за собой право вносить изменения в правила использования сертификатов, публикуя новую редакцию на Сайте. Такие изменения распространяются на операции по сертификатам после даты публикации и не затрагивают уже совершённые расчёты.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "9. Отказ/отмена заказа, возврат товара",
+         "answer": [
+          {
+           "title": "9.1. Право на отказ.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Покупатель вправе отказаться от Товара в любое время до его передачи, а после передачи — в сроки и на условиях, установленных действующим законодательством РФ для дистанционной продажи, если иное не предусмотрено настоящей Офертой в отношении Товаров, имеющих индивидуально-определённые свойства (Персональный заказ), либо непосредственно законодательством РФ. Подробные условия и порядок возврата опубликованы в разделе Сайта «Возврат».",
+           "marker": "none"
+          },
+          {
+           "title": "9.2. Уменьшение стоимости при возврате качественного товара.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "При возврате уплаченных средств за товар надлежащего качества Продавец вправе удержать сумму, на которую снизилась стоимость товара вследствие его полного/частичного использования, утраты товарного вида или по иным аналогичным основаниям (следы носки/стирки, утрата комплектности, повреждение упаковки и т.п.).",
+           "marker": "none"
+          },
+          {
+           "title": "9.3. Персональный заказ: отмена, обмен и возврат.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Персональный заказ изготавливается специально для Покупателя и не может быть реализован в общем ассортименте без существенной потери стоимости. В связи с этим Персональные заказы относятся к Товарам с индивидуально-определёнными свойствами в смысле действующего законодательства РФ.",
+           "marker": "dot"
+          },
+          {
+           "text": "С момента оплаты Персональный заказ не подлежит отмене по инициативе Покупателя, за исключением случаев, прямо предусмотренных законодательством РФ (включая существенное нарушение сроков исполнения обязательств Продавцом) либо когда Продавец самостоятельно предложил Покупателю возврат оплаты вместо ожидания исполнения.",
+           "marker": "dot"
+          },
+          {
+           "text": "Персональные заказы не подлежат обмену и возврату как Товары надлежащего качества (в т.ч. по мотивам «не подошёл размер/посадка/цвет/фасон», «передумал» и т.п.).",
+           "marker": "dot"
+          },
+          {
+           "text": "Возврат Персонального заказа возможен только при наличии подтверждённого производственного недостатка либо иного существенного недостатка Товара, а также при явном несоответствии заказанным параметрам (модель, размер, комплектация, согласованные индивидуальные элементы/модули/«плагины»). В таком случае к Персональному заказу применяются правила раздела «Брак / Ошибка комплектации» и гарантийные условия Продавца.",
+           "marker": "dot"
+          },
+          {
+           "text": "Подробный порядок оформления возврата и обмена, в том числе с учётом особенностей Персональных заказов и предзаказов, изложен в разделе «Обмен и возврат» на Сайте; указанный раздел является неотъемлемой частью настоящей Оферты.",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "10. Персональные данные",
+         "answer": [
+          {
+           "title": "10.1. Состав и предоставление данных.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "При оформлении Заказа на Сайте Покупатель предоставляет о себе следующие персональные данные: фамилия, имя, отчество, контактный телефон (мобильный и/или городской), адрес электронной почты, адрес доставки, а также иные сведения (далее – персональные данные). Продавец (оператор персональных данных) обрабатывает указанные данные в рамках настоящей оферты и Политики конфиденциальности.",
+           "marker": "none"
+          },
+          {
+           "title": "10.2. Цели и способы обработки.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Персональные данные обрабатываются способами, предусмотренными Федеральным законом № 152-ФЗ «О персональных данных», включая сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу (предоставление, доступ), обезличивание, блокирование, удаление и уничтожение, в том числе с использованием средств автоматизации. Цели обработки:",
+           "marker": "none"
+          },
+          {
+           "text": "регистрация/авторизация на Сайте и ведение Личного кабинета;",
+           "marker": "dot"
+          },
+          {
+           "text": "заключение и исполнение договора розничной купли-продажи (принятие и обработка Заказов, доставка, возвраты, расчёты, оформление кассовых чеков по 54-ФЗ);",
+           "marker": "dot"
+          },
+          {
+           "text": "клиентская поддержка и коммуникации по Заказам;",
+           "marker": "dot"
+          },
+          {
+           "text": "отправка информационных и рекламных сообщений при наличии соответствующего согласия Покупателя;",
+           "marker": "dot"
+          },
+          {
+           "text": "аналитика использования Сайта и улучшение сервисов.",
+           "marker": "dot"
+          },
+          {
+           "text": "Покупатель подтверждает ознакомление с Политикой конфиденциальности, размещённой на Сайте.",
+           "marker": "none"
+          },
+          {
+           "title": "10.3. Передача третьим лицам.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец вправе передавать персональные данные Покупателя третьим лицам на основании договоров поручения обработки данных — исключительно для целей исполнения обязательств перед Покупателем (курьерские и логистические компании, платёжные и эквайринговые сервисы и др.). Объём передаваемых данных ограничивается необходимым для оказания соответствующей услуги.",
+           "marker": "none"
+          },
+          {
+           "title": "10.4. Рекламно-информационные рассылки.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Предоставляя персональные данные при регистрации на Сайте, Покупатель соглашается на получение рассылок рекламного и информационного характера по указанным им номеру телефона и адресу электронной почты. Если Покупатель не желает получать рассылку от Продавца, он должен изменить соответствующие настройки подписки или сообщить об этом Продавцу иными способами.",
+           "marker": "none"
+          },
+          {
+           "title": "10.5. Права субъекта персональных данных.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Покупатель вправе запросить у Продавца сведения о своих персональных данных и их обработке, требовать уточнения, блокирования или уничтожения данных, если они неполные, устаревшие, неточные, незаконно полученные или не являются необходимыми для заявленной цели обработки, а также отозвать согласие на обработку персональных данных в порядке, установленном законодательством РФ. Обращения направляются по контактам, указанным в разделе «Контакты» Сайта.",
+           "marker": "none"
+          },
+          {
+           "title": "10.6. Файлы cookies и техническая информация.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец использует файлы cookies и иные аналогичные технологии. Также Продавец может получать информацию об IP-адресе и идентификаторах устройств посетителей Сайта. Эти данные применяются для обеспечения работоспособности Сайта, авторизации Пользователей, статистики и безопасности. Пользователь вправе ограничить или отключить cookies в настройках браузера; в этом случае часть функций Сайта может быть недоступна.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "11. Прочие условия",
+         "answer": [
+          {
+           "title": "11.1. Передача прав и обязанностей.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец вправе уступать права требования и/или поручать исполнение обязательств по Договору третьим лицам, а также осуществлять перевод долга в пределах, допускаемых законодательством РФ. При переводе долга согласие Покупателя запрашивается в случаях, предусмотренных законом. О совершённой уступке/привлечении третьих лиц Продавец уведомляет Покупателя в разумный срок, если иное не вытекает из характера обязательств.",
+           "marker": "none"
+          },
+          {
+           "title": "11.2. Доступность Сайта и сервисов.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Интернет-магазин и предоставляемые сервисы могут быть временно, частично или полностью недоступны в связи с профилактическими/техническими работами, сбоями оборудования, действиями третьих лиц или по иным техническим причинам. Продавец предпринимает разумные меры для обеспечения бесперебойной работы Сайта и по возможности информирует Пользователей о перерывах.",
+           "marker": "none"
+          },
+          {
+           "title": "11.3. Справочный характер информации.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Размещённые на Сайте сведения о сроках изготовления/доставки, наличии, стоимости и иные параметры Товаров носят информационный характер и могут отличаться в зависимости от выбранных параметров и региона. Обязательными для Сторон являются условия конкретного Заказа, оформленного Покупателем и подтверждённого Продавцом (в т.ч. в письме-подтверждении/Личном кабинете).",
+           "marker": "none"
+          },
+          {
+           "title": "11.4. Товарное предложение.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "Продавец вправе расширять или сокращать ассортимент, регулировать доступность Товаров для покупки, приостанавливать или прекращать продажу отдельных Товаров по своему усмотрению. Указанные изменения не применяются к уже подтверждённым к исполнению Заказам.",
+           "marker": "none"
+          },
+          {
+           "title": "11.5. Вопросы и споры.",
+           "text": "",
+           "marker": "dot"
+          },
+          {
+           "text": "По возникающим вопросам и претензиям По",
+           "marker": "none"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "privacy",
+       "title": "Политика конфиденциальности",
+       "items": [
+        {
+         "question": "1. Общие положения",
+         "answer": [
+          {
+           "text": "1.1. Настоящая Политика конфиденциальности (далее — «Политика») определяет порядок обработки и защиты персональных данных пользователей сайта insystemout.com (включая его поддомены и сервисы; далее — «Сайт»).",
+           "marker": "none"
+          },
+          {
+           "text": "1.2. Оператором персональных данных является Индивидуальный предприниматель Колбасов Александр Константинович, ОГРНИП 324237500011861, ИНН 236502893561, юридический адрес: 350900, РФ, Краснодарский край, г. Краснодар, ул. Восточно‑кругликовская 76/4, кв. 94 (далее — «Оператор», «мы», «нам»). Контакты: insystemout@yandex.ru, тел. +7 918 367‑71‑03.",
+           "marker": "none"
+          },
+          {
+           "text": "1.3. Мы обрабатываем персональные данные в соответствии с законодательством РФ, включая Федеральный закон № 152‑ФЗ «О персональных данных», № 149‑ФЗ «Об информации, информационных технологиях и о защите информации», и иные применимые акты.",
+           "marker": "none"
+          },
+          {
+           "text": "1.4. Используя Сайт (просматривая страницы, оформляя заказы, создавая учётную запись, заполняя формы) и/или передавая нам данные, пользователь подтверждает, что ознакомился с Политикой. Для отдельных целей (например, маркетинговые рассылки) может требоваться отдельное согласие.",
+           "marker": "none"
+          },
+          {
+           "text": "1.5. Отношения по продаже товаров регулируются Публичной офертой, размещённой на Сайте. В случае противоречия Политики и оферты в части обработки персональных данных применяется Политика.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "2. Термины",
+         "answer": [
+          {
+           "text": "2.1. Персональные данные — любая информация, относящаяся к прямо или косвенно определяемому физическому лицу.",
+           "marker": "none"
+          },
+          {
+           "text": "2.2. Обработка — любое действие с персональными данными (сбор, запись, хранение, использование, передача, обезличивание, блокирование, удаление, уничтожение), с использованием средств автоматизации или без них.",
+           "marker": "none"
+          },
+          {
+           "text": "2.3. Пользователь — физическое лицо, использующее Сайт и/или его сервисы.",
+           "marker": "none"
+          },
+          {
+           "text": "2.4. Иные термины применяются в значениях, установленных законодательством РФ.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "3. Состав обрабатываемых персональных данных",
+         "answer": [
+          {
+           "text": "Мы обрабатываем только те данные, которые необходимы для целей, указанных в разд. 6:",
+           "marker": "none"
+          },
+          {
+           "text": "Идентификационные и контактные данные: фамилия, имя, отчество (при наличии), e‑mail, телефон.",
+           "marker": "dot"
+          },
+          {
+           "text": "Адресные данные: адрес доставки/возврата.",
+           "marker": "dot"
+          },
+          {
+           "text": "Данные аккаунта: логин (e‑mail), пароль (хранится в виде хеша), настройки профиля.",
+           "marker": "dot"
+          },
+          {
+           "text": "Заказы и расчёты: сведения о заказах, статусах оплат/возвратов; полные реквизиты банковских карт мы не обрабатываем, платежи проводятся через платёжных партнёров; от них мы получаем только статусы операций и обезличенные/маскированные реквизиты при необходимости.",
+           "marker": "dot"
+          },
+          {
+           "text": "Обращения в поддержку и отзывы: сообщения, приложенные файлы/фото (если предоставлялись).",
+           "marker": "dot"
+          },
+          {
+           "text": "Технические и cookie‑данные (см. разд. 4).",
+           "marker": "dot"
+          },
+          {
+           "text": "Мы не запрашиваем паспортные данные и дату рождения для стандартных покупок. Если в конкретной процедуре (например, при возврате денежных средств отдельным способом) закон или платёжная система требуют дополнительные реквизиты, мы запросим их отдельно и используем строго для этой цели.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "4. Куки-файлы и техническая информация",
+         "answer": [
+          {
+           "text": "4.1. Мы используем куки-файлы и аналогичные технологии. При посещении Сайта автоматически могут собираться: IP‑адрес, дата и время действий, URL и реферер, тип/версия браузера и ОС, User‑Agent, ClientID (идентификатор браузера), разрешение экрана, данные о просмотренных товарах, события интерфейса (клик, наведение и т.п.).",
+           "marker": "none"
+          },
+          {
+           "text": "4.2. Cookies применяются для работы авторизации, «корзины», статистики, безопасности и улучшения сервиса. Вы можете ограничить или отключить cookies в настройках браузера — часть функций Сайта в этом случае может стать недоступной.",
+           "marker": "none"
+          },
+          {
+           "text": "4.3. При использовании средств веб‑аналитики и почтовых/смс‑сервисов мы обеспечиваем соблюдение требований законодательства РФ и заключаем необходимые договоры с поставщиками услуг.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "5. Правовые основания обработки",
+         "answer": [
+          {
+           "text": "Обработка осуществляется при наличии одного или нескольких оснований, предусмотренных ст. 6 152‑ФЗ, в том числе:",
+           "marker": "none"
+          },
+          {
+           "text": "согласие пользователя (например, на рассылки);",
+           "marker": "dot"
+          },
+          {
+           "text": "исполнение договора (оформление и доставка заказа, возвраты, гарантийная поддержка);",
+           "marker": "dot"
+          },
+          {
+           "text": "исполнение обязанностей по закону (включая оформление кассовых чеков по 54‑ФЗ, бухгалтерский/налоговый учёт);",
+           "marker": "dot"
+          },
+          {
+           "text": "реализация прав и законных интересов Оператора или третьих лиц при условии, что это не нарушает права и свободы пользователя (например, обеспечение безопасности, предотвращение мошенничества).",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "6. Цели обработки",
+         "answer": [
+          {
+           "text": "регистрация/авторизация на Сайте и ведение Личного кабинета;",
+           "marker": "dot"
+          },
+          {
+           "text": "приём, обработка и исполнение заказов; доставка, возвраты, взаиморасчёты, гарантийная поддержка;",
+           "marker": "dot"
+          },
+          {
+           "text": "выдача кассовых чеков и исполнение обязательных требований закона;",
+           "marker": "dot"
+          },
+          {
+           "text": "клиентская поддержка и коммуникации по заказам (сервисные уведомления);",
+           "marker": "dot"
+          },
+          {
+           "text": "улучшение Сайта, аналитика обезличенных данных, тестирование интерфейсов;",
+           "marker": "dot"
+          },
+          {
+           "text": "обеспечение безопасности, предотвращение мошенничества и злоупотреблений;",
+           "marker": "dot"
+          },
+          {
+           "text": "маркетинговые коммуникации (новости, акции, персональные предложения) — только при наличии отдельного согласия; отписаться можно по ссылке в письме или написав нам.",
+           "marker": "dot"
+          }
+         ]
+        },
+        {
+         "question": "7. Передача третьим лицам",
+         "answer": [
+          {
+           "text": "7.1. Мы можем передавать данные в объёме, необходимом для оказания услуг, следующим категориям получателей по договорам обработки/поручения:",
+           "marker": "none"
+          },
+          {
+           "text": "курьерские и логистические компании;",
+           "marker": "dot"
+          },
+          {
+           "text": "платёжные и эквайринговые сервисы, банки;",
+           "marker": "dot"
+          },
+          {
+           "text": "почтовые/смс‑операторы, сервисы рассылок;",
+           "marker": "dot"
+          },
+          {
+           "text": "поставщики ИТ‑инфраструктуры (хостинг, облака, e‑mail), сервисы веб‑аналитики и мониторинга.",
+           "marker": "dot"
+          },
+          {
+           "text": "7.2. Указанные лица обязаны обеспечивать конфиденциальность и безопасность данных и использовать их только для исполнения порученных задач.",
+           "marker": "none"
+          },
+          {
+           "text": "7.3. Передача государственным органам — только в случаях и порядке, предусмотренных законом.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "8. Локализация и трансграничная передача",
+         "answer": [
+          {
+           "text": "8.1. Первичный сбор и хранение персональных данных граждан РФ осуществляется на серверах на территории Российской Федерации.",
+           "marker": "none"
+          },
+          {
+           "text": "8.2. Трансграничная передача может осуществляться только при необходимости (например, при использовании зарубежного почтового/аналитического сервиса) и при соблюдении требований 152‑ФЗ: при наличии соответствующего правового основания, с обеспечением надлежащего уровня защиты и заключением необходимых договоров.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "9. Сроки хранения и удаление",
+         "answer": [
+          {
+           "text": "9.1. Мы храним данные не дольше, чем это необходимо для заявленных целей или установленных законом сроков (гражданское, бухгалтерское, налоговое законодательство).",
+           "marker": "none"
+          },
+          {
+           "text": "9.2. По достижении цели обработки, истечении обязательных сроков хранения либо при отзыве согласия (если иное не предусмотрено законом) данные уничтожаются или обезличиваются в разумный срок.",
+           "marker": "none"
+          },
+          {
+           "text": "9.3. Стандартные контрольные сроки исполнения запросов субъектов (см. разд. 10):",
+           "marker": "none"
+          },
+          {
+           "text": "блокирование неправомерно обрабатываемых/неточных данных — до 3 рабочих дней с момента выявления;",
+           "marker": "dot"
+          },
+          {
+           "text": "уточнение/исправление — до 7 рабочих дней с момента подтверждения неточности;",
+           "marker": "dot"
+          },
+          {
+           "text": "прекращение неправомерной обработки — до 3 рабочих дней;",
+           "marker": "dot"
+          },
+          {
+           "text": "уничтожение при невозможности обеспечить законность — до 10 рабочих дней;",
+           "marker": "dot"
+          },
+          {
+           "text": "прекращение обработки и уничтожение по достижении цели/отзыве согласия (если хранение более не требуется) — до 30 календарных дней.",
+           "marker": "dot"
+          },
+          {
+           "text": "Если уничтожение в указанный срок объективно невозможно — данные блокируются до их уничтожения, но не более 6 месяцев (если иное не предусмотрено законом).",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "10. Права пользователя и порядок запросов",
+         "answer": [
+          {
+           "text": "10.1. Пользователь имеет права, предусмотренные законодательством РФ, включая право:",
+           "marker": "none"
+          },
+          {
+           "text": "получать сведения об обработке своих данных;",
+           "marker": "dot"
+          },
+          {
+           "text": "требовать уточнения, блокирования или уничтожения данных, если они неполные, устаревшие, неточные, обработаны незаконно или не нужны для заявленной цели;",
+           "marker": "dot"
+          },
+          {
+           "text": "отозвать согласие на обработку данных;",
+           "marker": "dot"
+          },
+          {
+           "text": "обжаловать действия/бездействие Оператора в суд и/или в уполномоченный орган по защите прав субъектов персональных данных (Роскомнадзор).",
+           "marker": "dot"
+          },
+          {
+           "text": "10.2. Запрос можно направить на insystemout@yandex.ru с указанием ФИО, контактных данных и сути запроса (для идентификации и корректной обработки). Мы отвечаем в течение 30 календарных дней.",
+           "marker": "none"
+          },
+          {
+           "text": "10.3. При отзыве согласия мы прекращаем обработку на соответствующем основании и, если дальнейшее хранение не требуется по закону или договору, уничтожаем данные в срок, указанный в п. 9.3.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "11. Маркетинговые коммуникации",
+         "answer": [
+          {
+           "text": "11.1. Рекламно‑информационные сообщения направляются только при наличии отдельного согласия пользователя. Отказаться можно в любой момент: по ссылке «Отписаться» в письме или написав нам.",
+           "marker": "none"
+          },
+          {
+           "text": "11.2. Сервисные сообщения (статусы заказов, доставки, возвраты, безопасность аккаунта) могут направляться без отдельного согласия, так как необходимы для исполнения договора и законных обязанностей.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "12. Меры защиты",
+         "answer": [
+          {
+           "text": "Мы применяем правовые, организационные и технические меры, соразмерные рискам: ограничение и разграничение доступа, хеширование паролей, журналы действий, резервное копирование, использование сертифицированных средств защиты информации (где применимо), договорные обязательства конфиденциальности с сотрудниками и подрядчиками, принцип минимизации данных.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "13. Несовершеннолетние",
+         "answer": [
+          {
+           "text": "Сайт не предназначен для лиц младше 18 лет. Оформляя заказ/регистрацию, пользователь подтверждает достижение 18 лет или использование Сайта с согласия законного представителя. Если нам станет известно, что данные несовершеннолетнего обработаны без такого согласия, мы примем меры к их удалению.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "14. Пользователи за пределами РФ",
+         "answer": [
+          {
+           "text": "Для пользователей, проживающих вне РФ, могут действовать дополнительные императивные права их юрисдикции. Настоящая Политика не ограничивает такие права.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "15. Изменение Политики",
+         "answer": [
+          {
+           "text": "Мы можем обновлять Политику. Актуальная редакция публикуется на Сайте и вступает в силу с момента размещения, если иное не указано в тексте новой редакции.",
+           "marker": "none"
+          }
+         ]
+        },
+        {
+         "question": "16. Контакты Оператора",
+         "answer": [
+          {
+           "text": "ИП Колбасов Александр Константинович",
+           "marker": "none"
+          },
+          {
+           "text": "ОГРНИП 324237500011861, ИНН 236502893561",
+           "marker": "none"
+          },
+          {
+           "text": "350900, РФ, Краснодарский край, г. Краснодар, ул. Восточно‑кругликовская 76/4, кв. 94",
+           "marker": "none"
+          },
+          {
+           "text": "E‑mail: insystemout@yandex.ru",
+           "marker": "none"
+          },
+          {
+           "text": "Тел.: +7 918 367‑71‑03",
+           "marker": "none"
+          },
+          {
+           "text": "Сайт: insystemout.com",
+           "marker": "none"
+          },
+          {
+           "text": "Редакция от 15.11.2025",
+           "marker": "none"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "aside": [
+      {
+       "name": "Реквизиты",
+       "value": "ИП Колбасов Александр Константинович"
+      },
+      {
+       "name": "ИНН",
+       "value": "236502893561"
+      },
+      {
+       "name": "ОГРНИП",
+       "value": "324237500011861"
+      },
+      {
+       "name": "E-mail",
+       "value": "insystemout@yandex.ru"
+      }
+     ]
+    },
+    {
+     "type": "ask",
+     "title": "Не нашли ответ?",
+     "items": [
+      {
+       "name": "Обращения",
+       "text": "В личном кабинете",
+       "href": "/personal/appeals/"
+      },
+      {
+       "name": "Телеграм",
+       "text": "insystemoutnews",
+       "href": "https://t.me/insystemoutnews"
+      },
+      {
+       "name": "ВКонтакте",
+       "text": "isowear",
+       "href": "https://vk.com/isowear"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "blog": {
+  "title": "Блог",
+  "lead": "Ткани, крой и стиль: как устроена одежда для города.",
+  "all": "Все записи",
+  "groups": {
+   "1": [
+    "kategoriya-1",
+    "Материалы"
+   ],
+   "2": [
+    "kategoriya-2",
+    "Стиль и тренды"
+   ]
+  },
+  "meta": {
+   "title": "Блог — InSystemOut",
+   "description": "Ткани, крой и стиль: как устроена одежда для города.",
+   "index": true
+  },
+  "action": {
+   "label": "Собрать свой комплект",
+   "href": "/catalog/"
+  },
+  "items": [
+   {
+    "href": "/blog/kategoriya-2/printsip-mnogosloynosti-v-odezhde-ecwcs/",
+    "title": "Принцип многослойности в одежде ECWCS",
+    "text": "Почему военная концепция ECWCS ломается в городе и как работает правильная многослойность.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-printsip-mnogosloynosti-v-odezhde-ecwcs.webp",
+     "width": 1128,
+     "height": 966,
+     "alt": "Мужчина в подземке надевает куртку поверх зелёного флиса"
+    },
+    "focus": "50% 45%",
+    "path": "/blog/kategoriya-2/printsip-mnogosloynosti-v-odezhde-ecwcs/",
+    "code": "printsip-mnogosloynosti-v-odezhde-ecwcs",
+    "sections": [
+     {
+      "id": "s0",
+      "body": [
+       {
+        "type": "text",
+        "text": "Популярные статьи о многослойности из года в год повторяют одну и ту же формулу: «термобельё отводит влагу, флис греет, мембрана защищает». Однако любой житель мегаполиса, попробовавший в таком комплекте спуститься в метро после пробежки по морозу –15 °C, знает результат: спина моментально взмокает, а при выходе на улицу мокрый утеплитель превращается в ледяной компресс."
+       },
+       {
+        "type": "text",
+        "text": "Разбираем, как на самом деле устроен принцип многослойности в одежде, почему армейская концепция ECWCS ломается в городе и как собрать функциональный модульный гардероб, ориентируясь на физику теплопереноса и воздухопроницаемость CFM."
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "title": "Анатомия ошибки: почему армия США отказалась от постоянной мембраны",
+      "short": "Анатомия ошибки",
+      "body": [
+       {
+        "type": "text",
+        "text": "Разработка первого поколения армейской системы ECWCS Gen I началась в лабораториях Natick Labs в начале 1980-х годов. На бумаге схема выглядела безупречно: толстое полипропиленовое бельё, тяжёлый флис и внешняя куртка из трёхслойного ламината Gore-Tex, которую солдаты носили постоянно."
+       },
+       {
+        "type": "text",
+        "text": "В полевых учениях на Аляске и в Норвегии концепция дала сбой. При интенсивном марш-броске с тяжёлой выкладкой потоотделение бойца достигает от 800 до 1500 мл в час. Ни одна мембрана в мире физически не способна пропустить такой объём пара за короткое время: влага конденсировалась на холодной изнанке куртки, стекала в утеплитель, и на привале взмокшие солдаты получали переохлаждение."
+       },
+       {
+        "type": "text",
+        "text": "Реформа произошла в рамках проекта PCU (Protective Combat Uniform) под руководством профессионального альпиниста Марка Твайта (Marc Twight). Вывод реформы лёг в основу стандарта ECWCS Gen III."
+       },
+       {
+        "type": "quote",
+        "text": "Мембранный хардшелл — это исключительно аварийная штормовая защита от дождя и мокрого снегопада. В качестве постоянного верхнего слоя должен выступать дышащий ветрозащитный материал."
+       }
+      ]
+     },
+     {
+      "id": "s2",
+      "title": "Физика теплопереноса: почему мембрана «молчит» в метро",
+      "short": "Физика теплопереноса",
+      "body": [
+       {
+        "type": "text",
+        "text": "Транспорт влаги сквозь мембрану происходит исключительно за счёт разницы парциального давления пара (ΔP) и градиента температур (ΔT) между внутренним пространством куртки и улицей. На морозе –15 °C эта разница огромна, и молекулы пара выталкиваются наружу."
+       },
+       {
+        "type": "text",
+        "text": "При входе в вагон метро или торговый центр с температурой +22 °C градиент ΔT мгновенно схлопывается. Движущая сила диффузии исчезает, а разогретое тело продолжает отдавать пот. Мембрана запирается, пар оседает каплями конденсата на изнанке, а вентиляционные молнии подмышками охлаждают только плечевой сустав, оставляя грудь и спину в парнике."
+       }
+      ]
+     },
+     {
+      "id": "s3",
+      "title": "Воздухопроницаемость CFM: скрытый параметр комфорта",
+      "short": "Воздухопроницаемость CFM",
+      "body": [
+       {
+        "type": "text",
+        "text": "Главная характеристика комфорта при движении — воздухопроницаемость полотна в CFM (кубические футы воздуха сквозь квадратный фут ткани в минуту):"
+       },
+       {
+        "type": "scale",
+        "items": [
+         {
+          "name": "Хардшелл (мембрана)",
+          "value": "0–0.5 CFM",
+          "from": 0,
+          "to": 5,
+          "text": "Ткань полностью блокирует конвекцию воздуха, пропуская влагу только медленной молекулярной диффузией."
+         },
+         {
+          "name": "Ветрозащитный слой (Windshirt / Softshell)",
+          "value": "3–10 CFM",
+          "from": 30,
+          "to": 100,
+          "text": "Ткани плотного плетения без плёночных покрытий (Cordura, рипстоп с DWR). Они гасят 90% ветра, но пропускают ровно столько воздуха, чтобы избыточный пар отводился механической конвекцией, которая в десятки раз быстрее диффузии."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s4",
+      "title": "Официальная номенклатура слоёв ECWCS Gen III",
+      "short": "Семь слоёв Gen III",
+      "body": [
+       {
+        "type": "text",
+        "text": "В стандарте ECWCS Gen III каждый уровень решает строго одну физическую задачу:"
+       },
+       {
+        "type": "layers",
+        "labels": {
+         "job": "Что делает",
+         "city": "В городе"
+        },
+        "items": [
+         {
+          "no": "I",
+          "name": "Light-Weight",
+          "material": "Polartec Power Dry Silkweight (100% полиэфир)",
+          "job": "Капиллярный сбор пота с кожи и распределение по поверхности",
+          "city": "Синтетическая футболка на каждый день без спандекса"
+         },
+         {
+          "no": "II",
+          "name": "Mid-Weight",
+          "material": "Вафельный флис Polartec Power Grid",
+          "job": "Воздушные каналы сетки: изоляция при минимальном весе",
+          "city": "Технологичный лонгслив на прохладную погоду"
+         },
+         {
+          "no": "III",
+          "name": "High-Loft",
+          "material": "Длинноворсный флис Polartec Thermal Pro",
+          "job": "Удержание максимального объёма неподвижного воздуха",
+          "city": "Тёплая флисовая кофта для сильных морозов"
+         },
+         {
+          "no": "IV",
+          "name": "Wind Jacket",
+          "material": "Каландрированный нейлон без мембраны (CFM ~5–8)",
+          "job": "Торможение ветра с сохранением сквозной конвекции пара",
+          "city": "Сверхлёгкая ветровка поверх белья или флиса"
+         },
+         {
+          "no": "V",
+          "name": "Soft Shell",
+          "material": "Эластичный полиамидный твил с пропиткой DWR",
+          "job": "Защита от осадков и истирания при высокой воздухопроницаемости",
+          "city": "Основная куртка и брюки для 80% дней сезона"
+         },
+         {
+          "no": "VI",
+          "name": "Wet Weather",
+          "material": "2-слойный Gore-Tex Paclite с проклейкой швов",
+          "job": "Абсолютный барьер для жидкой воды (гидростатика >20 000 мм)",
+          "city": "Компактный аварийный дождевик в рюкзаке на случай ливня"
+         },
+         {
+          "no": "VII",
+          "name": "Extreme Cold",
+          "material": "Парка с гидрофобным наполнителем PrimaLoft",
+          "job": "Внешний кокон: надевается поверх комплекта, выталкивая точку росы",
+          "city": "Зимняя парка прямого кроя для статики на морозе"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s5",
+      "title": "Концепция внешнего кокона: почему утеплитель надевают поверх",
+      "short": "Внешний кокон",
+      "body": [
+       {
+        "type": "text",
+        "text": "Традиционная ошибка городского жителя — прятать объёмный утеплитель под узкий мембранный дождевик. В концепции ECWCS слой Level VII надевается поверх всего комплекта."
+       },
+       {
+        "type": "text",
+        "text": "Это обосновано физикой точки росы (Dew Point) — температуры, при которой пар конденсируется в жидкую воду. Накидывая гидрофобный утеплитель PrimaLoft поверх софтшелла, вы выталкиваете фронт конденсации наружу. Силиконизированные микроволокна не впитывают воду в структуру нити, продолжая согревать тело, пока под ними высыхают базовые слои."
+       }
+      ]
+     },
+     {
+      "id": "s6",
+      "title": "Городская адаптация: правила модульной многослойности InSystemOut",
+      "short": "Правила для города",
+      "body": [
+       {
+        "type": "text",
+        "text": "В городской среде 7 армейских слоёв избыточны. Для комфорта при постоянных перепадах «улица — метро — офис» бренд InSystemOut строит модульный гардероб по четырём правилам:"
+       },
+       {
+        "type": "steps",
+        "items": [
+         {
+          "name": "Сухой синтетический фундамент",
+          "text": "Хлопок в базовом слое исключён (он удерживает до 25% влаги, увеличивая теплопроводность в 20 раз). Также важно избегать эластана выше 5% — полиуретановые нити удерживают воду. Первый слой строится на гидрофобных волокнах."
+         },
+         {
+          "name": "Связка «Флис + Софтшелл» вместо глухой мембраны",
+          "text": "В сухой мороз основу стиля Cyberflex составляют дышащий средний слой и ветрозащитный софтшелл. На улице ткань отсекает ветер, а в вагоне метро сбрасывает пар без образования липкого конденсата."
+         },
+         {
+          "name": "Эффект каминной тяги (Chimney Effect)",
+          "text": "В функциональных куртках и плащах InSystemOut обязательна двухзамковая молния. Расстёгивание замка снизу на 20 см запускает сквозной поток воздуха снизу вверх вдоль спины, моментально охлаждая тело без необходимости снимать вещь."
+         },
+         {
+          "name": "Стропы сброса (Jacket Sling)",
+          "text": "Внутренние плечевые стропы позволяют сбросить куртку за спину в торговом центре или транспорте, освобождая руки и исключая перегрев."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s7",
+      "title": "Часто задаваемые вопросы",
+      "short": "Вопросы и ответы",
+      "body": [
+       {
+        "type": "questions",
+        "items": [
+         {
+          "name": "Как одеваться слоями, чтобы не замёрзнуть и не вспотеть?",
+          "text": "Главное правило — разделение функций: нательный слой только отводит пот (синтетика без хлопка), промежуточный создаёт воздушную подушку (флис), а внешний защищает от ветра (софтшелл с CFM 3–8). Мембрану надевают только при мокрых осадках."
+         },
+         {
+          "name": "Почему нельзя носить хлопковую футболку под термобельё или флис?",
+          "text": "Хлопок впитывает влагу тела и удерживает её в волокнах. При намокании он теряет теплоизоляционные свойства и остывает на теле, вызывая быстрое переохлаждение внутренних органов даже под самой тёплой курткой."
+         },
+         {
+          "name": "Чем отличается система слоёв ECWCS от обычной многослойности?",
+          "text": "ECWCS — это не просто надевание нескольких вещей друг на друга, а строгий инженерный расчёт проницаемости материалов. В ней исключены дублирующие ветро- и влагозащитные плёнки, а пар свободно отводится механической конвекцией."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "date": "2026-04-02"
+   },
+   {
+    "href": "/blog/kategoriya-2/kiberpank-estetika-i-populyarnost/",
+    "title": "Киберпанк одежда: эстетика и популярность",
+    "text": "Киберпанк — это точный, бескомпромиссный язык описания современности. Не тренд на один сезон, а утилитарная философия.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-kiberpank-estetika-i-populyarnost.webp",
+     "width": 1018,
+     "height": 566,
+     "alt": ""
+    },
+    "focus": "50% 0",
+    "path": "/blog/kategoriya-2/kiberpank-estetika-i-populyarnost/",
+    "code": "kiberpank-estetika-i-populyarnost"
+   },
+   {
+    "href": "/blog/kategoriya-2/techwear-odezhda-budushchego/",
+    "title": "TECHWEAR одежда будущего",
+    "text": "Мы окружены нейросетями и смартфонами, но по-прежнему мокнем под ледяным дождём. Techwear предлагает решить этот диссонанс.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-techwear-odezhda-budushchego.webp",
+     "width": 1054,
+     "height": 924,
+     "alt": ""
+    },
+    "focus": "50% 0",
+    "path": "/blog/kategoriya-2/techwear-odezhda-budushchego/",
+    "code": "techwear-odezhda-budushchego"
+   },
+   {
+    "href": "/blog/kategoriya-1/packaging-protocol/",
+    "title": "Протокол упаковки",
+    "text": "Почему упаковка InSystemOut — это не просто пакет, а многоразовый шоппер и термосумка.",
+    "category": "Материалы",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-packaging-protocol.webp",
+     "width": 894,
+     "height": 790,
+     "alt": ""
+    },
+    "focus": "50% 20%",
+    "path": "/blog/kategoriya-1/packaging-protocol/",
+    "code": "packaging-protocol"
+   },
+   {
+    "href": "/blog/kategoriya-2/Review-Sigyn/",
+    "title": "Почему обычные брюки неудобны в городе? Разбор Sigyn 1.0",
+    "text": "Разбираем, почему обычная одежда проигрывает в городе и как это решено в модели Sigyn 1.0.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-review-sigyn.webp",
+     "width": 1018,
+     "height": 564,
+     "alt": ""
+    },
+    "focus": "50% 50%",
+    "path": "/blog/kategoriya-2/Review-Sigyn/",
+    "code": "review-sigyn"
+   },
+   {
+    "href": "/blog/kategoriya-1/tkan-cordura/",
+    "title": "Ткань CORDURA",
+    "text": "Как материал для армейских парашютов стал основой techwear и как за ним ухаживать, чтобы он служил десятилетиями.",
+    "category": "Материалы",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-tkan-cordura.webp",
+     "width": 1359,
+     "height": 651,
+     "alt": ""
+    },
+    "focus": "50% 50%",
+    "path": "/blog/kategoriya-1/tkan-cordura/",
+    "code": "tkan-cordura"
+   },
+   {
+    "href": "/blog/kategoriya-1/tkan-rip-stop/",
+    "title": "Ткань рип-стоп",
+    "text": "Полный мануал: как ухаживать, с чем сочетать и как на ощупь отличить настоящую армированную ткань от имитации.",
+    "category": "Материалы",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-tkan-rip-stop.webp",
+     "width": 1018,
+     "height": 564,
+     "alt": ""
+    },
+    "focus": "50% 50%",
+    "path": "/blog/kategoriya-1/tkan-rip-stop/",
+    "code": "tkan-rip-stop"
+   },
+   {
+    "href": "/blog/kategoriya-1/membrannaya-tkan/",
+    "title": "Мембранная ткань",
+    "text": "Свинец неба сливается с бетоном. Косой дождь со снегом бьёт наотмашь, превращая улицы в аэродинамическую трубу.",
+    "category": "Материалы",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-membrannaya-tkan.webp",
+     "width": 1085,
+     "height": 519,
+     "alt": ""
+    },
+    "focus": "50% 0",
+    "path": "/blog/kategoriya-1/membrannaya-tkan/",
+    "code": "membrannaya-tkan"
+   },
+   {
+    "href": "/blog/kategoriya-2/futuristicheskiy-stil-odezhdy/",
+    "title": "Футуристический стиль одежды",
+    "text": "Направление, которое создаёт образ будущего через силуэт, материалы, цвет и детали.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-futuristicheskiy-stil-odezhdy.webp",
+     "width": 1018,
+     "height": 564,
+     "alt": ""
+    },
+    "focus": "50% 40%",
+    "path": "/blog/kategoriya-2/futuristicheskiy-stil-odezhdy/",
+    "code": "futuristicheskiy-stil-odezhdy"
+   },
+   {
+    "href": "/blog/kategoriya-2/street-wear-samovyrazhenie-v-gorode/",
+    "title": "Street Wear: самовыражение в городе",
+    "text": "Как рабочая спецодежда, скейтбординг и военные излишки сформировали современный городской гардероб.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-street-wear-samovyrazhenie-v-gorode.webp",
+     "width": 1018,
+     "height": 566,
+     "alt": ""
+    },
+    "focus": "50% 30%",
+    "path": "/blog/kategoriya-2/street-wear-samovyrazhenie-v-gorode/",
+    "code": "street-wear-samovyrazhenie-v-gorode"
+   },
+   {
+    "href": "/blog/kategoriya-1/kak-ukhazhivat-za-odezhdoy/",
+    "title": "Как ухаживать за одеждой",
+    "text": "Любая защитная функция неизбежно деградирует без должного обслуживания.",
+    "category": "Материалы",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-kak-ukhazhivat-za-odezhdoy.webp",
+     "width": 1085,
+     "height": 517,
+     "alt": ""
+    },
+    "focus": "50% 50%",
+    "path": "/blog/kategoriya-1/kak-ukhazhivat-za-odezhdoy/",
+    "code": "kak-ukhazhivat-za-odezhdoy"
+   },
+   {
+    "href": "/blog/kategoriya-2/kak-nayti-svoy-stil-v-odezhde/",
+    "title": "Как найти свой стиль в одежде",
+    "text": "Истинный стиль — это не набор случайных вещей в шкафу. Это алгоритм.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-kak-nayti-svoy-stil-v-odezhde.webp",
+     "width": 1085,
+     "height": 521,
+     "alt": ""
+    },
+    "focus": "50% 50%",
+    "path": "/blog/kategoriya-2/kak-nayti-svoy-stil-v-odezhde/",
+    "code": "kak-nayti-svoy-stil-v-odezhde"
+   },
+   {
+    "href": "/blog/kategoriya-2/gorodskaya-moda-tendentsii-megapolisov/",
+    "title": "Городская мода: тенденции мегаполисов",
+    "text": "Тенденции смещаются от пустой визуальной эстетики к чистой, бескомпромиссной прагматике.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-gorodskaya-moda-tendentsii-megapolisov.webp",
+     "width": 1087,
+     "height": 521,
+     "alt": ""
+    },
+    "focus": "50% 0",
+    "path": "/blog/kategoriya-2/gorodskaya-moda-tendentsii-megapolisov/",
+    "code": "gorodskaya-moda-tendentsii-megapolisov"
+   },
+   {
+    "href": "/blog/kategoriya-2/monokhrom-v-stitvire/",
+    "title": "Монохром в стритвире",
+    "text": "Почему чёрный цвет — самый сложный в конструировании одежды.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-monokhrom-v-stitvire.webp",
+     "width": 1085,
+     "height": 521,
+     "alt": ""
+    },
+    "focus": "50% 0",
+    "path": "/blog/kategoriya-2/monokhrom-v-stitvire/",
+    "code": "monokhrom-v-stitvire"
+   },
+   {
+    "href": "/blog/kategoriya-2/total-black-bez-skuki/",
+    "title": "Total black без скуки",
+    "text": "Total Black сегодня — это манифест информационной гигиены. Отказ от декоративности в пользу чистой функции.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-total-black-bez-skuki.webp",
+     "width": 1085,
+     "height": 519,
+     "alt": ""
+    },
+    "focus": "50% 0",
+    "path": "/blog/kategoriya-2/total-black-bez-skuki/",
+    "code": "total-black-bez-skuki"
+   },
+   {
+    "href": "/blog/kategoriya-1/za-predelami-molnii/",
+    "title": "За пределами молнии",
+    "text": "Одно резкое движение руки. Короткий, сухой щелчок. Вы зафиксировали элемент своей модульной брони.",
+    "category": "Материалы",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-za-predelami-molnii.webp",
+     "width": 1018,
+     "height": 564,
+     "alt": ""
+    },
+    "focus": "50% 50%",
+    "path": "/blog/kategoriya-1/za-predelami-molnii/",
+    "code": "za-predelami-molnii"
+   },
+   {
+    "href": "/blog/kategoriya-1/umnye-tkani-v-gorodskoy-odezhde/",
+    "title": "Умные ткани в городской одежде",
+    "text": "Резкий порыв ледяного ветра на выходе из подземки. Городская среда — это не декорация, это полигон.",
+    "category": "Материалы",
+    "group": 1,
+    "image": {
+     "src": "/media/blog-umnye-tkani-v-gorodskoy-odezhde.webp",
+     "width": 1018,
+     "height": 566,
+     "alt": ""
+    },
+    "focus": "50% 50%",
+    "path": "/blog/kategoriya-1/umnye-tkani-v-gorodskoy-odezhde/",
+    "code": "umnye-tkani-v-gorodskoy-odezhde"
+   },
+   {
+    "href": "/blog/kategoriya-2/modulnyy-garderob-base-rare-epic-techwear/",
+    "title": "Модульный гардероб: как собрать из уровней Base, Rare и Epic",
+    "text": "Инструкция InSystemOut: комбинируем techwear одежду уровней Base, Rare и Epic.",
+    "category": "Стиль и тренды",
+    "group": 2,
+    "image": {
+     "src": "/media/blog-modulnyy-garderob-base-rare-epic-techwear.webp",
+     "width": 1085,
+     "height": 519,
+     "alt": ""
+    },
+    "focus": "50% 40%",
+    "path": "/blog/kategoriya-2/modulnyy-garderob-base-rare-epic-techwear/",
+    "code": "modulnyy-garderob-base-rare-epic-techwear"
+   }
+  ]
+ },
+ "shop": {
+  "contacts": [
+   {
+    "name": "name",
+    "label": "Имя и фамилия",
+    "autocomplete": "name",
+    "type": "text",
+    "width": "full",
+    "required": true
+   },
+   {
+    "name": "email",
+    "label": "Электронная почта",
+    "autocomplete": "email",
+    "type": "email",
+    "width": "half",
+    "required": true
+   },
+   {
+    "name": "phone",
+    "label": "Телефон",
+    "autocomplete": "tel",
+    "type": "tel",
+    "width": "half",
+    "required": true,
+    "hint": "Нужен курьерской службе"
+   }
+  ],
+  "countries": [
+   {
+    "code": "ru",
+    "label": "Россия",
+    "deliveries": [
+     {
+      "code": "pickup",
+      "title": "Пункт выдачи СДЭК",
+      "text": "3–15 дней",
+      "amount": 300,
+      "fields": [
+       {
+        "name": "city",
+        "label": "Город",
+        "autocomplete": "address-level2",
+        "type": "text",
+        "width": "half",
+        "required": true
+       },
+       {
+        "name": "street",
+        "label": "Адрес пункта выдачи",
+        "autocomplete": "street-address",
+        "type": "text",
+        "width": "half",
+        "required": true
+       }
+      ],
+      "demo": true
+     },
+     {
+      "code": "courier",
+      "title": "Курьер СДЭК",
+      "text": "3–15 дней, до двери",
+      "amount": 490,
+      "fields": [
+       {
+        "name": "city",
+        "label": "Город",
+        "autocomplete": "address-level2",
+        "type": "text",
+        "width": "half",
+        "required": true
+       },
+       {
+        "name": "street",
+        "label": "Улица, дом, квартира",
+        "autocomplete": "street-address",
+        "type": "text",
+        "width": "half",
+        "required": true
+       }
+      ],
+      "demo": true
+     }
+    ],
+    "express": [],
+    "payments": [
+     {
+      "code": "card",
+      "title": "Банковская карта",
+      "text": "Мир, Visa, Mastercard"
+     },
+     {
+      "code": "yandex-pay",
+      "title": "Яндекс Пэй",
+      "text": "Картой, сохранённой в Яндексе"
+     },
+     {
+      "code": "dolyami",
+      "title": "Долями",
+      "text": "Четыре платежа, первый сейчас"
+     },
+     {
+      "code": "invoice",
+      "title": "Счёт для юридического лица",
+      "text": "Менеджер пришлёт счёт на почту"
+     }
+    ]
+   }
+  ],
+  "consents": [
+   {
+    "code": "offer",
+    "parts": [
+     "Принимаю ",
+     {
+      "label": "условия оферты",
+      "href": "/service/codex/politics/#offer"
+     }
+    ],
+    "error": "Без согласия с офертой заказ оформить нельзя"
+   },
+   {
+    "code": "personal-data",
+    "parts": [
+     "Даю ",
+     {
+      "label": "согласие на обработку персональных данных",
+      "href": "/service/codex/politics/#privacy"
+     }
+    ],
+    "error": "Без согласия мы не сможем обработать заказ"
+   }
+  ],
+  "submit": "Заказать и оплатить",
+  "cart": {
+   "mixed": "То, что уже на складе, отправим сразу. Предзаказ отправим отдельно, как только он поступит.",
+   "returns": "Вернуть вещь можно в течение 14 дней после получения."
+  },
+  "order": {
+   "steps": [
+    "Принят",
+    "Оплачен",
+    "Собираем",
+    "Отправлен",
+    "Получен"
+   ],
+   "pay": "Оплата",
+   "status": {
+    "unpaid": "Ждёт оплаты",
+    "paid": "Оплачен",
+    "pending": "Платёж проверяется",
+    "failed": "Ждёт оплаты",
+    "sent": "Отправлен",
+    "done": "Получен"
+   },
+   "tips": {
+    "paid": [
+     "Трек-номер придёт на почту после отправки."
+    ],
+    "stock": "{x} уже на складе, отправим сразу.",
+    "preorder": "{x} по предзаказу отправим отдельно, до 30 дней.",
+    "made": "{x} сошьём за 14–30 рабочих дней.",
+    "pending": [
+     "Статус обновится здесь и в личном кабинете."
+    ],
+    "failed": [
+     "Заказ можно оплатить позже в личном кабинете, в разделе «Заказы».",
+     "Если снова не получится, напишите нам и укажите номер заказа."
+    ]
+   },
+   "withdraw": "Отказаться от договора"
+  },
+  "appeals": {
+   "topics": [
+    {
+     "code": "back",
+     "label": "Обмен или возврат"
+    },
+    {
+     "code": "order",
+     "label": "Вопрос по заказу"
+    },
+    {
+     "code": "pay",
+     "label": "Оплата"
+    },
+    {
+     "code": "made",
+     "label": "Персональный заказ"
+    },
+    {
+     "code": "else",
+     "label": "Другое"
+    }
+   ],
+   "history": [
+    {
+     "id": "a2",
+     "topic": "order",
+     "orderId": "1048",
+     "message": "Когда отправите заказ?",
+     "date": "2026-12-29",
+     "status": "Ответили",
+     "tone": "now"
+    },
+    {
+     "id": "a1",
+     "topic": "back",
+     "orderId": "1017",
+     "message": "Хочу поменять размер.",
+     "date": "2026-11-10",
+     "status": "Закрыто",
+     "tone": "plain"
+    }
+   ],
+   "sent": "Отправлено"
+  },
+  "account": {
+   "level": "2",
+   "exp": 660,
+   "next": 1000,
+   "text": "Опыт начисляем за покупки. Он поднимает уровень доступа.",
+   "demo": true
+  },
+  "errors": {
+   "required": "Заполните это поле",
+   "email": "Проверьте адрес почты",
+   "password": "Не короче 8 знаков",
+   "login": "Неверная почта или пароль",
+   "code": "Такого чит-кода нет. Проверьте буквы и срок действия.",
+   "size": "Этого размера уже нет",
+   "out": "Этой вещи нет в наличии",
+   "rules": "Сначала примите правила персонального заказа",
+   "order": "Такого заказа нет. Проверьте номер.",
+   "auth": "Войдите в аккаунт",
+   "cart": "Корзина пуста",
+   "consent": "Нужно ваше согласие",
+   "down": "Сервис временно недоступен. Попробуйте позже.",
+   "notFound": "Ничего не найдено"
+  }
+ }
+}

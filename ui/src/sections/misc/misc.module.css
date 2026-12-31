@@ -1,0 +1,62 @@
+:global(.iso-page) .tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-bottom: var(--space-8);
+}
+:global(.iso-page) .how {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,300px),1fr));
+  gap: var(--space-6) var(--space-8);
+  margin-top: var(--space-8);
+}
+@container (max-width:640px) {
+  :global(.iso-page) .tabs {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+  :global(.iso-page) .sizes :global(.iso-table) {
+    font-size: var(--fs-small);
+  }
+  :global(.iso-page) .sizes :global(.iso-table) :is(th,td) {
+    padding: var(--space-3) var(--space-2) var(--space-3) 0;
+  }
+}
+:global(.iso-page) .ls {
+  position: relative;
+  overflow: hidden;
+  min-height: 680px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--section) var(--gutter);
+  background: var(--ink);
+  color: var(--paper);
+}
+:global(.iso-page) .big {
+  font: 700 clamp(120px,34cqw,560px)/.78 var(--font-head);
+  letter-spacing: -.05em;
+  color: var(--lime);
+  margin: 0 0 var(--space-10) -.03em;
+}
+:global(.iso-page) .row {
+  display: grid;
+  grid-template-columns: minmax(0,7fr) minmax(0,5fr);
+  gap: var(--space-6) var(--space-14);
+  align-items: end;
+}
+:global(.iso-page) .acts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-8);
+  margin-top: var(--space-6);
+}
+@container (max-width:860px) {
+  :global(.iso-page) .ls {
+    min-height: 560px;
+  }
+  :global(.iso-page) .row {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
