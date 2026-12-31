@@ -5,6 +5,7 @@ import { Item } from '@/ui/List'
 import { Section } from '@/ui/Section'
 import { Tab } from '@/ui/Tab'
 import { Table } from '@/ui/Table'
+import { TextLink } from '@/ui/TextLink'
 import type { BlockProps } from '../registry'
 import s from './misc.module.css'
 
@@ -44,6 +45,14 @@ export function SizeChart({ block }: BlockProps<'sizes'>) {
             </Item>
           ))}
         </div>
+        {block.how.help && (
+          <p className="iso-lead" style={{ marginTop: 'var(--space-10)' }}>
+            {block.how.help.text}{' '}
+            <TextLink lime href={block.how.help.link.href}>
+              {block.how.help.link.label}
+            </TextLink>
+          </p>
+        )}
       </Section>
     </>
   )

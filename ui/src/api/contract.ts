@@ -6,7 +6,7 @@ import { z } from 'zod'
 
 /* ---------- общее ---------- */
 export const Money = z.object({ amount: z.number(), currency: z.enum(['RUB', 'USD']) })
-export const Image = z.object({ src: z.string(), width: z.number(), height: z.number(), alt: z.string() })
+export const Image = z.object({ src: z.string(), width: z.number(), height: z.number(), alt: z.string(), /** Мелкая вещь в середине кадра, а не в полный рост */ small: z.boolean().optional() })
 export const Link = z.object({ label: z.string(), href: z.string() })
 /** Адреса той же страницы в других версиях сайта. Версии без пары здесь нет. */
 export const Alternates = z.partialRecord(z.enum(['ru', 'en']), z.string())
@@ -59,6 +59,8 @@ const Fact = z.object({ name: z.string(), value: z.string() })
 const Teaser = z.object({ href: z.string(), title: z.string(), text: z.string(), category: z.string(), image: Image, focus: z.string() })
 const TextItem = z.object({ title: z.string().optional(), text: z.string(), marker: z.enum(['none', 'dot', 'number']).default('none') })
 
+const Head = z.object({ title: z.string(), nav: z.array(Link.extend({ current: z.boolean() })) })
+
 export const Block = z.discriminatedUnion('type', [
   /* главная */
   z.object({ type: z.literal('hero'), title: z.string(), text: z.string(), action: Link, links: z.array(Link), background: Image, products: z.array(ProductCard) }),
@@ -108,18 +110,23 @@ export const Block = z.discriminatedUnion('type', [
     facts: z.array(Fact),
   }),
   /* справка и документы */
-  z.object({ type: z.literal('pageHead'), title: z.string(), text: z.string().optional(), nav: z.array(Link.extend({ current: z.boolean() })) }),
-  z.object({ type: z.literal('facts'), label: z.string(), items: z.array(z.object({ name: z.string(), value: z.string(), text: z.string(), href: z.string().optional() })) }),
+  z.object({ type: z.literal('pageHead'), ...Head.shape, text: z.string().optional() }),
+  z.object({ type: z.literal('facts'), label: z.string(), items: z.array(z.object({ name: z.string(), value: z.string(), text: z.string(), href: z.string().optional(), links: z.array(Link).optional() })) }),
   z.object({
     type: z.literal('questions'),
+    /** Заголовок страницы: поиск стоит в нём */
+    head: Head,
     /** Подпись поля поиска. all — подпись пункта «все темы», без неё сразу открыта первая тема */
     search: z.object({ label: z.string(), placeholder: z.string() }),
     all: z.string().optional(),
     topics: z.array(z.object({ code: z.string(), title: z.string(), items: z.array(z.object({ question: z.string(), answer: z.array(TextItem) })) })),
-    aside: z.array(Fact).optional(),
+    aside: z.array(Fact.extend({ href: z.string().optional() })).optional(),
+    note: z.object({ code: z.string(), title: z.string(), text: z.string(), action: Link }).optional(),
   }),
   z.object({
     type: z.literal('topics'),
+    /** Короткие пункты без номеров: строки стоят плотнее */
+    dense: z.boolean().optional(),
     topics: z.array(
       z.object({
         code: z.string(),
@@ -147,7 +154,7 @@ export const Block = z.discriminatedUnion('type', [
     title: z.string(),
     text: z.string(),
     tables: z.array(z.object({ label: z.string(), columns: z.array(z.string()), rows: z.array(z.array(z.string())), notes: z.array(z.string()) })),
-    how: z.object({ title: z.string(), items: z.array(z.object({ title: z.string(), text: z.string() })) }),
+    how: z.object({ title: z.string(), items: z.array(z.object({ title: z.string(), text: z.string() })), help: z.object({ text: z.string(), link: Link }).optional() }),
   }),
 ])
 
@@ -292,6 +299,7 @@ export const CheckoutOptions = z.object({
   deliveryNote: z.string().optional(),
   express: z.array(z.string()),
   payments: z.array(Choice),
+  paymentNote: z.string().optional(),
   /** Текст согласия собран из кусков: строка или ссылка на документ */
   consents: z.array(z.object({ code: z.string(), parts: z.array(z.union([z.string(), Link])), error: z.string() })),
   submit: z.string(),
@@ -303,6 +311,8 @@ export const OrderCreate = z.object({
   payment: z.string(),
   fields: z.record(z.string(), z.string()),
   comment: z.string().default(''),
+  /** Позвонить, чтобы подтвердить заказ */
+  call: z.boolean().default(false),
   consents: z.array(z.string()),
 })
 export const Order = z.object({
@@ -327,9 +337,11 @@ export const PaymentStep = z.discriminatedUnion('type', [
 export const OrderCreated = z.object({ orderId: z.string(), next: PaymentStep })
 
 /* ---------- кабинет ---------- */
+export const Profile = z.object({ name: z.string(), nick: z.string(), email: z.email(), phone: z.string(), address: z.string(), news: z.boolean() })
 export const Account = z.object({
-  user: z.object({ name: z.string(), email: z.string(), phone: z.string(), address: z.string(), news: z.boolean() }),
-  level: z.object({ label: z.string(), exp: z.number(), next: z.number(), text: z.string() }),
+  user: Profile,
+  level: z.object({ label: z.string(), exp: z.number(), next: z.number() }),
+  active: z.object({ count: z.number(), text: z.string() }),
 })
 export const Appeals = z.object({
   topics: z.array(z.object({ code: z.string(), label: z.string() })),
@@ -337,7 +349,7 @@ export const Appeals = z.object({
 })
 export const AppealCreate = z.object({ topic: z.string().min(1), orderId: z.string().default(''), message: z.string().min(1) })
 export const Login = z.object({ email: z.email(), password: z.string().min(1) })
-export const Register = z.object({ name: z.string().min(1), email: z.email(), password: z.string().min(8), consent: z.literal(true) })
+export const Register = z.object({ name: z.string().min(1), email: z.email(), password: z.string().min(8), consent: z.literal(true), news: z.boolean().default(false) })
 export const Reset = z.object({ email: z.email() })
 export const WithdrawalCreate = z.object({ name: z.string().min(1), orderId: z.string().min(1), email: z.email(), items: z.string().default('') })
 export const WithdrawalDone = z.object({ receivedAt: z.string(), email: z.string() })
@@ -363,6 +375,7 @@ export const routes = {
   'GET /orders': { response: z.array(Order) },
   'GET /orders/{id}': { response: Order },
   'GET /account': { response: Account },
+  'PATCH /account': { body: Profile, response: Account },
   'GET /appeals': { response: Appeals },
   'POST /appeals': { body: AppealCreate, response: Appeals },
   'POST /auth/login': { body: Login, response: Me },

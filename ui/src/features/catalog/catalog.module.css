@@ -171,5 +171,5 @@
   display: none;
 }
 :global(.iso-page) details:not([open]) .facet svg {
-  transform: rotate(-90deg);
+  transform: rotate(180deg);
 }

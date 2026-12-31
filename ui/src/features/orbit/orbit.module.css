@@ -11,7 +11,7 @@
 :global(.iso-page) .node[aria-pressed='true'] { background: var(--lime); }
 :global(.iso-page) .node:focus-visible { background: var(--focus); }
 .node__photo { position: absolute; overflow: hidden; background: var(--photo); clip-path: inherit; clip-path: polygon(28% 0, 72% 0, 100% 28%, 100% 72%, 72% 100%, 28% 100%, 0 72%, 0 28%); }
-.node__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; pointer-events: none; }
+.node__photo img { position: absolute; left: 50%; width: 104%; max-width: none; transform: translateX(-50%); pointer-events: none; }
 .node__shade { position: absolute; inset: 0; background: var(--deep); }
 .panel { z-index: 200; left: 0; bottom: 0; }
 .filters { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-bottom: var(--space-6); }

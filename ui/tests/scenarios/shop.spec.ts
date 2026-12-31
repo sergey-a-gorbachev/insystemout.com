@@ -135,7 +135,7 @@ test('главная: категории, методы, редкость и ор
   await expect(page.getByRole('link', { name: 'Свитшоты' })).toBeVisible()
   await page.getByRole('button', { name: 'Неориентал', exact: true }).last().click()
   await expect(page.getByRole('heading', { name: 'Неориентал' })).toBeVisible()
-  await page.getByRole('group', { name: 'Уровень редкости' }).getByRole('button', { name: 'Легендарный' }).click()
+  await page.getByRole('group', { name: 'Уровень редкости' }).getByRole('button', { name: 'Legend' }).click()
   await expect(page.locator('section').filter({ has: page.getByRole('heading', { name: 'Уровни редкости' }) }).getByText('Нет в наличии')).toHaveCount(2)
   const orbit = page.getByRole('region', { name: 'Орбита' })
   await expect(orbit).toContainText('1 / 11')

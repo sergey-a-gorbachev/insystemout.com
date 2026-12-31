@@ -11,7 +11,7 @@ import { TextField } from '@/ui/Field'
 import { Item } from '@/ui/List'
 import { Section } from '@/ui/Section'
 import { Tab } from '@/ui/Tab'
-import { TextButton } from '@/ui/TextLink'
+import { TextButton, TextLink } from '@/ui/TextLink'
 import s from './account.module.css'
 import { safeNext } from './next'
 
@@ -24,6 +24,7 @@ export function LoginForm() {
   const [mode, setMode] = useState<Mode>('login')
   const [visible, setVisible] = useState(false)
   const [consent, setConsent] = useState(false)
+  const [news, setNews] = useState(false)
   const [sent, setSent] = useState(false)
   const { busy, errors, failure, field, ref, setErrors, submit, values } = useForm()
   const home = path('/personal/orders/')
@@ -50,7 +51,7 @@ export function LoginForm() {
       await api(site, 'POST', '/auth/reset', { email: mail })
       return setSent(true)
     }
-    const me = await api<Me>(site, 'POST', `/auth/${mode}`, mode === 'login' ? { email: mail, password } : { name, email: mail, password, consent })
+    const me = await api<Me>(site, 'POST', `/auth/${mode}`, mode === 'login' ? { email: mail, password } : { name, email: mail, password, consent, news })
     announceCart({ count: me.cartCount })
     enter()
   }
@@ -104,7 +105,10 @@ export function LoginForm() {
                     setErrors(({ consent: _, ...rest }) => rest)
                   }}
                 >
-                  {l.consent}
+                  {l.consent} <TextLink href={path('/service/codex/politics/#privacy')} target="_blank">{l.policy}</TextLink>
+                </Check>
+                <Check name="news" checked={news} onChange={(e) => setNews(e.target.checked)}>
+                  {l.news}
                 </Check>
               </div>
             )}
@@ -120,7 +124,7 @@ export function LoginForm() {
           <h2 className="iso-h3" style={{ marginBottom: 'var(--space-6)' }}>
             {l.why}
           </h2>
-          <div className="iso-body-l" style={{ display: 'grid', gap: 'var(--space-4)' }}>
+          <div className="iso-body-l" style={{ display: 'grid', gap: 'var(--space-4)', paddingBottom: 'var(--space-4)' }}>
             {l.reasons.map((x) => (
               <Item key={x}>{x}</Item>
             ))}

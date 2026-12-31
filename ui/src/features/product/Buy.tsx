@@ -48,12 +48,12 @@ export function Buy({ variant, sizeChart }: { variant: Variant; sizeChart: Link 
     else add(false)
   }
   const oneSize = size === ONE_SIZE
-  const label = added ? fill(p.inCart, { size }) : variant.status === 'preorder' ? p.preorder : fill(variant.status === 'made_to_order' ? p.order : p.buy, { size: oneSize ? '' : size })
+  const label = added ? fill(p.inCart, { size }) : fill(variant.status === 'preorder' ? p.preorder : variant.status === 'made_to_order' ? p.order : p.buy, { size: oneSize ? '' : size })
 
   return (
     <>
       {!oneSize && (
-        <div>
+        <div style={{ display: 'grid', gap: 'var(--size-gap, 0px)' }}>
           <div className="iso-pair">
             <span>{p.size}</span>
             <TextLink lime href={sizeChart.href}>

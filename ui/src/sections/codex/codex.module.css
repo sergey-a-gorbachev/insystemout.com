@@ -72,9 +72,30 @@
 :global(.iso-page) .legal dd:last-child {
   margin: 0;
 }
-:global(.iso-page) .answer {
-  display: grid;
-  gap: var(--space-3);
+:global(.iso-page) .answer > * + * {
+  margin-top: var(--space-3);
+}
+:global(.iso-page) .answer > * + :has(:global(.iso-item__dot)) {
+  margin-top: 10px;
+}
+:global(.iso-page) .answer > :has(:global(.iso-item__title)):not(:first-child) {
+  margin-top: var(--space-4);
+}
+:global(.iso-page) .before {
+  margin-bottom: var(--space-3);
+}
+:global(.iso-page) .rows > :global(.iso-item) {
+  margin-bottom: 10px;
+}
+:global(.iso-page) .dense > :global(.iso-item) {
+  margin-bottom: var(--space-2);
+}
+:global(.iso-page) .rows > :has(:global(.iso-item__n)),
+:global(.iso-page) .bar {
+  margin-bottom: var(--space-4);
+}
+:global(.iso-page) .after {
+  margin-top: var(--space-4);
 }
 :global(.iso-page) .range {
   display: flex;

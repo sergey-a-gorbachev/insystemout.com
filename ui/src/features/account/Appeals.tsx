@@ -46,7 +46,7 @@ export function Appeals() {
       {data && (
         <>
           {sent && <Alert tone="ok" style={{ marginBottom: 'var(--space-6)' }}>{a.sent}</Alert>}
-          <form ref={ref} className="iso-form" noValidate onSubmit={submit([{ name: 'message' }], send)}>
+          <form ref={ref} className="iso-form" noValidate onSubmit={submit([{ name: 'message', empty: a.messageEmpty }], send)}>
             <SelectField label={a.topic} width="half" options={data.topics} {...topicField} value={topic} />
             <TextField label={a.orderNo} width="half" inputMode="numeric" {...field('orderId')} />
             <TextArea label={a.message} note={a.messageHint} {...field('message')} />
@@ -67,9 +67,8 @@ export function Appeals() {
                     <span>
                       <b className="iso-label">{data.topics.find((o) => o.code === x.topic)?.label}</b>
                       <span className="iso-small iso-muted" style={{ display: 'block' }}>
-                        {formatDate(site, x.date)}
+                        {formatDate(site, x.date, 'short')}
                       </span>
-                      {x.message}
                     </span>
                     <Status {...x.status} />
                   </li>

@@ -1,6 +1,8 @@
 /* Всё, чего нет в дизайн-системе, потому что относится к странице целиком */
 html { background: var(--ink); -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
 body { margin: 0; }
+/* Ширина списка языков постоянна: шапка не сдвигается от числа версий */
+.iso-header__lang { width: 70px; }
 .iso-page { min-height: 100vh; }
 .skip { position: absolute; z-index: 50; left: 16px; top: -80px; padding: 14px 20px; background: var(--lime); color: var(--ink); font-weight: 600; }
 .skip:focus { top: 16px; }

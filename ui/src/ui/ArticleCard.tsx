@@ -14,7 +14,7 @@ export function ArticleCard({ href, title, text, category, image, focus, look = 
         <Photo image={image} sizes={sizes[look]} style={{ objectPosition: focus }} first={first} />
       </span>
       <span className="iso-article__text">
-        <Title className={look === 'lead' ? 'iso-h3' : look === 'ink' ? 'iso-title' : 'iso-subtitle'}>{title}</Title>
+        <Title className={look === 'lead' ? 'iso-h3' : look === 'ink' || (span ?? 0) > 2 ? 'iso-title' : 'iso-subtitle'}>{title}</Title>
         {text && look !== 'row' && <span className={cx(look === 'lead' ? 'iso-body-l iso-muted' : 'iso-article__ex', look === 'ink' && 'iso-muted')}>{text}</span>}
         {category && <span className="iso-article__cat">{category}</span>}
       </span>

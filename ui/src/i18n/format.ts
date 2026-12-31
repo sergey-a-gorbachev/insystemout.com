@@ -17,4 +17,8 @@ export function formatMoney(site: SiteCode, { amount, currency }: Money) {
   return new Intl.NumberFormat(sites[site].locale, { style: 'currency', currency, minimumFractionDigits: digits, maximumFractionDigits: digits }).format(amount)
 }
 
-export const formatDate = (site: SiteCode, iso: string) => new Intl.DateTimeFormat(sites[site].locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso))
+/** «2 апреля 2026». short — цифрами, для списков: 02.04.2026 */
+export const formatDate = (site: SiteCode, iso: string, look: 'long' | 'short' = 'long') =>
+  new Intl.DateTimeFormat(sites[site].locale, look === 'long' ? { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' } : { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC' })
+    .format(new Date(iso))
+    .replace(/\s?г\.$/, '')

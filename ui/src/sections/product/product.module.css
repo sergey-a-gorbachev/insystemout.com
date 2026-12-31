@@ -256,7 +256,12 @@
 :global(.iso-page) .careText {
   display: grid;
   gap: var(--space-3);
-  margin-bottom: var(--space-10);
+}
+:global(.iso-page) .careText + h2 {
+  margin-top: var(--space-10);
+}
+:global(.iso-page) .summary--text h2 {
+  margin-bottom: var(--space-5);
 }
 :global(.iso-page) .hero {
   position: relative;
@@ -285,11 +290,23 @@
   max-width: none;
   transform: translateX(-52%);
 }
+:global(.iso-page) .traits {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-8);
+}
 :global(.iso-page) .swatch,
 :global(.iso-page) .note {
   display: flex;
   align-items: center;
   gap: var(--space-3);
+}
+:global(.iso-page) .note {
+  gap: var(--space-2);
+}
+:global(.iso-page) .slab {
+  --size-gap: var(--space-2);
 }
 :global(.iso-page) .swatch img {
   width: 44px;

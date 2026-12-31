@@ -102,7 +102,7 @@
   }
 }
 :global(.iso-page) .hidden {
-  display: none;
+  display: none !important;
 }
 :global(.iso-page) .toc a {
   display: flex;
@@ -115,7 +115,21 @@
 :global(.iso-page) .steps li {
   margin-top: var(--space-6);
 }
-:global(.iso-page) .block p,
+:global(.iso-page) .toc > div {
+  margin-bottom: var(--space-2);
+}
+:global(.iso-page) .block p {
+  margin-top: var(--space-3);
+}
+:global(.iso-page) .lay h3 + p {
+  margin-top: var(--space-1);
+}
+:global(.iso-page) .lay span {
+  display: block;
+}
+:global(.iso-page) .steps p {
+  max-width: 64ch;
+}
 :global(.iso-page) .steps p,
 :global(.iso-page) .question p {
   margin-top: var(--space-2);

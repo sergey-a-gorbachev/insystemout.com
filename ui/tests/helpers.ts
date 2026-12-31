@@ -24,7 +24,7 @@ export const products = {
 export async function addToCart(page: Page, href = products.killar) {
   await page.goto(href)
   const en = href.startsWith('/en/')
-  await page.getByRole('button', { name: en ? /^(Add .+ to cart|Pre-order)$/ : /^(В корзину|Оформить предзаказ)/ }).click()
+  await page.getByRole('button', { name: en ? /^(Add .+ to cart|Pre-order in .+)$/ : /^(В корзину|Оформить предзаказ)/ }).click()
   await expect(page.getByRole('button', { name: en ? /In your cart/ : /В корзине/ })).toBeVisible()
 }
 

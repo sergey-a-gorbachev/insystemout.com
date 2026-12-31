@@ -33,6 +33,8 @@ function variant(p: ProductRecord, site: SiteCode) {
   }
 }
 
+const RANKS = ['base', 'rare', 'epic', 'collab', 'legend']
+
 export function product(code: string, site: SiteCode) {
   const p = products.find((x) => x.id === code)
   if (!p) return null
@@ -57,10 +59,10 @@ export function product(code: string, site: SiteCode) {
     crumbs: [
       { label: c.home, href: `${prefix(site)}/` },
       { label: c.title, href: `${prefix(site)}/catalog/` },
-      { label: values.method, href: `${prefix(site)}/catalog/${p.method}/` },
     ],
     current: variant(p, site),
-    variants: products.filter((x) => x.model === p.model).map((x) => variant(x, site)),
+    // Сначала самые редкие
+    variants: products.filter((x) => x.model === p.model).sort((x, y) => RANKS.indexOf(y.level) - RANKS.indexOf(x.level)).map((x) => variant(x, site)),
     hero: details?.hero ?? 'gallery',
     ...(details?.stage ? { stage: details.stage } : {}),
     sizeChart: c.sizeChart,
@@ -180,6 +182,13 @@ export function blog(section: string, site: SiteCode) {
   }
 }
 
+/** Похожие статьи: сначала те, что выбрал редактор, потом из той же рубрики */
+function related(a: Texts, items: Texts[]) {
+  const chosen = (a.more ?? []).map((code: string) => items.find((x) => x.code === code)).filter(Boolean)
+  const same = items.filter((x) => x !== a && x.group === a.group && !chosen.includes(x))
+  return [...chosen, ...same].slice(0, 3)
+}
+
 export function article(code: string, site: SiteCode) {
   const find = (s: SiteCode) => texts[s].blog.items.find((x: Texts) => x.code === code)
   const a = find(site)
@@ -198,7 +207,7 @@ export function article(code: string, site: SiteCode) {
     ],
     sections: a.sections ?? [],
     action: b.action,
-    more: b.items.filter((x: Texts) => x !== a && x.group === a.group).slice(0, 3).map(teaser),
+    more: related(a, b.items).map(teaser),
     // Пока нет текста статьи, страница не попадает в поиск
     meta: { title: `${a.title} — InSystemOut`, description: a.text, image: a.image.src, index: Boolean(a.sections) },
     alternates: pair(a.path, codes.filter(find)),

@@ -6,6 +6,7 @@ import { priceText } from '@/lib/product'
 import { ButtonLink } from '@/ui/Button'
 import { IconButton } from '@/ui/IconButton'
 import { Photo } from '@/ui/Photo'
+import { rareNames } from '@/ui/Rare'
 import { Tab } from '@/ui/Tab'
 import { arc, nodeAt } from './geometry'
 import s from './orbit.module.css'
@@ -43,7 +44,7 @@ export function Orbit({ title, text, filters, products }: Props) {
           <div className={s.card__back} />
           <Photo key={current.id} image={current.images[0]!} sizes="420px" className={`iso-photo ${s.card__photo}`} style={{ width: l.photoW, height: l.photoH, filter: current.status === 'out' ? 'grayscale(1) opacity(.6)' : undefined }} />
           <div className={`iso-label ${s.card__cap}`}>
-            <span>{current.level.label}</span>
+            <span>{rareNames[current.level.code]}</span>
             <span className="iso-muted">
               {selected + 1} / {items.length}
             </span>
@@ -61,7 +62,7 @@ export function Orbit({ title, text, filters, products }: Props) {
           return (
             <button key={p.id} type="button" className={s.node} aria-label={`${p.name}, ${p.version}`} aria-pressed={on} onClick={(e) => select(i, e.detail)} style={{ ...place, width: size, height: size }}>
               <span className={s.node__photo} style={{ inset: on ? 5 : 2 }}>
-                <Photo image={{ ...p.images[0]!, alt: '' }} sizes="128px" />
+                <Photo image={{ ...p.images[0]!, alt: '' }} sizes="128px" style={{ top: p.images[0]!.small ? '-14%' : 0 }} />
               </span>
               <span className={s.node__shade} style={{ opacity: shade }} />
             </button>

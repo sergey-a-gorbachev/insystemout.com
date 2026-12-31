@@ -38,7 +38,8 @@ test('товар: цена и наличие в HTML и в разметке со
   await expect(page.getByText('Main fabric and panels: 100% polyester.')).toBeVisible()
   const [product, crumbs] = JSON.parse((await page.locator('script[type="application/ld+json"]').first().textContent())!)
   expect(product).toMatchObject({ '@type': 'Product', offers: { price: 445.9, priceCurrency: 'USD', availability: 'https://schema.org/PreOrder' } })
-  expect(crumbs.itemListElement).toHaveLength(4)
+  // Разметка повторяет видимые крошки: Home, Catalog, Nereus 1.0
+  expect(crumbs.itemListElement).toHaveLength(3)
 })
 
 test('фильтры, корзина и кабинет закрыты от поиска', async ({ request }) => {

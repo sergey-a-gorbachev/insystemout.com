@@ -65,8 +65,8 @@ export function OrderResult() {
           </p>
         </div>
         <div className={s.acts}>
-          {failed && order.payUrl ? <ButtonLink variant="primary" href={order.payUrl}>{d.retry}</ButtonLink> : <ButtonLink href={path('/catalog/')}>{d.back}</ButtonLink>}
-          <TextLink href={path(failed ? '/personal/appeals/' : '/personal/orders/')}>{failed ? d.write : d.open}</TextLink>
+          {failed && order.payUrl ? <ButtonLink href={order.payUrl}>{d.retry}</ButtonLink> : <ButtonLink href={path('/personal/orders/')}>{d.open}</ButtonLink>}
+          <TextLink href={path(failed ? '/personal/appeals/' : '/catalog/')}>{failed ? d.write : d.back}</TextLink>
           {order.withdrawal && <TextLink href={order.withdrawal.href}>{order.withdrawal.label}</TextLink>}
         </div>
       </Section>
@@ -76,7 +76,7 @@ export function OrderResult() {
             {d.next}
           </h2>
           <Steps steps={order.steps} />
-          <div className="iso-body-l" style={{ display: 'grid', gap: 'var(--space-3)', marginTop: 'var(--space-8)' }}>
+          <div className="iso-body-l" style={{ display: 'grid', gap: 'var(--space-3)', margin: 'var(--space-8) 0 var(--space-3)' }}>
             {order.tips.map((x) => (
               <Item key={x}>{x}</Item>
             ))}

@@ -8,10 +8,11 @@ import { Section } from '@/ui/Section'
 import { TextButton } from '@/ui/TextLink'
 import s from './account.module.css'
 
-type Props = { account: Account | null; active?: number; section: 'orders' | 'appeals'; children: ReactNode }
+const sections = ['orders', 'appeals', 'profile'] as const
+type Props = { account: Account | null; section: (typeof sections)[number]; children: ReactNode }
 
 /** Общая рамка кабинета: уровень, опыт и разделы. Каждый раздел — своя страница. */
-export function AccountFrame({ account, active, section, children }: Props) {
+export function AccountFrame({ account, section, children }: Props) {
   const { site, t, path } = useSite()
   const a = t.account
   const logout = async () => {
@@ -32,7 +33,7 @@ export function AccountFrame({ account, active, section, children }: Props) {
         <div className="iso-info">
           {a.level}
           <div className="iso-info__key iso-number">{level?.label ?? '…'}</div>
-          <p className="iso-small">{account?.user.name}</p>
+          <p className="iso-small">{account?.user.nick}</p>
         </div>
         <div className="iso-info">
           {a.next}
@@ -42,14 +43,14 @@ export function AccountFrame({ account, active, section, children }: Props) {
           </div>
         </div>
         <div className="iso-info">
-          {active === undefined ? a.exp : a.active}
-          <div className="iso-info__key iso-number">{active ?? level?.exp ?? '…'}</div>
-          <p className="iso-small">{level?.text}</p>
+          {a.active}
+          <div className="iso-info__key iso-number">{account?.active.count ?? '…'}</div>
+          <p className="iso-small">{account?.active.text}</p>
         </div>
       </Section>
       <div className="iso-split">
         <nav className="iso-split__side" aria-label={a.sections}>
-          {(['orders', 'appeals'] as const).map((x) => (
+          {sections.map((x) => (
             <SmartLink key={x} className="iso-tab iso-tab--wide" href={path(`/personal/${x}/`)} aria-current={x === section ? 'page' : undefined}>
               {a[x]}
             </SmartLink>

@@ -1,5 +1,5 @@
 'use client'
-import { useState } from 'react'
+import { Fragment, useState } from 'react'
 import { useSite } from '@/i18n/SiteProvider'
 import { filterTopics } from '@/lib/search'
 import { useHashTopic } from '@/lib/useHashTopic'
@@ -10,12 +10,14 @@ import { TextField } from '@/ui/Field'
 import { Icon } from '@/ui/Icon'
 import { Item } from '@/ui/List'
 import { Tab } from '@/ui/Tab'
+import { TextLink } from '@/ui/TextLink'
 import type { BlockProps } from '../registry'
 import s from './codex.module.css'
+import { CodexHead, NoteBody } from './frame'
 
 const ALL = -1
 
-/** Вопросы и документы: темы слева, поиск, раскрывающиеся ответы */
+/** Вопросы и документы: поиск в заголовке, темы слева, раскрывающиеся ответы */
 export function Questions({ block }: BlockProps<'questions'>) {
   const { t } = useSite()
   const first = block.all ? ALL : 0
@@ -33,11 +35,9 @@ export function Questions({ block }: BlockProps<'questions'>) {
 
   return (
     <>
-      <div className="iso-section iso-section--steel" style={{ paddingBlock: '0 var(--section-s)' }}>
-        <div style={{ maxWidth: 560 }}>
-          <TextField label={block.search.label} placeholder={block.search.placeholder} type="search" value={query} onChange={(e) => setQuery(e.target.value)} icon={<Icon name="search" />} />
-        </div>
-      </div>
+      <CodexHead {...block.head} label={t.codex.nav}>
+        <TextField label={block.search.label} placeholder={block.search.placeholder} type="search" value={query} onChange={(e) => setQuery(e.target.value)} icon={<Icon name="search" />} />
+      </CodexHead>
       <div className="iso-split">
         <div className="iso-split__side" role="group" aria-label={t.codex.topics}>
           {block.all && (
@@ -46,17 +46,25 @@ export function Questions({ block }: BlockProps<'questions'>) {
             </Tab>
           )}
           {block.topics.map((x, i) => (
-            <Tab key={x.code} wide on={!query && topic === i} count={x.items.length} onClick={() => choose(i)}>
+            <Tab key={x.code} wide on={!query && topic === i} count={block.all ? x.items.length : undefined} onClick={() => choose(i)}>
               {x.title}
             </Tab>
           ))}
           {block.aside && (
             <dl className={cx(s.legal, 'iso-notch')}>
-              {block.aside.map((x) => (
-                <div key={x.name}>
-                  <dt>{x.name}</dt>
-                  <dd>{x.value}</dd>
-                </div>
+              {block.aside.map((x, i) => (
+                <Fragment key={x.name}>
+                  <dt className={i ? undefined : 'iso-subtitle'}>{x.name}</dt>
+                  <dd>
+                    {x.href ? (
+                      <TextLink lime href={x.href}>
+                        {x.value}
+                      </TextLink>
+                    ) : (
+                      x.value
+                    )}
+                  </dd>
+                </Fragment>
               ))}
             </dl>
           )}
@@ -85,13 +93,18 @@ export function Questions({ block }: BlockProps<'questions'>) {
             )
           })}
           {query && !found.length && (
-            <div role="status">
+            <div role="status" style={{ padding: 'var(--space-2) 0 var(--space-10)' }}>
               <p className="iso-title" style={{ marginBottom: 'var(--space-4)' }}>
                 {t.codex.empty}
               </p>
               <Button size="m" onClick={() => choose(first)}>
                 {t.codex.reset}
               </Button>
+            </div>
+          )}
+          {block.note && (
+            <div id={block.note.code} className={cx(s.gate, 'iso-note')}>
+              <NoteBody {...block.note} />
             </div>
           )}
         </div>

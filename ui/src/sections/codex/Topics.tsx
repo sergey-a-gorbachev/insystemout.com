@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { useSite } from '@/i18n/SiteProvider'
 import { useHashTopic } from '@/lib/useHashTopic'
 import { ButtonLink } from '@/ui/Button'
+import { cx } from '@/ui/cx'
 import { Item } from '@/ui/List'
 import { Bar } from '@/ui/Scale'
 import { Tab } from '@/ui/Tab'
@@ -33,15 +34,15 @@ export function Topics({ block }: BlockProps<'topics'>) {
             {topic.rows.map((row) => (
               <section key={row.title} className="iso-row">
                 <h3 className="iso-title">{row.title}</h3>
-                <div className={`${s.answer} iso-body-l`}>
-                  {row.text && <p>{row.text}</p>}
+                <div className={cx(s.rows, block.dense && s.dense, 'iso-body-l')}>
+                  {row.text && <p className={s.before}>{row.text}</p>}
                   {row.items.map((item, n) => (
                     <Item key={n} marker={item.marker} number={n + 1}>
                       {item.text}
                     </Item>
                   ))}
                   {row.scale.map((x) => (
-                    <div key={x.name}>
+                    <div key={x.name} className={s.bar}>
                       <div className={s.range}>
                         <span>{x.name}</span>
                         <b className="iso-label iso-nowrap">{x.value}</b>
@@ -49,7 +50,7 @@ export function Topics({ block }: BlockProps<'topics'>) {
                       <Bar from={x.from} to={x.to} />
                     </div>
                   ))}
-                  {row.note && <p>{row.note}</p>}
+                  {row.note && <p className={s.after}>{row.note}</p>}
                 </div>
               </section>
             ))}

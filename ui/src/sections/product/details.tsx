@@ -1,6 +1,7 @@
 import { dictionaries } from '@/i18n'
 import { fill } from '@/i18n/format'
 import { CareIcon } from '@/ui/Icon'
+import { cx } from '@/ui/cx'
 import { InfoCard } from '@/ui/InfoCard'
 import { degrees, Thermo } from '@/ui/Scale'
 import { Section } from '@/ui/Section'
@@ -50,7 +51,7 @@ export function Summary({ block, site }: BlockProps<'summary'>) {
   const t = dictionaries[site].product
   const icons = block.care.some((x) => x.icon)
   return (
-    <Section tone="deep" className={s.summary}>
+    <Section tone="deep" className={cx(s.summary, !icons && s['summary--text'])}>
       {block.care.length > 0 && (
         <div>
           <h2 className="iso-h3">{t.care}</h2>

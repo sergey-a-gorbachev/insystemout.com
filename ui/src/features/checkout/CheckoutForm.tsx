@@ -26,6 +26,7 @@ export function CheckoutForm() {
   const [me, setMe] = useState<Me | null>(null)
   const [options, setOptions] = useState<CheckoutOptions | null>(null)
   const [payment, setPayment] = useState('')
+  const [call, setCall] = useState(false)
   const [agreed, setAgreed] = useState<string[]>([])
   const [problem, setProblem] = useState('')
   const { busy, errors, failure, field, ref, setErrors, submit, values } = useForm()
@@ -73,7 +74,7 @@ export function CheckoutForm() {
     list.map((f) => <TextField key={f.name} label={f.label} type={f.type} autoComplete={f.autocomplete} width={f.width} note={f.hint} required={f.required} {...field(f.name)} />)
 
   const send = async () => {
-    const body = { country: options.country, delivery: options.delivery, payment, comment: values.comment ?? '', consents: agreed, fields: Object.fromEntries(fields.map((f) => [f.name, values[f.name] ?? ''])) }
+    const body = { country: options.country, delivery: options.delivery, payment, comment: values.comment ?? '', call, consents: agreed, fields: Object.fromEntries(fields.map((f) => [f.name, values[f.name] ?? ''])) }
     const { next } = await api<OrderCreated>(site, 'POST', '/orders', body)
     announceCart({ count: 0 })
     startPayment(next)
@@ -136,15 +137,20 @@ export function CheckoutForm() {
               <Pick key={p.code} name="payment" title={p.title} text={p.text} checked={p.code === payment} onChange={() => setPayment(p.code)} />
             ))}
           </div>
-          <p className={`${s.lockline} iso-small`}>
-            <Icon name="lock" size={20} />
-            {c.secure}
-          </p>
+          {options.paymentNote && (
+            <p className={`${s.lockline} iso-small`}>
+              <Icon name="lock" size={20} />
+              {options.paymentNote}
+            </p>
+          )}
         </section>
         <section className={s.part}>
-          <h2 className="iso-h3">{c.confirm}</h2>
-          <TextArea label={c.comment} {...field('comment')} />
-          <div style={{ marginTop: 'var(--space-5)' }}>
+          <h2 className="iso-h3">{c.comment}</h2>
+          <TextArea label={c.commentLabel} {...field('comment')} />
+          <div style={{ marginTop: 'var(--space-4)' }}>
+            <Check name="call" checked={call} onChange={(e) => setCall(e.target.checked)}>
+              {c.call}
+            </Check>
             {options.consents.map((x) => (
               <Check
                 key={x.code}

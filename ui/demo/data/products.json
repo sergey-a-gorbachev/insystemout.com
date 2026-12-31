@@ -1257,7 +1257,8 @@
    {
     "src": "/media/kali-1-0-black-1.webp",
     "width": 940,
-    "height": 1207
+    "height": 1207,
+    "small": true
    },
    {
     "src": "/media/kali-1-0-black-2.webp",

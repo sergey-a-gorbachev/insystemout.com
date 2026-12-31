@@ -18,9 +18,10 @@
     "lint": "eslint .",
     "test": "vitest run",
     "check": "npm run types && npm run lint && npm run test",
-    "e2e": "playwright test",
+    "e2e": "playwright test --project=phone --project=desktop --project=search --project=look && playwright test --project=server",
     "lighthouse": "node scripts/with-demo.ts lhci autorun",
-    "contract": "node scripts/openapi.ts"
+    "contract": "node scripts/openapi.ts",
+    "e2e:browsers": "playwright test --project=firefox --project=safari --project=iphone"
   },
   "dependencies": {
     "next": "^16.5.3",

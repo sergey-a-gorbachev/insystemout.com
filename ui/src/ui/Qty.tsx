@@ -6,11 +6,11 @@ export function Qty({ value, max, labels, onChange }: Props) {
   return (
     <div className="iso-qty" role="group" aria-label={labels.group}>
       <button type="button" aria-label={labels.less} disabled={value < 2} onClick={() => onChange(value - 1)}>
-        <Icon name="minus" size={18} />
+        <Icon name="minus" size={20} />
       </button>
       <output aria-live="polite">{value}</output>
       <button type="button" aria-label={labels.more} disabled={value >= max} onClick={() => onChange(value + 1)}>
-        <Icon name="plus" size={18} />
+        <Icon name="plus" size={20} />
       </button>
     </div>
   )

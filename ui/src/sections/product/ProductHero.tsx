@@ -10,33 +10,40 @@ import { Icon } from '@/ui/Icon'
 import { Photo } from '@/ui/Photo'
 import s from './product.module.css'
 
+function NoteLine({ small, children }: { small?: boolean; children: string }) {
+  return (
+    <span className={cx(s.note, 'iso-muted', small && 'iso-small')}>
+      <Icon name="lock" size={20} />
+      {children}
+    </span>
+  )
+}
+
 /** Первый экран товара. stage — вещь на сцене, gallery — обычная галерея. Какой показать, решают данные. */
 export function ProductHero({ product, site }: { product: Product; site: SiteCode }) {
   const t = dictionaries[site]
   const { current, stage, variants } = product
   const info = (
     <>
-      <Crumbs label={t.crumbs} links={product.crumbs}>
+      <Crumbs label={t.crumbs} links={product.crumbs} muted>
         {product.name}
       </Crumbs>
       <h1 className="iso-display">{product.name}</h1>
-      <p className="iso-body-l iso-muted" style={{ maxWidth: '48ch' }}>
+      <p className="iso-body-l iso-muted" style={{ maxWidth: stage ? '46ch' : '48ch' }}>
         {product.lead}
       </p>
       {stage && (
-        <div className={s.swatch}>
-          <Photo image={stage.swatch} sizes="44px" />
-          {current.version}
+        <div className={s.traits}>
+          <span className={s.swatch}>
+            <Photo image={stage.swatch} sizes="44px" />
+            {current.version}
+          </span>
+          {product.note && <NoteLine>{product.note}</NoteLine>}
         </div>
       )}
       {variants.length > 1 && <VariantList variants={variants} current={current.id} site={site} t={t} />}
       <Buy key={current.id} variant={current} sizeChart={product.sizeChart} />
-      {product.note && (
-        <div className={cx(s.note, 'iso-small iso-muted')}>
-          <Icon name="lock" size={20} />
-          {product.note}
-        </div>
-      )}
+      {!stage && product.note && <NoteLine small>{product.note}</NoteLine>}
     </>
   )
   if (stage)

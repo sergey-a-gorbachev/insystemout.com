@@ -4,15 +4,15 @@ import { ApiError } from '@/api/browser'
 import { useSite } from '@/i18n/SiteProvider'
 
 type Values = Record<string, string>
-export type Rule = { name: string; required?: boolean; email?: boolean; min?: { length: number; message: string } }
+export type Rule = { name: string; required?: boolean; email?: boolean; empty?: string; min?: { length: number; message: string } }
 
 /** Проверка полей перед отправкой. Возвращает тексты ошибок по именам полей. */
 export function validate(values: Values, rules: Rule[], messages: { required: string; email: string }) {
   const errors: Values = {}
-  for (const { name, required = true, email, min } of rules) {
+  for (const { name, required = true, email, empty, min } of rules) {
     const value = values[name]?.trim() ?? ''
     if (!value) {
-      if (required) errors[name] = messages.required
+      if (required) errors[name] = empty ?? messages.required
     } else if (email && !/^\S+@\S+\.\S+$/.test(value)) errors[name] = messages.email
     else if (min && value.length < min.length) errors[name] = min.message
   }
