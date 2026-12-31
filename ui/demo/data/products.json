@@ -1,0 +1,2196 @@
+[
+ {
+  "id": "nemeus-1-0-black",
+  "model": "cyberflex/nemeus/1.0",
+  "path": "cyberflex/nemeus/nemeus-1-0-black/",
+  "method": "cyberflex",
+  "type": "coat",
+  "gender": "men",
+  "level": "epic",
+  "status": "made_to_order",
+  "price": {
+   "RUB": 57970,
+   "USD": 688.9
+  },
+  "sizes": [
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   },
+   {
+    "label": "2XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/nemeus-1-0-black-1.webp",
+    "width": 941,
+    "height": 1210
+   },
+   {
+    "src": "/media/nemeus-1-0-black-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/nemeus-1-0-black-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Нереус 1.0",
+    "version": "Чёрный",
+    "type": "Пальто"
+   },
+   "en": {
+    "name": "Nereus 1.0",
+    "version": "Black",
+    "type": "Coat"
+   }
+  },
+  "demo": true
+ },
+ {
+  "id": "nemeus-1-0",
+  "model": "cyberflex/nemeus/1.0",
+  "path": "cyberflex/nemeus/nemeus-1-0/",
+  "method": "cyberflex",
+  "type": "coat",
+  "gender": "men",
+  "level": "rare",
+  "status": "preorder",
+  "price": {
+   "RUB": 37490,
+   "USD": 445.9
+  },
+  "sizes": [
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/nemeus-1-0-1.webp",
+    "width": 940,
+    "height": 1207
+   },
+   {
+    "src": "/media/nemeus-1-0-2.webp",
+    "width": 940,
+    "height": 1167
+   },
+   {
+    "src": "/media/nemeus-1-0-3.webp",
+    "width": 940,
+    "height": 1167
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Нереус 1.0",
+    "version": "Чёрный",
+    "type": "Пальто"
+   },
+   "en": {
+    "name": "Nereus 1.0",
+    "version": "Black",
+    "type": "Coat"
+   }
+  },
+  "demo": true
+ },
+ {
+  "id": "astrea-1-0-chernyy",
+  "model": "cyberflex/astrea/1.0",
+  "path": "cyberflex/astrea/astrea-1-0-chernyy/",
+  "method": "cyberflex",
+  "type": "dress",
+  "gender": "women",
+  "level": "epic",
+  "status": "in_stock",
+  "price": {
+   "RUB": 19770,
+   "USD": 234.9
+  },
+  "sizes": [
+   {
+    "label": "2XS",
+    "available": true
+   },
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/astrea-1-0-chernyy-1.webp",
+    "width": 941,
+    "height": 1210
+   },
+   {
+    "src": "/media/astrea-1-0-chernyy-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/astrea-1-0-chernyy-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Астрея 1.0",
+    "version": "Чёрный",
+    "type": "Платье"
+   },
+   "en": {
+    "name": "Astrea 1.0",
+    "version": "Black",
+    "type": "Dress"
+   }
+  }
+ },
+ {
+  "id": "aten-1-0-dp-kitchen",
+  "model": "cyberflex/aten/1.0",
+  "path": "cyberflex/aten/aten-1-0-dp-kitchen/",
+  "method": "cyberflex",
+  "type": "jersey",
+  "gender": "men",
+  "level": "collab",
+  "status": "in_stock",
+  "price": {
+   "RUB": 9970,
+   "USD": 118.9
+  },
+  "sizes": [
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/aten-1-0-dp-kitchen-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/aten-1-0-dp-kitchen-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/aten-1-0-dp-kitchen-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Атэн 1.0",
+    "version": "DP Kitchen",
+    "type": "Джерси"
+   },
+   "en": {
+    "name": "Aten 1.0",
+    "version": "DP Kitchen",
+    "type": "Jersey"
+   }
+  }
+ },
+ {
+  "id": "ogiwara-1-0-hayashi-grey",
+  "model": "neoriental/ogiwara/1.0",
+  "path": "neoriental/ogiwara/ogiwara-1-0-hayashi-grey/",
+  "method": "neoriental",
+  "type": "coat",
+  "gender": "men",
+  "level": "epic",
+  "status": "made_to_order",
+  "price": {
+   "RUB": 31970,
+   "USD": 379.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   },
+   {
+    "label": "2XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/ogiwara-1-0-hayashi-grey-1.webp",
+    "width": 940,
+    "height": 1207
+   },
+   {
+    "src": "/media/ogiwara-1-0-hayashi-grey-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/ogiwara-1-0-hayashi-grey-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Огивара 1.0",
+    "version": "Хаяши серый",
+    "type": "Пальто"
+   },
+   "en": {
+    "name": "Ogiwara 1.0",
+    "version": "Hayashi Grey",
+    "type": "Coat"
+   }
+  },
+  "demo": true
+ },
+ {
+  "id": "killar_1_0_rrraaen_red",
+  "model": "cyberflex/killar/1.0",
+  "path": "cyberflex/killar/killar_1_0_rrraaen_red/",
+  "method": "cyberflex",
+  "type": "hoodie",
+  "gender": "unisex",
+  "level": "collab",
+  "status": "in_stock",
+  "price": {
+   "RUB": 11970,
+   "USD": 141.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/killar-1-0-rrraaen-red-1.webp",
+    "width": 749,
+    "height": 963
+   },
+   {
+    "src": "/media/killar-1-0-rrraaen-red-2.webp",
+    "width": 749,
+    "height": 931
+   },
+   {
+    "src": "/media/killar-1-0-rrraaen-red-3.webp",
+    "width": 749,
+    "height": 931
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Киллар 1.0",
+    "version": "RN Красный",
+    "type": "Худи"
+   },
+   "en": {
+    "name": "Killar 1.0",
+    "version": "RN Red",
+    "type": "Hoodie"
+   }
+  }
+ },
+ {
+  "id": "medea_1_0_space_azure",
+  "model": "cyberflex/medea/1.0",
+  "path": "cyberflex/medea/medea_1_0_space_azure/",
+  "method": "cyberflex",
+  "type": "crop-top",
+  "gender": "women",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 4470,
+   "USD": 52.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/medea-1-0-space-azure-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/medea-1-0-space-azure-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/medea-1-0-space-azure-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Медея 1.0",
+    "version": "Космическая лазурь",
+    "type": "Кроп-топ"
+   },
+   "en": {
+    "name": "Medea 1.0",
+    "version": "Space Azure",
+    "type": "Crop top"
+   }
+  }
+ },
+ {
+  "id": "nakamura-1-0-t400-black",
+  "model": "neoriental/nakamura/1.0",
+  "path": "neoriental/nakamura/nakamura-1-0-t400-black/",
+  "method": "neoriental",
+  "type": "kimono",
+  "gender": "unisex",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 13970,
+   "USD": 165.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/nakamura-1-0-t400-black-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/nakamura-1-0-t400-black-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/nakamura-1-0-t400-black-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Накамура 1.0",
+    "version": "T400 Чёрный",
+    "type": "Кимоно"
+   },
+   "en": {
+    "name": "Nakamura 1.0",
+    "version": "T400 Black",
+    "type": "Kimono"
+   }
+  }
+ },
+ {
+  "id": "aten-1-0-dp-edf",
+  "model": "cyberflex/aten/1.0",
+  "path": "cyberflex/aten/aten-1-0-dp-edf/",
+  "method": "cyberflex",
+  "type": "jersey",
+  "gender": "men",
+  "level": "collab",
+  "status": "in_stock",
+  "price": {
+   "RUB": 9970,
+   "USD": 118.9
+  },
+  "sizes": [
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/aten-1-0-dp-edf-1.webp",
+    "width": 941,
+    "height": 1210
+   },
+   {
+    "src": "/media/aten-1-0-dp-edf-2.webp",
+    "width": 749,
+    "height": 931
+   },
+   {
+    "src": "/media/aten-1-0-dp-edf-3.webp",
+    "width": 749,
+    "height": 931
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Атэн 1.0",
+    "version": "DP EDF",
+    "type": "Джерси"
+   },
+   "en": {
+    "name": "Aten 1.0",
+    "version": "DP EDF",
+    "type": "Jersey"
+   }
+  }
+ },
+ {
+  "id": "killar_1_0_lilac_rift",
+  "model": "cyberflex/killar/1.0",
+  "path": "cyberflex/killar/killar_1_0_lilac_rift/",
+  "method": "cyberflex",
+  "type": "hoodie",
+  "gender": "women",
+  "level": "epic",
+  "status": "in_stock",
+  "price": {
+   "RUB": 9970,
+   "USD": 118.9
+  },
+  "sizes": [
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/killar-1-0-lilac-rift-1.webp",
+    "width": 749,
+    "height": 963
+   },
+   {
+    "src": "/media/killar-1-0-lilac-rift-2.webp",
+    "width": 749,
+    "height": 931
+   },
+   {
+    "src": "/media/killar-1-0-lilac-rift-3.webp",
+    "width": 749,
+    "height": 931
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Киллар 1.0",
+    "version": "Лиловый разлом",
+    "type": "Худи"
+   },
+   "en": {
+    "name": "Killar 1.0",
+    "version": "Lilac Rift",
+    "type": "Hoodie"
+   }
+  }
+ },
+ {
+  "id": "sigyn_1_0_t400_black",
+  "model": "neoriental/sigyn_1_0_wip/1.0",
+  "path": "neoriental/sigyn_1_0_wip/sigyn_1_0_t400_black/",
+  "method": "neoriental",
+  "type": "trousers",
+  "gender": "unisex",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 12470,
+   "USD": 147.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/sigyn-1-0-t400-black-1.webp",
+    "width": 749,
+    "height": 963
+   },
+   {
+    "src": "/media/sigyn-1-0-t400-black-2.webp",
+    "width": 749,
+    "height": 931
+   },
+   {
+    "src": "/media/sigyn-1-0-t400-black-3.webp",
+    "width": 749,
+    "height": 931
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Сигун 1.0",
+    "version": "T400 Чёрный",
+    "type": "Брюки"
+   },
+   "en": {
+    "name": "Sigyn 1.0",
+    "version": "T400 Black",
+    "type": "Trousers"
+   }
+  }
+ },
+ {
+  "id": "midas_1_1_rust",
+  "model": "cyberflex/midas/1.1",
+  "path": "cyberflex/midas/midas_1_1_rust/",
+  "method": "cyberflex",
+  "type": "t-shirt",
+  "gender": "unisex",
+  "level": "epic",
+  "status": "in_stock",
+  "price": {
+   "RUB": 7970,
+   "USD": 94.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/midas-1-1-rust-1.webp",
+    "width": 941,
+    "height": 1210
+   },
+   {
+    "src": "/media/midas-1-1-rust-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/midas-1-1-rust-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Мидас 1.1",
+    "version": "Ржавчина",
+    "type": "Футболка"
+   },
+   "en": {
+    "name": "Midas 1.1",
+    "version": "Rust",
+    "type": "T-shirt"
+   }
+  }
+ },
+ {
+  "id": "enyo-1-0-black",
+  "model": "cyberflex/enyo/1.0",
+  "path": "cyberflex/enyo/enyo-1-0-black/",
+  "method": "cyberflex",
+  "type": "crop-top",
+  "gender": "women",
+  "level": "base",
+  "status": "in_stock",
+  "price": {
+   "RUB": 3970,
+   "USD": 46.9
+  },
+  "sizes": [
+   {
+    "label": "2XS",
+    "available": true
+   },
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/enyo-1-0-black-1.webp",
+    "width": 749,
+    "height": 963
+   },
+   {
+    "src": "/media/enyo-1-0-black-2.webp",
+    "width": 749,
+    "height": 931
+   },
+   {
+    "src": "/media/enyo-1-0-black-3.webp",
+    "width": 749,
+    "height": 931
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Энио 1.0",
+    "version": "Чёрный",
+    "type": "Кроп-топ"
+   },
+   "en": {
+    "name": "Enyo 1.0",
+    "version": "Black",
+    "type": "Crop top"
+   }
+  }
+ },
+ {
+  "id": "apollo-1-0-black",
+  "model": "cyberflex/apollo/1.0",
+  "path": "cyberflex/apollo/apollo-1-0-black/",
+  "method": "cyberflex",
+  "type": "jacket",
+  "gender": "men",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 29970,
+   "USD": 355.9
+  },
+  "sizes": [
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/apollo-1-0-black-1.webp",
+    "width": 940,
+    "height": 1207
+   },
+   {
+    "src": "/media/apollo-1-0-black-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/apollo-1-0-black-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Аполло 1.0",
+    "version": "Чёрный",
+    "type": "Куртка"
+   },
+   "en": {
+    "name": "Apollo 1.0",
+    "version": "Black",
+    "type": "Jacket"
+   }
+  }
+ },
+ {
+  "id": "nemiro_1_0_go_jirra",
+  "model": "neoriental/nemiro/1.0",
+  "path": "neoriental/nemiro/nemiro_1_0_go_jirra/",
+  "method": "neoriental",
+  "type": "t-shirt",
+  "gender": "unisex",
+  "level": "collab",
+  "status": "in_stock",
+  "price": {
+   "RUB": 4970,
+   "USD": 58.9
+  },
+  "sizes": [
+   {
+    "label": "L",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/nemiro-1-0-go-jirra-1.webp",
+    "width": 749,
+    "height": 963
+   },
+   {
+    "src": "/media/nemiro-1-0-go-jirra-2.webp",
+    "width": 749,
+    "height": 931
+   },
+   {
+    "src": "/media/nemiro-1-0-go-jirra-3.webp",
+    "width": 749,
+    "height": 931
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Немиро 1.0",
+    "version": "Го-Джирра",
+    "type": "Футболка"
+   },
+   "en": {
+    "name": "Nemiro 1.0",
+    "version": "Go-Jirra",
+    "type": "T-shirt"
+   }
+  }
+ },
+ {
+  "id": "asaro_1_0_black",
+  "model": "neoriental/asaro/1.0",
+  "path": "neoriental/asaro/asaro_1_0_black/",
+  "method": "neoriental",
+  "type": "tank-top",
+  "gender": "men",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 4970,
+   "USD": 58.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/asaro-1-0-black-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/asaro-1-0-black-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/asaro-1-0-black-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Асаро 1.0",
+    "version": "Чёрный",
+    "type": "Майка"
+   },
+   "en": {
+    "name": "Asaro 1.0",
+    "version": "Black",
+    "type": "Tank top"
+   }
+  }
+ },
+ {
+  "id": "nakamura-1-0-hayashi-grey",
+  "model": "neoriental/nakamura/1.0",
+  "path": "neoriental/nakamura/nakamura-1-0-hayashi-grey/",
+  "method": "neoriental",
+  "type": "kimono",
+  "gender": "unisex",
+  "level": "epic",
+  "status": "in_stock",
+  "price": {
+   "RUB": 19970,
+   "USD": 236.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/nakamura-1-0-hayashi-grey-1.webp",
+    "width": 943,
+    "height": 1212
+   },
+   {
+    "src": "/media/nakamura-1-0-hayashi-grey-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/nakamura-1-0-hayashi-grey-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Накамура 1.0",
+    "version": "Хаяши серый",
+    "type": "Кимоно"
+   },
+   "en": {
+    "name": "Nakamura 1.0",
+    "version": "Hayashi Grey",
+    "type": "Kimono"
+   }
+  }
+ },
+ {
+  "id": "medea_1_0_purple_haze",
+  "model": "cyberflex/medea/1.0",
+  "path": "cyberflex/medea/medea_1_0_purple_haze/",
+  "method": "cyberflex",
+  "type": "crop-top",
+  "gender": "women",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 4970,
+   "USD": 58.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/medea-1-0-purple-haze-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/medea-1-0-purple-haze-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/medea-1-0-purple-haze-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Медея 1.0",
+    "version": "Пурпурный туман",
+    "type": "Кроп-топ"
+   },
+   "en": {
+    "name": "Medea 1.0",
+    "version": "Purple Haze",
+    "type": "Crop top"
+   }
+  }
+ },
+ {
+  "id": "fuser_1_0_signal_black",
+  "model": "equipment/fuser/1.0",
+  "path": "equipment/fuser/fuser_1_0_signal_black/",
+  "method": "equipment",
+  "type": "balaclava",
+  "gender": "unisex",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 4970,
+   "USD": 58.9
+  },
+  "sizes": [
+   {
+    "label": "",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/fuser-1-0-signal-black-1.webp",
+    "width": 749,
+    "height": 963
+   },
+   {
+    "src": "/media/fuser-1-0-signal-black-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/fuser-1-0-signal-black-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Фьюзер 1.0",
+    "version": "Сигнал",
+    "type": "Балаклава"
+   },
+   "en": {
+    "name": "Fuser 1.0",
+    "version": "Signal",
+    "type": "Balaclava"
+   }
+  }
+ },
+ {
+  "id": "aten-1-0-grafit",
+  "model": "cyberflex/aten/1.0",
+  "path": "cyberflex/aten/aten-1-0-grafit/",
+  "method": "cyberflex",
+  "type": "jersey",
+  "gender": "men",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 7940,
+   "USD": 93.9
+  },
+  "sizes": [
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/aten-1-0-grafit-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/aten-1-0-grafit-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/aten-1-0-grafit-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Атэн 1.0",
+    "version": "Белый",
+    "type": "Джерси"
+   },
+   "en": {
+    "name": "Aten 1.0",
+    "version": "White",
+    "type": "Jersey"
+   }
+  }
+ },
+ {
+  "id": "kali-1-0-black",
+  "model": "equipment/kali/1.0",
+  "path": "equipment/kali/kali-1-0-black/",
+  "method": "equipment",
+  "type": "choker",
+  "gender": "women",
+  "level": "base",
+  "status": "in_stock",
+  "price": {
+   "RUB": 1970,
+   "USD": 22.9
+  },
+  "sizes": [
+   {
+    "label": "",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/kali-1-0-black-1.webp",
+    "width": 940,
+    "height": 1207
+   },
+   {
+    "src": "/media/kali-1-0-black-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/kali-1-0-black-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Кали 1.0",
+    "version": "Чёрный",
+    "type": "Чокер"
+   },
+   "en": {
+    "name": "Kali 1.0",
+    "version": "Black",
+    "type": "Choker"
+   }
+  }
+ },
+ {
+  "id": "killar_1_0_rust",
+  "model": "cyberflex/killar/1.0",
+  "path": "cyberflex/killar/killar_1_0_rust/",
+  "method": "cyberflex",
+  "type": "hoodie",
+  "gender": "unisex",
+  "level": "epic",
+  "status": "in_stock",
+  "price": {
+   "RUB": 11970,
+   "USD": 141.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/killar-1-0-rust-1.webp",
+    "width": 941,
+    "height": 1210
+   },
+   {
+    "src": "/media/killar-1-0-rust-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/killar-1-0-rust-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Киллар 1.0",
+    "version": "Ржавчина",
+    "type": "Худи"
+   },
+   "en": {
+    "name": "Killar 1.0",
+    "version": "Rust",
+    "type": "Hoodie"
+   }
+  }
+ },
+ {
+  "id": "hunker-1-0-black",
+  "model": "cyberflex/hunker/1.0",
+  "path": "cyberflex/hunker/hunker-1-0-black/",
+  "method": "cyberflex",
+  "type": "trousers",
+  "gender": "men",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 13500,
+   "USD": 160.9
+  },
+  "sizes": [
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/hunker-1-0-black-1.webp",
+    "width": 940,
+    "height": 1207
+   },
+   {
+    "src": "/media/hunker-1-0-black-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/hunker-1-0-black-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Ханкер 1.0",
+    "version": "Чёрный",
+    "type": "Брюки"
+   },
+   "en": {
+    "name": "Hunker 1.0",
+    "version": "Black",
+    "type": "Trousers"
+   }
+  }
+ },
+ {
+  "id": "odas_beta_black",
+  "model": "cyberflex/odas/1.0",
+  "path": "cyberflex/odas/odas_beta_black/",
+  "method": "cyberflex",
+  "type": "sweatshirt",
+  "gender": "men",
+  "level": "base",
+  "status": "in_stock",
+  "price": {
+   "RUB": 3970,
+   "USD": 46.9
+  },
+  "sizes": [
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/odas-beta-black-1.webp",
+    "width": 749,
+    "height": 963
+   },
+   {
+    "src": "/media/odas-beta-black-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/odas-beta-black-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Одас 1.0",
+    "version": "Чёрный",
+    "type": "Свитшот"
+   },
+   "en": {
+    "name": "Odas 1.0",
+    "version": "Black",
+    "type": "Sweatshirt"
+   }
+  }
+ },
+ {
+  "id": "medea_1_0_br_jelly_spider",
+  "model": "cyberflex/medea/1.0",
+  "path": "cyberflex/medea/medea_1_0_br_jelly_spider/",
+  "method": "cyberflex",
+  "type": "crop-top",
+  "gender": "women",
+  "level": "collab",
+  "status": "in_stock",
+  "price": {
+   "RUB": 4970,
+   "USD": 58.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/medea-1-0-br-jelly-spider-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/medea-1-0-br-jelly-spider-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/medea-1-0-br-jelly-spider-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Медея 1.0",
+    "version": "BR Желейный паук",
+    "type": "Кроп-топ"
+   },
+   "en": {
+    "name": "Medea 1.0",
+    "version": "BR Jelly Spider",
+    "type": "Crop top"
+   }
+  }
+ },
+ {
+  "id": "killar_1_0_rrraaen_green",
+  "model": "cyberflex/killar/1.0",
+  "path": "cyberflex/killar/killar_1_0_rrraaen_green/",
+  "method": "cyberflex",
+  "type": "hoodie",
+  "gender": "unisex",
+  "level": "collab",
+  "status": "in_stock",
+  "price": {
+   "RUB": 11970,
+   "USD": 141.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/killar-1-0-rrraaen-green-1.webp",
+    "width": 749,
+    "height": 963
+   },
+   {
+    "src": "/media/killar-1-0-rrraaen-green-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/killar-1-0-rrraaen-green-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Киллар 1.0",
+    "version": "RN Зелёный",
+    "type": "Худи"
+   },
+   "en": {
+    "name": "Killar 1.0",
+    "version": "RN Green",
+    "type": "Hoodie"
+   }
+  }
+ },
+ {
+  "id": "nemiro-1-1-sunrise-black",
+  "model": "neoriental/nemiro/1.1",
+  "path": "neoriental/nemiro/nemiro-1-1-sunrise-black/",
+  "method": "neoriental",
+  "type": "t-shirt",
+  "gender": "unisex",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 5990,
+   "USD": 70.9
+  },
+  "sizes": [
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/nemiro-1-1-sunrise-black-1.webp",
+    "width": 941,
+    "height": 1210
+   },
+   {
+    "src": "/media/nemiro-1-1-sunrise-black-2.webp",
+    "width": 749,
+    "height": 931
+   },
+   {
+    "src": "/media/nemiro-1-1-sunrise-black-3.webp",
+    "width": 749,
+    "height": 931
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Немиро 1.1",
+    "version": "Чёрный восход",
+    "type": "Футболка"
+   },
+   "en": {
+    "name": "Nemiro 1.1",
+    "version": "Sunrise Black",
+    "type": "T-shirt"
+   }
+  }
+ },
+ {
+  "id": "adam_1_0_grafit",
+  "model": "equipment/adam/1.0",
+  "path": "equipment/adam/adam_1_0_grafit/",
+  "method": "equipment",
+  "type": "apron",
+  "gender": "unisex",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 12470,
+   "USD": 147.9
+  },
+  "sizes": [
+   {
+    "label": "",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/adam-1-0-grafit-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/adam-1-0-grafit-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/adam-1-0-grafit-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Адам 1.0",
+    "version": "Чёрный",
+    "type": "Фартук"
+   },
+   "en": {
+    "name": "Adam 1.0",
+    "version": "Black",
+    "type": "Apron"
+   }
+  }
+ },
+ {
+  "id": "killar_2_0_nullstorm",
+  "model": "cyberflex/killar/2.0",
+  "path": "cyberflex/killar/killar_2_0_nullstorm/",
+  "method": "cyberflex",
+  "type": "hoodie",
+  "gender": "unisex",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 9970,
+   "USD": 118.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/killar-2-0-nullstorm-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/killar-2-0-nullstorm-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/killar-2-0-nullstorm-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Киллар 2.0",
+    "version": "Серый",
+    "type": "Худи"
+   },
+   "en": {
+    "name": "Killar 2.0",
+    "version": "Grey",
+    "type": "Hoodie"
+   }
+  }
+ },
+ {
+  "id": "yakiimo_1_0_smoke_gray",
+  "model": "neoriental/yakiimo/1.0",
+  "path": "neoriental/yakiimo/yakiimo_1_0_smoke_gray/",
+  "method": "neoriental",
+  "type": "t-shirt",
+  "gender": "unisex",
+  "level": "base",
+  "status": "in_stock",
+  "price": {
+   "RUB": 4500,
+   "USD": 52.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/yakiimo-1-0-smoke-gray-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/yakiimo-1-0-smoke-gray-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/yakiimo-1-0-smoke-gray-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Якиимо 1.0",
+    "version": "Дымный серый",
+    "type": "Футболка"
+   },
+   "en": {
+    "name": "Yakiimo 1.0",
+    "version": "Smoke Grey",
+    "type": "T-shirt"
+   }
+  }
+ },
+ {
+  "id": "medea_1_0_eco_glitch",
+  "model": "cyberflex/medea/1.0",
+  "path": "cyberflex/medea/medea_1_0_eco_glitch/",
+  "method": "cyberflex",
+  "type": "crop-top",
+  "gender": "women",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 4970,
+   "USD": 58.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/medea-1-0-eco-glitch-1.webp",
+    "width": 749,
+    "height": 963
+   },
+   {
+    "src": "/media/medea-1-0-eco-glitch-2.webp",
+    "width": 749,
+    "height": 931
+   },
+   {
+    "src": "/media/medea-1-0-eco-glitch-3.webp",
+    "width": 749,
+    "height": 931
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Медея 1.0",
+    "version": "Эко глитч",
+    "type": "Кроп-топ"
+   },
+   "en": {
+    "name": "Medea 1.0",
+    "version": "Eco Glitch",
+    "type": "Crop top"
+   }
+  }
+ },
+ {
+  "id": "killar_2_0_black",
+  "model": "cyberflex/killar/2.0",
+  "path": "cyberflex/killar/killar_2_0_black/",
+  "method": "cyberflex",
+  "type": "hoodie",
+  "gender": "unisex",
+  "level": "rare",
+  "status": "in_stock",
+  "price": {
+   "RUB": 9970,
+   "USD": 118.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": true
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/killar-2-0-black-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/killar-2-0-black-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/killar-2-0-black-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Киллар 2.0",
+    "version": "Чёрный",
+    "type": "Худи"
+   },
+   "en": {
+    "name": "Killar 2.0",
+    "version": "Black",
+    "type": "Hoodie"
+   }
+  }
+ },
+ {
+  "id": "zippin-1-0-metal-white",
+  "model": "equipment/zippin/1.0",
+  "path": "equipment/zippin/zippin-1-0-metal-white/",
+  "method": "equipment",
+  "type": "retractor",
+  "gender": "unisex",
+  "level": "base",
+  "status": "in_stock",
+  "price": {
+   "RUB": 970,
+   "USD": 11.9
+  },
+  "sizes": [
+   {
+    "label": "",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/zippin-1-0-metal-white-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/zippin-1-0-metal-white-2.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Зиппин 1.0",
+    "version": "Металл белый",
+    "type": "Ретрактор"
+   },
+   "en": {
+    "name": "Zippin 1.0",
+    "version": "Metal White",
+    "type": "Retractor"
+   }
+  }
+ },
+ {
+  "id": "killar_1_0_black",
+  "model": "cyberflex/killar/1.0",
+  "path": "cyberflex/killar/killar_1_0_black/",
+  "method": "cyberflex",
+  "type": "hoodie",
+  "gender": "unisex",
+  "level": "base",
+  "status": "in_stock",
+  "price": {
+   "RUB": 5970,
+   "USD": 70.9
+  },
+  "sizes": [
+   {
+    "label": "XS",
+    "available": false
+   },
+   {
+    "label": "S",
+    "available": true
+   },
+   {
+    "label": "M",
+    "available": true
+   },
+   {
+    "label": "L",
+    "available": true
+   },
+   {
+    "label": "XL",
+    "available": true
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/killar-1-0-black-1.webp",
+    "width": 749,
+    "height": 962
+   },
+   {
+    "src": "/media/killar-1-0-black-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/killar-1-0-black-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Киллар 1.0",
+    "version": "Чёрный",
+    "type": "Худи"
+   },
+   "en": {
+    "name": "Killar 1.0",
+    "version": "Black",
+    "type": "Hoodie"
+   }
+  },
+  "demo": true
+ },
+ {
+  "id": "apollo-1-0-bronze",
+  "model": "cyberflex/apollo/1.0",
+  "path": "cyberflex/apollo/apollo-1-0-bronze/",
+  "method": "cyberflex",
+  "type": "jacket",
+  "gender": "men",
+  "level": "legend",
+  "status": "out",
+  "price": null,
+  "sizes": [
+   {
+    "label": "S",
+    "available": false
+   },
+   {
+    "label": "M",
+    "available": false
+   },
+   {
+    "label": "L",
+    "available": false
+   },
+   {
+    "label": "XL",
+    "available": false
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/apollo-1-0-bronze-1.webp",
+    "width": 940,
+    "height": 1207
+   },
+   {
+    "src": "/media/apollo-1-0-bronze-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/apollo-1-0-bronze-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Аполло 1.0",
+    "version": "Бронза",
+    "type": "Куртка"
+   },
+   "en": {
+    "name": "Apollo 1.0",
+    "version": "Bronze",
+    "type": "Jacket"
+   }
+  }
+ },
+ {
+  "id": "nemeus-1-0-moon-dust",
+  "model": "cyberflex/nemeus/1.0",
+  "path": "cyberflex/nemeus/nemeus-1-0-moon-dust/",
+  "method": "cyberflex",
+  "type": "coat",
+  "gender": "men",
+  "level": "legend",
+  "status": "out",
+  "price": null,
+  "sizes": [
+   {
+    "label": "S",
+    "available": false
+   },
+   {
+    "label": "M",
+    "available": false
+   },
+   {
+    "label": "L",
+    "available": false
+   },
+   {
+    "label": "XL",
+    "available": false
+   },
+   {
+    "label": "2XL",
+    "available": false
+   }
+  ],
+  "images": [
+   {
+    "src": "/media/nemeus-1-0-moon-dust-1.webp",
+    "width": 940,
+    "height": 1207
+   },
+   {
+    "src": "/media/nemeus-1-0-moon-dust-2.webp",
+    "width": 749,
+    "height": 930
+   },
+   {
+    "src": "/media/nemeus-1-0-moon-dust-3.webp",
+    "width": 749,
+    "height": 930
+   }
+  ],
+  "text": {
+   "ru": {
+    "name": "Нереус 1.0",
+    "version": "Лунная пыль",
+    "type": "Пальто"
+   },
+   "en": {
+    "name": "Nereus 1.0",
+    "version": "Lunar Dust",
+    "type": "Coat"
+   }
+  },
+  "demo": true
+ }
+]
