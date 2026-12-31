@@ -6,7 +6,7 @@ type Props = { image: PhotoImage; sizes: string; className?: string; style?: CSS
 
 /**
  * Фото: AVIF или WebP нужной ширины, место занято заранее.
- * first — главное фото экрана, грузится сразу. backdrop — фон, который не должен ему мешать.
+ * first — главное фото экрана. backdrop — фон первого экрана, грузится сразу с низким приоритетом.
  */
 export function Photo({ image, sizes, className, style, first, backdrop }: Props) {
   return (
@@ -20,7 +20,9 @@ export function Photo({ image, sizes, className, style, first, backdrop }: Props
       style={style}
       draggable={false}
       quality={backdrop ? 45 : first ? 60 : 75}
-      {...(first ? { preload: true, fetchPriority: 'high' as const } : { loading: 'lazy' as const, fetchPriority: backdrop ? ('low' as const) : undefined })}
+      preload={first}
+      loading={first ? undefined : backdrop ? 'eager' : 'lazy'}
+      fetchPriority={first ? 'high' : backdrop ? 'low' : undefined}
     />
   )
 }

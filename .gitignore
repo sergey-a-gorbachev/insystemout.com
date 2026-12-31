@@ -6,3 +6,9 @@ playwright-report/
 .lighthouseci/
 next-env.d.ts
 *.tsbuildinfo
+/.idea/inspectionProfiles/Project_Default.xml
+/.idea/.gitignore
+/.idea/insystemout.com.iml
+/.idea/jsonSchemas.xml
+/.idea/modules.xml
+/.idea/vcs.xml

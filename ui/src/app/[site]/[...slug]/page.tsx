@@ -11,6 +11,8 @@ const read = async ({ params }: Props) => {
   return { site, code: slug.join('--'), href: path(site, `/${slug.join('/')}/`) }
 }
 
+export const instant = false
+
 export async function generateStaticParams() {
   const lists = await Promise.all(
     siteCodes.map(async (site) =>

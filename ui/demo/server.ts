@@ -4,6 +4,7 @@
  */
 import { randomUUID } from 'node:crypto'
 import { createServer, type IncomingMessage } from 'node:http'
+import { pathToFileURL } from 'node:url'
 import type { z } from 'zod'
 import * as contract from '../src/api/contract.ts'
 import { codes, products, resetProducts, texts, type SiteCode } from './data.ts'
@@ -153,7 +154,7 @@ export const server = createServer(async (req, res) => {
   }
 })
 
-if (import.meta.main ?? process.argv[1]?.endsWith('server.ts')) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const port = Number(process.env.DEMO_PORT ?? 4000)
   server.listen(port, () => console.log(`Демо-API: http://localhost:${port}/api/v1`))
 }

@@ -11,6 +11,8 @@ const read = async ({ params }: Props) => {
   return { site, code, href: path(site, `${BASE}${code}/`) }
 }
 
+export const instant = false
+
 export async function generateStaticParams() {
   const lists = await Promise.all(siteCodes.map(async (site) => (await getUrls(site)).filter((u) => u.href.startsWith(path(site, BASE))).map((u) => ({ site, code: u.href.split('/').at(-2)! }))))
   return lists.flat()

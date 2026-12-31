@@ -18,6 +18,8 @@ async function find({ params }: Props) {
   return { site, product }
 }
 
+export const instant = false
+
 export async function generateStaticParams() {
   const lists = await Promise.all(
     siteCodes.map(async (site) =>

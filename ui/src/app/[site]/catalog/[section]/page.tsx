@@ -5,6 +5,8 @@ import { catalogMetadata, CatalogSection } from '../catalog'
 
 type Props = Params<{ section: string }>
 
+export const instant = false
+
 export async function generateStaticParams() {
   const lists = await Promise.all(siteCodes.map(async (site) => (await getUrls(site)).filter((u) => u.kind === 'catalog' && u.href !== path(site, '/catalog/')).map((u) => ({ site, section: u.href.split('/').at(-2)! }))))
   return lists.flat()
